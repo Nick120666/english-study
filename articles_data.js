@@ -5637,6 +5637,310 @@ window.ENGLISH_USER_DATA = {
       "pos": "名词（复数）",
       "meaning": "植物",
       "addedAt": 1796041836480
+    },
+    "satellite": {
+      "key": "satellite",
+      "displayWord": "satellite",
+      "phonetic": "/ˈsætəlaɪts/",
+      "pos": "名词（复数）",
+      "meaning": "人造卫星",
+      "addedAt": 1796121937685
+    },
+    "agency": {
+      "key": "agency",
+      "displayWord": "agency",
+      "phonetic": "/ˈeɪdʒənsi/",
+      "pos": "名词",
+      "meaning": "机构，政府部门",
+      "addedAt": 1796121951822
+    },
+    "permission": {
+      "key": "permission",
+      "displayWord": "permission",
+      "phonetic": "/pərˈmɪʃən/",
+      "pos": "名词（不可数）",
+      "meaning": "许可，批准",
+      "addedAt": 1796121964521
+    },
+    "project": {
+      "key": "project",
+      "displayWord": "project",
+      "phonetic": "/ˈprɑːdʒɛkt/",
+      "pos": "名词",
+      "meaning": "项目，工程",
+      "addedAt": 1796121974972
+    },
+    "starmind": {
+      "key": "starmind",
+      "displayWord": "Starmind",
+      "phonetic": "/ˈstɑːrmaɪnd/",
+      "pos": "专有名词（项目名）",
+      "meaning": "Starmind（星智，star 星星 + mind 思维/智能）",
+      "addedAt": 1796121978573
+    },
+    "carry": {
+      "key": "carry",
+      "displayWord": "carry",
+      "phonetic": "/ˈkæri/",
+      "pos": "动词（原型）",
+      "meaning": "携带，搭载",
+      "addedAt": 1796121994539
+    },
+    "artificial intelligence": {
+      "key": "artificial intelligence",
+      "displayWord": "artificial intelligence",
+      "phonetic": "/ˌɑːrtɪˈfɪʃəl ɪnˈtɛlɪdʒəns/",
+      "pos": "名词短语",
+      "meaning": "人工智能",
+      "addedAt": 1796122002185
+    },
+    "power": {
+      "key": "power",
+      "displayWord": "power",
+      "phonetic": "/ˈpaʊər/",
+      "pos": "名词（不可数）",
+      "meaning": "电力，能源，动力",
+      "addedAt": 1796122037410
+    },
+    "reflect": {
+      "key": "reflect",
+      "displayWord": "reflect",
+      "phonetic": "/rɪˈflɛkt/",
+      "pos": "动词（原型）",
+      "meaning": "反射，反光",
+      "addedAt": 1796126718489
+    },
+    "move": {
+      "key": "move",
+      "displayWord": "move",
+      "phonetic": "/ˈmuːvɪŋ/",
+      "pos": "形容词/现在分词",
+      "meaning": "移动的，在动的",
+      "addedAt": 1796126728933
+    },
+    "leave": {
+      "key": "leave",
+      "displayWord": "leave",
+      "phonetic": "/liːv/",
+      "pos": "动词（原型）",
+      "meaning": "留下（痕迹/线条）",
+      "addedAt": 1796126742198
+    },
+    "scientist": {
+      "key": "scientist",
+      "displayWord": "scientist",
+      "phonetic": "/ˈsaɪəntɪsts/",
+      "pos": "名词（复数）",
+      "meaning": "科学家",
+      "addedAt": 1796126751817
+    },
+    "depend on": {
+      "key": "depend on",
+      "displayWord": "depend on",
+      "phonetic": "/dɪˈpɛnd ɑːn/",
+      "pos": "动词短语（原型）",
+      "meaning": "取决于，视……而定",
+      "addedAt": 1796126773348
+    },
+    "nigeria": {
+      "key": "nigeria",
+      "displayWord": "Nigeria",
+      "phonetic": "/naɪˈdʒɪriəz/",
+      "pos": "专有名词所有格",
+      "meaning": "尼日利亚的",
+      "addedAt": 1796282225058
+    },
+    "dj khalipha": {
+      "key": "dj khalipha",
+      "displayWord": "DJ Khalipha",
+      "phonetic": "/ˌdiːˈdʒeɪ kəˈliːfə/",
+      "pos": "专有名词（人名/艺名）",
+      "meaning": "DJ 哈利法（音乐制作人）",
+      "addedAt": 1796282244230
+    },
+    "studio": {
+      "key": "studio",
+      "displayWord": "studio",
+      "phonetic": "/ˈstuːdioʊ/",
+      "pos": "名词",
+      "meaning": "录音棚，工作室",
+      "addedAt": 1796282353668
+    },
+    "sound": {
+      "key": "sound",
+      "displayWord": "sound",
+      "phonetic": "/saʊndz/",
+      "pos": "名词（复数）",
+      "meaning": "声音，音效",
+      "addedAt": 1796282361169
+    },
+    "beat": {
+      "key": "beat",
+      "displayWord": "beat",
+      "phonetic": "/biːt/",
+      "pos": "名词",
+      "meaning": "节拍，节奏，鼓点",
+      "addedAt": 1796282370980
+    },
+    "create": {
+      "key": "create",
+      "displayWord": "create",
+      "phonetic": "/kriˈeɪt/",
+      "pos": "动词（原型）",
+      "meaning": "创造，创作",
+      "addedAt": 1796282376414
+    },
+    "mara": {
+      "key": "mara",
+      "displayWord": "Mara",
+      "phonetic": "/ˈmɑːrə/",
+      "pos": "专有名词",
+      "meaning": "Mara（一种尼日利亚街头音乐和舞蹈风格）",
+      "addedAt": 1796282383867
+    },
+    "spend": {
+      "key": "spend",
+      "displayWord": "spend",
+      "phonetic": "/ˈspɛndɪŋ/",
+      "pos": "动名词",
+      "meaning": "花费（金钱/时间）",
+      "addedAt": 1796282411832
+    },
+    "without": {
+      "key": "without",
+      "displayWord": "without",
+      "phonetic": "/wɪˈðaʊt/",
+      "pos": "介词",
+      "meaning": "不用，没有",
+      "addedAt": 1796282424115
+    },
+    "step": {
+      "key": "step",
+      "displayWord": "step",
+      "phonetic": "/stɛps/",
+      "pos": "名词（复数）",
+      "meaning": "舞步（原意：脚步，步骤）",
+      "addedAt": 1796282458602
+    },
+    "view": {
+      "key": "view",
+      "displayWord": "view",
+      "phonetic": "/vjuːz/",
+      "pos": "名词（复数）",
+      "meaning": "观看次数，播放量",
+      "addedAt": 1796282499317
+    },
+    "earn": {
+      "key": "earn",
+      "displayWord": "earn",
+      "phonetic": "/ɜːrn/",
+      "pos": "动词（原型）",
+      "meaning": "赚得，挣到",
+      "addedAt": 1796282515868
+    },
+    "around": {
+      "key": "around",
+      "displayWord": "around",
+      "phonetic": "/əˈraʊnd/",
+      "pos": "介词",
+      "meaning": "在……周围，遍及",
+      "addedAt": 1796282568117
+    },
+    "pretend": {
+      "key": "pretend",
+      "displayWord": "pretend",
+      "phonetic": "/prɪˈtɛnd/",
+      "pos": "形容词/动词",
+      "meaning": "假装的，幻想的",
+      "addedAt": 1796299254359
+    },
+    "stuff": {
+      "key": "stuff",
+      "displayWord": "stuff",
+      "phonetic": "/stʌf/",
+      "pos": "名词（不可数）",
+      "meaning": "东西，事情",
+      "addedAt": 1796299258107
+    },
+    "race": {
+      "key": "race",
+      "displayWord": "Race",
+      "phonetic": "/reɪs/",
+      "pos": "动词（原型）",
+      "meaning": "赛跑，比赛跑",
+      "addedAt": 1796299405429
+    },
+    "disappear": {
+      "key": "disappear",
+      "displayWord": "disappear",
+      "phonetic": "/ˌdɪsəˈpɪrd/",
+      "pos": "动词（过去式/过去分词）",
+      "meaning": "消失，不见了",
+      "addedAt": 1796299476076
+    },
+    "shout": {
+      "key": "shout",
+      "displayWord": "shout",
+      "phonetic": "/ˈʃaʊtɪd/",
+      "pos": "动词（过去式）",
+      "meaning": "大喊，大叫",
+      "addedAt": 1796299488909
+    },
+    "groan": {
+      "key": "groan",
+      "displayWord": "groan",
+      "phonetic": "/ɡroʊnd/",
+      "pos": "动词（过去式）",
+      "meaning": "呻吟，无奈地叹气",
+      "addedAt": 1796299498443
+    },
+    "head": {
+      "key": "head",
+      "displayWord": "head",
+      "phonetic": "/ˈhɛdɪd/",
+      "pos": "动词（过去式）",
+      "meaning": "朝……走去，前往",
+      "addedAt": 1796299525677
+    },
+    "gold": {
+      "key": "gold",
+      "displayWord": "gold",
+      "phonetic": "/ˈɡoʊldən/",
+      "pos": "形容词",
+      "meaning": "金色的，金黄的",
+      "addedAt": 1796299552945
+    },
+    "oak": {
+      "key": "oak",
+      "displayWord": "oak",
+      "phonetic": "/oʊk/",
+      "pos": "名词（作定语）",
+      "meaning": "橡树",
+      "addedAt": 1796299621994
+    },
+    "point": {
+      "key": "point",
+      "displayWord": "point",
+      "phonetic": "/ˈpɔɪntɪŋ/",
+      "pos": "动词（现在分词）",
+      "meaning": "指着，指向",
+      "addedAt": 1796299637448
+    },
+    "rope ladder": {
+      "key": "rope ladder",
+      "displayWord": "rope ladder",
+      "phonetic": "/roʊp ˈlædər/",
+      "pos": "名词短语",
+      "meaning": "绳梯",
+      "addedAt": 1796299642843
+    },
+    "whisper": {
+      "key": "whisper",
+      "displayWord": "whisper",
+      "phonetic": "/ˈwɪspərd/",
+      "pos": "动词（过去式）",
+      "meaning": "低声说，耳语",
+      "addedAt": 1796299671479
     }
   },
   "spellErrors": {
@@ -5975,6 +6279,3 @@ window.ENGLISH_USER_DATA = {
     "completedByDate": {}
   }
 };
-
-
-
