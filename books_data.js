@@ -6769,6 +6769,10607 @@ window.ENGLISH_BOOKS = [
             "grammar": "go 的不规则过去式是 went。"
           }
         }
+      },
+      {
+        "id": "mth1-ch2",
+        "date": "2026-12-06",
+        "titleText": "2. The Monster",
+        "title": {
+          "id": "mth1_c2_s0",
+          "zh": "第2章：怪物",
+          "literalTokens": [
+            {
+              "id": "mth1_c2_t1",
+              "text": "第"
+            },
+            {
+              "id": "mth1_c2_t2",
+              "text": "2章"
+            },
+            {
+              "text": "：",
+              "punct": true
+            },
+            {
+              "id": "mth1_c2_t3",
+              "text": "这个"
+            },
+            {
+              "id": "mth1_c2_t4",
+              "text": "怪物"
+            }
+          ],
+          "tokens": [
+            {
+              "id": "mth1_c2_t1",
+              "text": "Chapter"
+            },
+            {
+              "id": "mth1_c2_t2",
+              "text": "2"
+            },
+            {
+              "text": ":",
+              "punct": true
+            },
+            {
+              "id": "mth1_c2_t3",
+              "text": "The"
+            },
+            {
+              "id": "mth1_c2_t4",
+              "text": "Monster"
+            }
+          ]
+        },
+        "paragraphs": [
+          [
+            {
+              "id": "mth1_c2_s1",
+              "zh": "杰克从树屋地板上的一个洞口爬了进去。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t5",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t6",
+                  "text": "爬"
+                },
+                {
+                  "id": "mth1_c2_t7",
+                  "text": "穿过"
+                },
+                {
+                  "id": "mth1_c2_t8",
+                  "text": "一个"
+                },
+                {
+                  "id": "mth1_c2_t9",
+                  "text": "洞"
+                },
+                {
+                  "id": "mth1_c2_t10",
+                  "text": "在……里"
+                },
+                {
+                  "id": "mth1_c2_t11",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t12",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t13",
+                  "text": "地板"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t5",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t6",
+                  "text": "crawled"
+                },
+                {
+                  "id": "mth1_c2_t7",
+                  "text": "through"
+                },
+                {
+                  "id": "mth1_c2_t8",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t9",
+                  "text": "hole"
+                },
+                {
+                  "id": "mth1_c2_t10",
+                  "text": "in"
+                },
+                {
+                  "id": "mth1_c2_t11",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t12",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t13",
+                  "text": "floor"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s2",
+              "zh": "哇。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t14",
+                  "text": "哇"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t14",
+                  "text": "Wow"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s3",
+              "zh": "树屋里装满了书。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t15",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t16",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t17",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t18",
+                  "text": "装满"
+                },
+                {
+                  "id": "mth1_c2_t19",
+                  "text": "书（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t15",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t16",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t17",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t18",
+                  "text": "filled with"
+                },
+                {
+                  "id": "mth1_c2_t19",
+                  "text": "books"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s4",
+              "zh": "到处都是书。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t20",
+                  "text": "书（们）"
+                },
+                {
+                  "id": "mth1_c2_t21",
+                  "text": "到处"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t20",
+                  "text": "Books"
+                },
+                {
+                  "id": "mth1_c2_t21",
+                  "text": "everywhere"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s5",
+              "zh": "有落满灰尘封面的很旧的书。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t22",
+                  "text": "非常"
+                },
+                {
+                  "id": "mth1_c2_t23",
+                  "text": "旧的"
+                },
+                {
+                  "id": "mth1_c2_t24",
+                  "text": "书（们）"
+                },
+                {
+                  "id": "mth1_c2_t25",
+                  "text": "带有"
+                },
+                {
+                  "id": "mth1_c2_t26",
+                  "text": "满是灰尘的"
+                },
+                {
+                  "id": "mth1_c2_t27",
+                  "text": "封面（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t22",
+                  "text": "Very"
+                },
+                {
+                  "id": "mth1_c2_t23",
+                  "text": "old"
+                },
+                {
+                  "id": "mth1_c2_t24",
+                  "text": "books"
+                },
+                {
+                  "id": "mth1_c2_t25",
+                  "text": "with"
+                },
+                {
+                  "id": "mth1_c2_t26",
+                  "text": "dusty"
+                },
+                {
+                  "id": "mth1_c2_t27",
+                  "text": "covers"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s6",
+              "zh": "也有封面闪亮鲜艳的新书。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t28",
+                  "text": "新的"
+                },
+                {
+                  "id": "mth1_c2_t29",
+                  "text": "书（们）"
+                },
+                {
+                  "id": "mth1_c2_t30",
+                  "text": "带有"
+                },
+                {
+                  "id": "mth1_c2_t31",
+                  "text": "闪亮的"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t32",
+                  "text": "鲜艳的"
+                },
+                {
+                  "id": "mth1_c2_t33",
+                  "text": "封面（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t28",
+                  "text": "New"
+                },
+                {
+                  "id": "mth1_c2_t29",
+                  "text": "books"
+                },
+                {
+                  "id": "mth1_c2_t30",
+                  "text": "with"
+                },
+                {
+                  "id": "mth1_c2_t31",
+                  "text": "shiny"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t32",
+                  "text": "bright"
+                },
+                {
+                  "id": "mth1_c2_t33",
+                  "text": "covers"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s7",
+              "zh": "“看，你能看到很远很远的地方。”安妮说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t34",
+                  "text": "看"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t35",
+                  "text": "你"
+                },
+                {
+                  "id": "mth1_c2_t36",
+                  "text": "能"
+                },
+                {
+                  "id": "mth1_c2_t37",
+                  "text": "看到"
+                },
+                {
+                  "id": "mth1_c2_t38",
+                  "text": "远"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t39",
+                  "text": "远"
+                },
+                {
+                  "id": "mth1_c2_t40",
+                  "text": "在远处"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t41",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t42",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t34",
+                  "text": "Look"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t35",
+                  "text": "You"
+                },
+                {
+                  "id": "mth1_c2_t36",
+                  "text": "can"
+                },
+                {
+                  "id": "mth1_c2_t37",
+                  "text": "see"
+                },
+                {
+                  "id": "mth1_c2_t38",
+                  "text": "far"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t39",
+                  "text": "far"
+                },
+                {
+                  "id": "mth1_c2_t40",
+                  "text": "away"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t41",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t42",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s8",
+              "zh": "她正往树屋窗外张望。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t43",
+                  "text": "她"
+                },
+                {
+                  "id": "mth1_c2_t44",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t45",
+                  "text": "向外张望"
+                },
+                {
+                  "id": "mth1_c2_t46",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t47",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t48",
+                  "text": "窗户"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t43",
+                  "text": "She"
+                },
+                {
+                  "id": "mth1_c2_t44",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t45",
+                  "text": "peering out"
+                },
+                {
+                  "id": "mth1_c2_t46",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t47",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t48",
+                  "text": "window"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s9",
+              "zh": "杰克和她一起向窗外看去。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t49",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t50",
+                  "text": "向外看"
+                },
+                {
+                  "id": "mth1_c2_t51",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t52",
+                  "text": "窗户"
+                },
+                {
+                  "id": "mth1_c2_t53",
+                  "text": "和"
+                },
+                {
+                  "id": "mth1_c2_t54",
+                  "text": "她"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t49",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t50",
+                  "text": "looked out"
+                },
+                {
+                  "id": "mth1_c2_t51",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t52",
+                  "text": "window"
+                },
+                {
+                  "id": "mth1_c2_t53",
+                  "text": "with"
+                },
+                {
+                  "id": "mth1_c2_t54",
+                  "text": "her"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s10",
+              "zh": "底下是其他树木的树梢。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t55",
+                  "text": "在下面"
+                },
+                {
+                  "id": "mth1_c2_t56",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t57",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t58",
+                  "text": "顶部（们）"
+                },
+                {
+                  "id": "mth1_c2_t59",
+                  "text": "的"
+                },
+                {
+                  "id": "mth1_c2_t60",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t61",
+                  "text": "其他的"
+                },
+                {
+                  "id": "mth1_c2_t62",
+                  "text": "树（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t55",
+                  "text": "Down below"
+                },
+                {
+                  "id": "mth1_c2_t56",
+                  "text": "were"
+                },
+                {
+                  "id": "mth1_c2_t57",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t58",
+                  "text": "tops"
+                },
+                {
+                  "id": "mth1_c2_t59",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t60",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t61",
+                  "text": "other"
+                },
+                {
+                  "id": "mth1_c2_t62",
+                  "text": "trees"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s11",
+              "zh": "在远处，他看到了蛙溪镇图书馆。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t63",
+                  "text": "在远处"
+                },
+                {
+                  "id": "mth1_c2_t64",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t65",
+                  "text": "看见"
+                },
+                {
+                  "id": "mth1_c2_t66",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t67",
+                  "text": "蛙溪镇"
+                },
+                {
+                  "id": "mth1_c2_t68",
+                  "text": "图书馆"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t63",
+                  "text": "In the distance"
+                },
+                {
+                  "id": "mth1_c2_t64",
+                  "text": "he"
+                },
+                {
+                  "id": "mth1_c2_t65",
+                  "text": "saw"
+                },
+                {
+                  "id": "mth1_c2_t66",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t67",
+                  "text": "Frog Creek"
+                },
+                {
+                  "id": "mth1_c2_t68",
+                  "text": "library"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s12",
+              "zh": "还有小学。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t69",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t70",
+                  "text": "小学"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t69",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t70",
+                  "text": "elementary school"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s13",
+              "zh": "还有公园。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t71",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t72",
+                  "text": "公园"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t71",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t72",
+                  "text": "park"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s14",
+              "zh": "安妮指向了另一个方向。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t73",
+                  "text": "安妮"
+                },
+                {
+                  "id": "mth1_c2_t74",
+                  "text": "指向"
+                },
+                {
+                  "id": "mth1_c2_t75",
+                  "text": "向"
+                },
+                {
+                  "id": "mth1_c2_t76",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t77",
+                  "text": "另一个"
+                },
+                {
+                  "id": "mth1_c2_t78",
+                  "text": "方向"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t73",
+                  "text": "Annie"
+                },
+                {
+                  "id": "mth1_c2_t74",
+                  "text": "pointed"
+                },
+                {
+                  "id": "mth1_c2_t75",
+                  "text": "in"
+                },
+                {
+                  "id": "mth1_c2_t76",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t77",
+                  "text": "other"
+                },
+                {
+                  "id": "mth1_c2_t78",
+                  "text": "direction"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s15",
+              "zh": "“那儿就是我们的家，”她说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t79",
+                  "text": "那儿有"
+                },
+                {
+                  "id": "mth1_c2_t80",
+                  "text": "我们的"
+                },
+                {
+                  "id": "mth1_c2_t81",
+                  "text": "房子"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t82",
+                  "text": "她"
+                },
+                {
+                  "id": "mth1_c2_t83",
+                  "text": "说"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t79",
+                  "text": "There’s"
+                },
+                {
+                  "id": "mth1_c2_t80",
+                  "text": "our"
+                },
+                {
+                  "id": "mth1_c2_t81",
+                  "text": "house"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t82",
+                  "text": "she"
+                },
+                {
+                  "id": "mth1_c2_t83",
+                  "text": "said"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s16",
+              "zh": "果不其然。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t84",
+                  "text": "果然"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t84",
+                  "text": "Sure enough"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s17",
+              "zh": "那里就是他们那栋带着绿色门廊的白色木房子。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t85",
+                  "text": "那里"
+                },
+                {
+                  "id": "mth1_c2_t86",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t87",
+                  "text": "他们的"
+                },
+                {
+                  "id": "mth1_c2_t88",
+                  "text": "白色的"
+                },
+                {
+                  "id": "mth1_c2_t89",
+                  "text": "木制的"
+                },
+                {
+                  "id": "mth1_c2_t90",
+                  "text": "房子"
+                },
+                {
+                  "id": "mth1_c2_t91",
+                  "text": "带有"
+                },
+                {
+                  "id": "mth1_c2_t92",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t93",
+                  "text": "绿色的"
+                },
+                {
+                  "id": "mth1_c2_t94",
+                  "text": "门廊"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t85",
+                  "text": "There"
+                },
+                {
+                  "id": "mth1_c2_t86",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t87",
+                  "text": "their"
+                },
+                {
+                  "id": "mth1_c2_t88",
+                  "text": "white"
+                },
+                {
+                  "id": "mth1_c2_t89",
+                  "text": "wooden"
+                },
+                {
+                  "id": "mth1_c2_t90",
+                  "text": "house"
+                },
+                {
+                  "id": "mth1_c2_t91",
+                  "text": "with"
+                },
+                {
+                  "id": "mth1_c2_t92",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t93",
+                  "text": "green"
+                },
+                {
+                  "id": "mth1_c2_t94",
+                  "text": "porch"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s18",
+              "zh": "隔壁是他们邻居家的黑狗亨利。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t95",
+                  "text": "在隔壁"
+                },
+                {
+                  "id": "mth1_c2_t96",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t97",
+                  "text": "他们的"
+                },
+                {
+                  "id": "mth1_c2_t98",
+                  "text": "邻居的"
+                },
+                {
+                  "id": "mth1_c2_t99",
+                  "text": "黑色的"
+                },
+                {
+                  "id": "mth1_c2_t100",
+                  "text": "狗"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t101",
+                  "text": "亨利"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t95",
+                  "text": "Next door"
+                },
+                {
+                  "id": "mth1_c2_t96",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t97",
+                  "text": "their"
+                },
+                {
+                  "id": "mth1_c2_t98",
+                  "text": "neighbor’s"
+                },
+                {
+                  "id": "mth1_c2_t99",
+                  "text": "black"
+                },
+                {
+                  "id": "mth1_c2_t100",
+                  "text": "dog"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t101",
+                  "text": "Henry"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s19",
+              "zh": "他看起来非常小。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t102",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t103",
+                  "text": "看起来"
+                },
+                {
+                  "id": "mth1_c2_t104",
+                  "text": "非常"
+                },
+                {
+                  "id": "mth1_c2_t105",
+                  "text": "极小的"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t102",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t103",
+                  "text": "looked"
+                },
+                {
+                  "id": "mth1_c2_t104",
+                  "text": "very"
+                },
+                {
+                  "id": "mth1_c2_t105",
+                  "text": "tiny"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s20",
+              "zh": "“嗨，亨利！”安妮大喊道。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t106",
+                  "text": "嗨"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t107",
+                  "text": "亨利"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t108",
+                  "text": "大喊"
+                },
+                {
+                  "id": "mth1_c2_t109",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t106",
+                  "text": "Hi"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t107",
+                  "text": "Henry"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t108",
+                  "text": "shouted"
+                },
+                {
+                  "id": "mth1_c2_t109",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s21",
+              "zh": "“嘘！”杰克说。“我们不该爬到这上面来的。”",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t110",
+                  "text": "嘘"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t111",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t112",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t113",
+                  "text": "我们是"
+                },
+                {
+                  "id": "mth1_c2_t114",
+                  "text": "不"
+                },
+                {
+                  "id": "mth1_c2_t115",
+                  "text": "应该"
+                },
+                {
+                  "id": "mth1_c2_t116",
+                  "text": "在"
+                },
+                {
+                  "id": "mth1_c2_t117",
+                  "text": "在上面这里"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t110",
+                  "text": "Shush"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t111",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t112",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t113",
+                  "text": "We’re"
+                },
+                {
+                  "id": "mth1_c2_t114",
+                  "text": "not"
+                },
+                {
+                  "id": "mth1_c2_t115",
+                  "text": "supposed to"
+                },
+                {
+                  "id": "mth1_c2_t116",
+                  "text": "be"
+                },
+                {
+                  "id": "mth1_c2_t117",
+                  "text": "up here"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s22",
+              "zh": "他又环顾了一遍树屋。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t118",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t119",
+                  "text": "环顾四周"
+                },
+                {
+                  "id": "mth1_c2_t120",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t121",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t122",
+                  "text": "再次"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t118",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t119",
+                  "text": "glanced around"
+                },
+                {
+                  "id": "mth1_c2_t120",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t121",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t122",
+                  "text": "again"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s23",
+              "zh": "“真想知道这些书都是谁的，”他说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t123",
+                  "text": "我"
+                },
+                {
+                  "id": "mth1_c2_t124",
+                  "text": "想知道"
+                },
+                {
+                  "id": "mth1_c2_t125",
+                  "text": "谁"
+                },
+                {
+                  "id": "mth1_c2_t126",
+                  "text": "拥有"
+                },
+                {
+                  "id": "mth1_c2_t127",
+                  "text": "所有"
+                },
+                {
+                  "id": "mth1_c2_t128",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t129",
+                  "text": "书（们）"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t130",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t131",
+                  "text": "说"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t123",
+                  "text": "I"
+                },
+                {
+                  "id": "mth1_c2_t124",
+                  "text": "wonder"
+                },
+                {
+                  "id": "mth1_c2_t125",
+                  "text": "who"
+                },
+                {
+                  "id": "mth1_c2_t126",
+                  "text": "owns"
+                },
+                {
+                  "id": "mth1_c2_t127",
+                  "text": "all"
+                },
+                {
+                  "id": "mth1_c2_t128",
+                  "text": "these"
+                },
+                {
+                  "id": "mth1_c2_t129",
+                  "text": "books"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t130",
+                  "text": "he"
+                },
+                {
+                  "id": "mth1_c2_t131",
+                  "text": "said"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s24",
+              "zh": "他注意到很多书里都夹着伸出来的书签。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t132",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t133",
+                  "text": "注意到"
+                },
+                {
+                  "id": "mth1_c2_t134",
+                  "text": "书签（们）"
+                },
+                {
+                  "id": "mth1_c2_t135",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t136",
+                  "text": "伸出来"
+                },
+                {
+                  "id": "mth1_c2_t137",
+                  "text": "从"
+                },
+                {
+                  "id": "mth1_c2_t138",
+                  "text": "许多"
+                },
+                {
+                  "id": "mth1_c2_t139",
+                  "text": "的"
+                },
+                {
+                  "id": "mth1_c2_t140",
+                  "text": "它们"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t132",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t133",
+                  "text": "noticed"
+                },
+                {
+                  "id": "mth1_c2_t134",
+                  "text": "bookmarks"
+                },
+                {
+                  "id": "mth1_c2_t135",
+                  "text": "were"
+                },
+                {
+                  "id": "mth1_c2_t136",
+                  "text": "sticking out"
+                },
+                {
+                  "id": "mth1_c2_t137",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t138",
+                  "text": "many"
+                },
+                {
+                  "id": "mth1_c2_t139",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t140",
+                  "text": "them"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s25",
+              "zh": "“我喜欢这一本，”安妮说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t141",
+                  "text": "我"
+                },
+                {
+                  "id": "mth1_c2_t142",
+                  "text": "喜欢"
+                },
+                {
+                  "id": "mth1_c2_t143",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t144",
+                  "text": "一本"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t145",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t146",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t141",
+                  "text": "I"
+                },
+                {
+                  "id": "mth1_c2_t142",
+                  "text": "like"
+                },
+                {
+                  "id": "mth1_c2_t143",
+                  "text": "this"
+                },
+                {
+                  "id": "mth1_c2_t144",
+                  "text": "one"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t145",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t146",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s26",
+              "zh": "她举起了一本封面上画着城堡的书。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t147",
+                  "text": "她"
+                },
+                {
+                  "id": "mth1_c2_t148",
+                  "text": "举起"
+                },
+                {
+                  "id": "mth1_c2_t149",
+                  "text": "一本"
+                },
+                {
+                  "id": "mth1_c2_t150",
+                  "text": "书"
+                },
+                {
+                  "id": "mth1_c2_t151",
+                  "text": "带有"
+                },
+                {
+                  "id": "mth1_c2_t152",
+                  "text": "一个"
+                },
+                {
+                  "id": "mth1_c2_t153",
+                  "text": "城堡"
+                },
+                {
+                  "id": "mth1_c2_t154",
+                  "text": "在……上"
+                },
+                {
+                  "id": "mth1_c2_t155",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t156",
+                  "text": "封面"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t147",
+                  "text": "She"
+                },
+                {
+                  "id": "mth1_c2_t148",
+                  "text": "held up"
+                },
+                {
+                  "id": "mth1_c2_t149",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t150",
+                  "text": "book"
+                },
+                {
+                  "id": "mth1_c2_t151",
+                  "text": "with"
+                },
+                {
+                  "id": "mth1_c2_t152",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t153",
+                  "text": "castle"
+                },
+                {
+                  "id": "mth1_c2_t154",
+                  "text": "on"
+                },
+                {
+                  "id": "mth1_c2_t155",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t156",
+                  "text": "cover"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s27",
+              "zh": "“这儿有一本关于宾夕法尼亚州的书，”杰克说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t157",
+                  "text": "这儿有"
+                },
+                {
+                  "id": "mth1_c2_t158",
+                  "text": "一本"
+                },
+                {
+                  "id": "mth1_c2_t159",
+                  "text": "书"
+                },
+                {
+                  "id": "mth1_c2_t160",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t161",
+                  "text": "宾夕法尼亚州"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t162",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t163",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t157",
+                  "text": "Here’s"
+                },
+                {
+                  "id": "mth1_c2_t158",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t159",
+                  "text": "book"
+                },
+                {
+                  "id": "mth1_c2_t160",
+                  "text": "about"
+                },
+                {
+                  "id": "mth1_c2_t161",
+                  "text": "Pennsylvania"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t162",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t163",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s28",
+              "zh": "他翻到了夹着书签的那一页。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t164",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t165",
+                  "text": "翻到"
+                },
+                {
+                  "id": "mth1_c2_t166",
+                  "text": "这一"
+                },
+                {
+                  "id": "mth1_c2_t167",
+                  "text": "页"
+                },
+                {
+                  "id": "mth1_c2_t168",
+                  "text": "带有"
+                },
+                {
+                  "id": "mth1_c2_t169",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t170",
+                  "text": "书签"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t164",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t165",
+                  "text": "turned to"
+                },
+                {
+                  "id": "mth1_c2_t166",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t167",
+                  "text": "page"
+                },
+                {
+                  "id": "mth1_c2_t168",
+                  "text": "with"
+                },
+                {
+                  "id": "mth1_c2_t169",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t170",
+                  "text": "bookmark"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s29",
+              "zh": "“嘿，这里面有蛙溪镇的照片，”杰克说。“这就是这片树林的照片！”",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t171",
+                  "text": "嘿"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t172",
+                  "text": "这里有"
+                },
+                {
+                  "id": "mth1_c2_t173",
+                  "text": "一张"
+                },
+                {
+                  "id": "mth1_c2_t174",
+                  "text": "图片"
+                },
+                {
+                  "id": "mth1_c2_t175",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t176",
+                  "text": "蛙溪镇"
+                },
+                {
+                  "id": "mth1_c2_t177",
+                  "text": "在……里"
+                },
+                {
+                  "id": "mth1_c2_t178",
+                  "text": "这里"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t179",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t180",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t181",
+                  "text": "它是"
+                },
+                {
+                  "id": "mth1_c2_t182",
+                  "text": "一张"
+                },
+                {
+                  "id": "mth1_c2_t183",
+                  "text": "图片"
+                },
+                {
+                  "id": "mth1_c2_t184",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t185",
+                  "text": "这片"
+                },
+                {
+                  "id": "mth1_c2_t186",
+                  "text": "树林"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t171",
+                  "text": "Hey"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t172",
+                  "text": "there’s"
+                },
+                {
+                  "id": "mth1_c2_t173",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t174",
+                  "text": "picture"
+                },
+                {
+                  "id": "mth1_c2_t175",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t176",
+                  "text": "Frog Creek"
+                },
+                {
+                  "id": "mth1_c2_t177",
+                  "text": "in"
+                },
+                {
+                  "id": "mth1_c2_t178",
+                  "text": "here"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t179",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t180",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t181",
+                  "text": "It’s"
+                },
+                {
+                  "id": "mth1_c2_t182",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t183",
+                  "text": "picture"
+                },
+                {
+                  "id": "mth1_c2_t184",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t185",
+                  "text": "these"
+                },
+                {
+                  "id": "mth1_c2_t186",
+                  "text": "woods"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s30",
+              "zh": "“哦，这儿有一本给你的书，”安妮说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t187",
+                  "text": "哦"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t188",
+                  "text": "这儿有"
+                },
+                {
+                  "id": "mth1_c2_t189",
+                  "text": "一本"
+                },
+                {
+                  "id": "mth1_c2_t190",
+                  "text": "书"
+                },
+                {
+                  "id": "mth1_c2_t191",
+                  "text": "给"
+                },
+                {
+                  "id": "mth1_c2_t192",
+                  "text": "你"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t193",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t194",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t187",
+                  "text": "Oh"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t188",
+                  "text": "here’s"
+                },
+                {
+                  "id": "mth1_c2_t189",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t190",
+                  "text": "book"
+                },
+                {
+                  "id": "mth1_c2_t191",
+                  "text": "for"
+                },
+                {
+                  "id": "mth1_c2_t192",
+                  "text": "you"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t193",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t194",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s31",
+              "zh": "她举起了一本关于恐龙的书。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t195",
+                  "text": "她"
+                },
+                {
+                  "id": "mth1_c2_t196",
+                  "text": "举起"
+                },
+                {
+                  "id": "mth1_c2_t197",
+                  "text": "一本"
+                },
+                {
+                  "id": "mth1_c2_t198",
+                  "text": "书"
+                },
+                {
+                  "id": "mth1_c2_t199",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t200",
+                  "text": "恐龙（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t195",
+                  "text": "She"
+                },
+                {
+                  "id": "mth1_c2_t196",
+                  "text": "held up"
+                },
+                {
+                  "id": "mth1_c2_t197",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t198",
+                  "text": "book"
+                },
+                {
+                  "id": "mth1_c2_t199",
+                  "text": "about"
+                },
+                {
+                  "id": "mth1_c2_t200",
+                  "text": "dinosaurs"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s32",
+              "zh": "里面露出一张蓝色的丝绸书签。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t201",
+                  "text": "一张"
+                },
+                {
+                  "id": "mth1_c2_t202",
+                  "text": "蓝色的"
+                },
+                {
+                  "id": "mth1_c2_t203",
+                  "text": "丝绸的"
+                },
+                {
+                  "id": "mth1_c2_t204",
+                  "text": "书签"
+                },
+                {
+                  "id": "mth1_c2_t205",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t206",
+                  "text": "伸出来"
+                },
+                {
+                  "id": "mth1_c2_t207",
+                  "text": "从"
+                },
+                {
+                  "id": "mth1_c2_t208",
+                  "text": "它"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t201",
+                  "text": "A"
+                },
+                {
+                  "id": "mth1_c2_t202",
+                  "text": "blue"
+                },
+                {
+                  "id": "mth1_c2_t203",
+                  "text": "silk"
+                },
+                {
+                  "id": "mth1_c2_t204",
+                  "text": "bookmark"
+                },
+                {
+                  "id": "mth1_c2_t205",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t206",
+                  "text": "sticking out"
+                },
+                {
+                  "id": "mth1_c2_t207",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t208",
+                  "text": "it"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s33",
+              "zh": "“让我看看。”杰克放下背包，从她手里一把拿过书。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t209",
+                  "text": "让"
+                },
+                {
+                  "id": "mth1_c2_t210",
+                  "text": "我"
+                },
+                {
+                  "id": "mth1_c2_t211",
+                  "text": "看"
+                },
+                {
+                  "id": "mth1_c2_t212",
+                  "text": "它"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t213",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t214",
+                  "text": "放下"
+                },
+                {
+                  "id": "mth1_c2_t215",
+                  "text": "他的"
+                },
+                {
+                  "id": "mth1_c2_t216",
+                  "text": "背包"
+                },
+                {
+                  "id": "mth1_c2_t217",
+                  "text": "并且"
+                },
+                {
+                  "id": "mth1_c2_t218",
+                  "text": "一把拿过"
+                },
+                {
+                  "id": "mth1_c2_t219",
+                  "text": "这本"
+                },
+                {
+                  "id": "mth1_c2_t220",
+                  "text": "书"
+                },
+                {
+                  "id": "mth1_c2_t221",
+                  "text": "从"
+                },
+                {
+                  "id": "mth1_c2_t222",
+                  "text": "她"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t209",
+                  "text": "Let"
+                },
+                {
+                  "id": "mth1_c2_t210",
+                  "text": "me"
+                },
+                {
+                  "id": "mth1_c2_t211",
+                  "text": "see"
+                },
+                {
+                  "id": "mth1_c2_t212",
+                  "text": "it"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t213",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t214",
+                  "text": "set down"
+                },
+                {
+                  "id": "mth1_c2_t215",
+                  "text": "his"
+                },
+                {
+                  "id": "mth1_c2_t216",
+                  "text": "backpack"
+                },
+                {
+                  "id": "mth1_c2_t217",
+                  "text": "and"
+                },
+                {
+                  "id": "mth1_c2_t218",
+                  "text": "grabbed"
+                },
+                {
+                  "id": "mth1_c2_t219",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t220",
+                  "text": "book"
+                },
+                {
+                  "id": "mth1_c2_t221",
+                  "text": "from"
+                },
+                {
+                  "id": "mth1_c2_t222",
+                  "text": "her"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s34",
+              "zh": "“你看那一本，我来看关于城堡的那本，”安妮说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t223",
+                  "text": "你"
+                },
+                {
+                  "id": "mth1_c2_t224",
+                  "text": "看"
+                },
+                {
+                  "id": "mth1_c2_t225",
+                  "text": "那"
+                },
+                {
+                  "id": "mth1_c2_t226",
+                  "text": "一本"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t227",
+                  "text": "而"
+                },
+                {
+                  "id": "mth1_c2_t228",
+                  "text": "我将要"
+                },
+                {
+                  "id": "mth1_c2_t229",
+                  "text": "看"
+                },
+                {
+                  "id": "mth1_c2_t230",
+                  "text": "那"
+                },
+                {
+                  "id": "mth1_c2_t231",
+                  "text": "一本"
+                },
+                {
+                  "id": "mth1_c2_t232",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t233",
+                  "text": "城堡（们）"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t234",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t235",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t223",
+                  "text": "You"
+                },
+                {
+                  "id": "mth1_c2_t224",
+                  "text": "look at"
+                },
+                {
+                  "id": "mth1_c2_t225",
+                  "text": "that"
+                },
+                {
+                  "id": "mth1_c2_t226",
+                  "text": "one"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t227",
+                  "text": "and"
+                },
+                {
+                  "id": "mth1_c2_t228",
+                  "text": "I’ll"
+                },
+                {
+                  "id": "mth1_c2_t229",
+                  "text": "look at"
+                },
+                {
+                  "id": "mth1_c2_t230",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t231",
+                  "text": "one"
+                },
+                {
+                  "id": "mth1_c2_t232",
+                  "text": "about"
+                },
+                {
+                  "id": "mth1_c2_t233",
+                  "text": "castles"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t234",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t235",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s35",
+              "zh": "“不，我们最好别看，”杰克说。“我们不知道这些书是谁的。”",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t236",
+                  "text": "不"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t237",
+                  "text": "我们"
+                },
+                {
+                  "id": "mth1_c2_t238",
+                  "text": "最好不要"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t239",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t240",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t241",
+                  "text": "我们"
+                },
+                {
+                  "id": "mth1_c2_t242",
+                  "text": "不"
+                },
+                {
+                  "id": "mth1_c2_t243",
+                  "text": "知道"
+                },
+                {
+                  "id": "mth1_c2_t244",
+                  "text": "谁"
+                },
+                {
+                  "id": "mth1_c2_t245",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t246",
+                  "text": "书（们）"
+                },
+                {
+                  "id": "mth1_c2_t247",
+                  "text": "属于"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t236",
+                  "text": "No"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t237",
+                  "text": "we"
+                },
+                {
+                  "id": "mth1_c2_t238",
+                  "text": "better not"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t239",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t240",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t241",
+                  "text": "We"
+                },
+                {
+                  "id": "mth1_c2_t242",
+                  "text": "don’t"
+                },
+                {
+                  "id": "mth1_c2_t243",
+                  "text": "know"
+                },
+                {
+                  "id": "mth1_c2_t244",
+                  "text": "who"
+                },
+                {
+                  "id": "mth1_c2_t245",
+                  "text": "these"
+                },
+                {
+                  "id": "mth1_c2_t246",
+                  "text": "books"
+                },
+                {
+                  "id": "mth1_c2_t247",
+                  "text": "belong to"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s36",
+              "zh": "但就在他说这话的时候，杰克还是把恐龙书翻到了夹着书签的那一页。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t248",
+                  "text": "但是"
+                },
+                {
+                  "id": "mth1_c2_t249",
+                  "text": "就在……同时"
+                },
+                {
+                  "id": "mth1_c2_t250",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t251",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t252",
+                  "text": "这"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t253",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t254",
+                  "text": "翻开"
+                },
+                {
+                  "id": "mth1_c2_t255",
+                  "text": "这本"
+                },
+                {
+                  "id": "mth1_c2_t256",
+                  "text": "恐龙"
+                },
+                {
+                  "id": "mth1_c2_t257",
+                  "text": "书"
+                },
+                {
+                  "id": "mth1_c2_t258",
+                  "text": "到"
+                },
+                {
+                  "id": "mth1_c2_t259",
+                  "text": "……的地方"
+                },
+                {
+                  "id": "mth1_c2_t260",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t261",
+                  "text": "书签"
+                },
+                {
+                  "id": "mth1_c2_t262",
+                  "text": "在"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t248",
+                  "text": "But"
+                },
+                {
+                  "id": "mth1_c2_t249",
+                  "text": "even as"
+                },
+                {
+                  "id": "mth1_c2_t250",
+                  "text": "he"
+                },
+                {
+                  "id": "mth1_c2_t251",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t252",
+                  "text": "this"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t253",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t254",
+                  "text": "opened"
+                },
+                {
+                  "id": "mth1_c2_t255",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t256",
+                  "text": "dinosaur"
+                },
+                {
+                  "id": "mth1_c2_t257",
+                  "text": "book"
+                },
+                {
+                  "id": "mth1_c2_t258",
+                  "text": "to"
+                },
+                {
+                  "id": "mth1_c2_t259",
+                  "text": "where"
+                },
+                {
+                  "id": "mth1_c2_t260",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t261",
+                  "text": "bookmark"
+                },
+                {
+                  "id": "mth1_c2_t262",
+                  "text": "was"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s37",
+              "zh": "他实在忍不住。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t263",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t264",
+                  "text": "忍不住"
+                },
+                {
+                  "id": "mth1_c2_t265",
+                  "text": "他自己"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t263",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t264",
+                  "text": "couldn’t help"
+                },
+                {
+                  "id": "mth1_c2_t265",
+                  "text": "himself"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s38",
+              "zh": "他翻到了一张远古飞行爬行动物的插图。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t266",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t267",
+                  "text": "翻到"
+                },
+                {
+                  "id": "mth1_c2_t268",
+                  "text": "一张"
+                },
+                {
+                  "id": "mth1_c2_t269",
+                  "text": "插图"
+                },
+                {
+                  "id": "mth1_c2_t270",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t271",
+                  "text": "一个"
+                },
+                {
+                  "id": "mth1_c2_t272",
+                  "text": "远古的"
+                },
+                {
+                  "id": "mth1_c2_t273",
+                  "text": "会飞的"
+                },
+                {
+                  "id": "mth1_c2_t274",
+                  "text": "爬行动物"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t266",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t267",
+                  "text": "turned to"
+                },
+                {
+                  "id": "mth1_c2_t268",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t269",
+                  "text": "picture"
+                },
+                {
+                  "id": "mth1_c2_t270",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t271",
+                  "text": "an"
+                },
+                {
+                  "id": "mth1_c2_t272",
+                  "text": "ancient"
+                },
+                {
+                  "id": "mth1_c2_t273",
+                  "text": "flying"
+                },
+                {
+                  "id": "mth1_c2_t274",
+                  "text": "reptile"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s39",
+              "zh": "一只无齿翼龙。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t275",
+                  "text": "一只"
+                },
+                {
+                  "id": "mth1_c2_t276",
+                  "text": "无齿翼龙"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t275",
+                  "text": "A"
+                },
+                {
+                  "id": "mth1_c2_t276",
+                  "text": "Pteranodon"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s40",
+              "zh": "他摸了摸那双像蝙蝠一样的巨大翅膀。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t277",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t278",
+                  "text": "摸"
+                },
+                {
+                  "id": "mth1_c2_t279",
+                  "text": "这双"
+                },
+                {
+                  "id": "mth1_c2_t280",
+                  "text": "巨大的"
+                },
+                {
+                  "id": "mth1_c2_t281",
+                  "text": "像蝙蝠一样的"
+                },
+                {
+                  "id": "mth1_c2_t282",
+                  "text": "翅膀（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t277",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t278",
+                  "text": "touched"
+                },
+                {
+                  "id": "mth1_c2_t279",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t280",
+                  "text": "huge"
+                },
+                {
+                  "id": "mth1_c2_t281",
+                  "text": "bat-like"
+                },
+                {
+                  "id": "mth1_c2_t282",
+                  "text": "wings"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s41",
+              "zh": "“哇，”杰克低声说。“真希望能亲眼看到真的无齿翼龙。”",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t283",
+                  "text": "哇"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t284",
+                  "text": "低声说"
+                },
+                {
+                  "id": "mth1_c2_t285",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t286",
+                  "text": "我"
+                },
+                {
+                  "id": "mth1_c2_t287",
+                  "text": "希望"
+                },
+                {
+                  "id": "mth1_c2_t288",
+                  "text": "我"
+                },
+                {
+                  "id": "mth1_c2_t289",
+                  "text": "能够"
+                },
+                {
+                  "id": "mth1_c2_t290",
+                  "text": "看见"
+                },
+                {
+                  "id": "mth1_c2_t291",
+                  "text": "一只"
+                },
+                {
+                  "id": "mth1_c2_t292",
+                  "text": "无齿翼龙"
+                },
+                {
+                  "id": "mth1_c2_t293",
+                  "text": "真正地"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t283",
+                  "text": "Wow"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t284",
+                  "text": "whispered"
+                },
+                {
+                  "id": "mth1_c2_t285",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t286",
+                  "text": "I"
+                },
+                {
+                  "id": "mth1_c2_t287",
+                  "text": "wish"
+                },
+                {
+                  "id": "mth1_c2_t288",
+                  "text": "I"
+                },
+                {
+                  "id": "mth1_c2_t289",
+                  "text": "could"
+                },
+                {
+                  "id": "mth1_c2_t290",
+                  "text": "see"
+                },
+                {
+                  "id": "mth1_c2_t291",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t292",
+                  "text": "Pteranodon"
+                },
+                {
+                  "id": "mth1_c2_t293",
+                  "text": "for real"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s42",
+              "zh": "杰克仔细端详着画里那个正在天空翱翔的奇特生物。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t294",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t295",
+                  "text": "仔细端详"
+                },
+                {
+                  "id": "mth1_c2_t296",
+                  "text": "这张"
+                },
+                {
+                  "id": "mth1_c2_t297",
+                  "text": "插图"
+                },
+                {
+                  "id": "mth1_c2_t298",
+                  "text": "关于"
+                },
+                {
+                  "id": "mth1_c2_t299",
+                  "text": "那个"
+                },
+                {
+                  "id": "mth1_c2_t300",
+                  "text": "长相奇特的"
+                },
+                {
+                  "id": "mth1_c2_t301",
+                  "text": "生物"
+                },
+                {
+                  "id": "mth1_c2_t302",
+                  "text": "翱翔"
+                },
+                {
+                  "id": "mth1_c2_t303",
+                  "text": "穿过"
+                },
+                {
+                  "id": "mth1_c2_t304",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t305",
+                  "text": "天空"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t294",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t295",
+                  "text": "studied"
+                },
+                {
+                  "id": "mth1_c2_t296",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t297",
+                  "text": "picture"
+                },
+                {
+                  "id": "mth1_c2_t298",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t299",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t300",
+                  "text": "odd-looking"
+                },
+                {
+                  "id": "mth1_c2_t301",
+                  "text": "creature"
+                },
+                {
+                  "id": "mth1_c2_t302",
+                  "text": "soaring"
+                },
+                {
+                  "id": "mth1_c2_t303",
+                  "text": "through"
+                },
+                {
+                  "id": "mth1_c2_t304",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t305",
+                  "text": "sky"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s43",
+              "zh": "“啊啊啊！”安妮尖叫起来。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t306",
+                  "text": "啊啊啊"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t307",
+                  "text": "尖叫"
+                },
+                {
+                  "id": "mth1_c2_t308",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t306",
+                  "text": "Ahhh"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t307",
+                  "text": "screamed"
+                },
+                {
+                  "id": "mth1_c2_t308",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s44",
+              "zh": "“怎么了？”杰克说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t309",
+                  "text": "什么"
+                },
+                {
+                  "text": "？",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t310",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t311",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t309",
+                  "text": "What"
+                },
+                {
+                  "text": "?",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t310",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t311",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s45",
+              "zh": "“怪物！”安妮喊道。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t312",
+                  "text": "一个"
+                },
+                {
+                  "id": "mth1_c2_t313",
+                  "text": "怪物"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t314",
+                  "text": "安妮"
+                },
+                {
+                  "id": "mth1_c2_t315",
+                  "text": "大喊"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t312",
+                  "text": "A"
+                },
+                {
+                  "id": "mth1_c2_t313",
+                  "text": "monster"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t314",
+                  "text": "Annie"
+                },
+                {
+                  "id": "mth1_c2_t315",
+                  "text": "cried"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s46",
+              "zh": "她指向树屋的窗户。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t316",
+                  "text": "她"
+                },
+                {
+                  "id": "mth1_c2_t317",
+                  "text": "指向"
+                },
+                {
+                  "id": "mth1_c2_t318",
+                  "text": "向"
+                },
+                {
+                  "id": "mth1_c2_t319",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t320",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t321",
+                  "text": "窗户"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t316",
+                  "text": "She"
+                },
+                {
+                  "id": "mth1_c2_t317",
+                  "text": "pointed"
+                },
+                {
+                  "id": "mth1_c2_t318",
+                  "text": "to"
+                },
+                {
+                  "id": "mth1_c2_t319",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t320",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t321",
+                  "text": "window"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s47",
+              "zh": "“别装了，安妮，”杰克说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t322",
+                  "text": "停止"
+                },
+                {
+                  "id": "mth1_c2_t323",
+                  "text": "假装"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t324",
+                  "text": "安妮"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t325",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t326",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t322",
+                  "text": "Stop"
+                },
+                {
+                  "id": "mth1_c2_t323",
+                  "text": "pretending"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t324",
+                  "text": "Annie"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t325",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t326",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s48",
+              "zh": "“不，是真的！”安妮说。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t327",
+                  "text": "不"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t328",
+                  "text": "真的"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t329",
+                  "text": "说"
+                },
+                {
+                  "id": "mth1_c2_t330",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t327",
+                  "text": "No"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t328",
+                  "text": "really"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t329",
+                  "text": "said"
+                },
+                {
+                  "id": "mth1_c2_t330",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s49",
+              "zh": "杰克向窗外看去。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t331",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t332",
+                  "text": "向外看"
+                },
+                {
+                  "id": "mth1_c2_t333",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t334",
+                  "text": "窗户"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t331",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t332",
+                  "text": "looked out"
+                },
+                {
+                  "id": "mth1_c2_t333",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t334",
+                  "text": "window"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s50",
+              "zh": "一只巨大的生物正在树梢上方滑翔！",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t335",
+                  "text": "一只"
+                },
+                {
+                  "id": "mth1_c2_t336",
+                  "text": "巨大的"
+                },
+                {
+                  "id": "mth1_c2_t337",
+                  "text": "生物"
+                },
+                {
+                  "id": "mth1_c2_t338",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t339",
+                  "text": "滑翔"
+                },
+                {
+                  "id": "mth1_c2_t340",
+                  "text": "在……上方"
+                },
+                {
+                  "id": "mth1_c2_t341",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t342",
+                  "text": "树梢（们）"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t335",
+                  "text": "A"
+                },
+                {
+                  "id": "mth1_c2_t336",
+                  "text": "giant"
+                },
+                {
+                  "id": "mth1_c2_t337",
+                  "text": "creature"
+                },
+                {
+                  "id": "mth1_c2_t338",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t339",
+                  "text": "gliding"
+                },
+                {
+                  "id": "mth1_c2_t340",
+                  "text": "above"
+                },
+                {
+                  "id": "mth1_c2_t341",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t342",
+                  "text": "treetops"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s51",
+              "zh": "它后脑勺上长着一个长长的、古怪的头冠。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t343",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t344",
+                  "text": "长着"
+                },
+                {
+                  "id": "mth1_c2_t345",
+                  "text": "一个"
+                },
+                {
+                  "id": "mth1_c2_t346",
+                  "text": "长的"
+                },
+                {
+                  "text": "，",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t347",
+                  "text": "古怪的"
+                },
+                {
+                  "id": "mth1_c2_t348",
+                  "text": "头冠"
+                },
+                {
+                  "id": "mth1_c2_t349",
+                  "text": "在……上"
+                },
+                {
+                  "id": "mth1_c2_t350",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t351",
+                  "text": "后面"
+                },
+                {
+                  "id": "mth1_c2_t352",
+                  "text": "的"
+                },
+                {
+                  "id": "mth1_c2_t353",
+                  "text": "他的"
+                },
+                {
+                  "id": "mth1_c2_t354",
+                  "text": "头"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t343",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t344",
+                  "text": "had"
+                },
+                {
+                  "id": "mth1_c2_t345",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t346",
+                  "text": "long"
+                },
+                {
+                  "text": ",",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t347",
+                  "text": "weird"
+                },
+                {
+                  "id": "mth1_c2_t348",
+                  "text": "crest"
+                },
+                {
+                  "id": "mth1_c2_t349",
+                  "text": "on"
+                },
+                {
+                  "id": "mth1_c2_t350",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t351",
+                  "text": "back"
+                },
+                {
+                  "id": "mth1_c2_t352",
+                  "text": "of"
+                },
+                {
+                  "id": "mth1_c2_t353",
+                  "text": "his"
+                },
+                {
+                  "id": "mth1_c2_t354",
+                  "text": "head"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s52",
+              "zh": "一张细长的尖嘴。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t355",
+                  "text": "一张"
+                },
+                {
+                  "id": "mth1_c2_t356",
+                  "text": "细长的"
+                },
+                {
+                  "id": "mth1_c2_t357",
+                  "text": "喙"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t355",
+                  "text": "A"
+                },
+                {
+                  "id": "mth1_c2_t356",
+                  "text": "skinny"
+                },
+                {
+                  "id": "mth1_c2_t357",
+                  "text": "beak"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s53",
+              "zh": "还有一双像蝙蝠一样的巨大翅膀！",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t358",
+                  "text": "和"
+                },
+                {
+                  "id": "mth1_c2_t359",
+                  "text": "巨大的"
+                },
+                {
+                  "id": "mth1_c2_t360",
+                  "text": "像蝙蝠一样的"
+                },
+                {
+                  "id": "mth1_c2_t361",
+                  "text": "翅膀（们）"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t358",
+                  "text": "And"
+                },
+                {
+                  "id": "mth1_c2_t359",
+                  "text": "huge"
+                },
+                {
+                  "id": "mth1_c2_t360",
+                  "text": "bat-like"
+                },
+                {
+                  "id": "mth1_c2_t361",
+                  "text": "wings"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s54",
+              "zh": "那是一只活生生的真无齿翼龙！",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t362",
+                  "text": "它"
+                },
+                {
+                  "id": "mth1_c2_t363",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t364",
+                  "text": "一只"
+                },
+                {
+                  "id": "mth1_c2_t365",
+                  "text": "真正的"
+                },
+                {
+                  "id": "mth1_c2_t366",
+                  "text": "活生生的"
+                },
+                {
+                  "id": "mth1_c2_t367",
+                  "text": "无齿翼龙"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t362",
+                  "text": "It"
+                },
+                {
+                  "id": "mth1_c2_t363",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t364",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t365",
+                  "text": "real"
+                },
+                {
+                  "id": "mth1_c2_t366",
+                  "text": "live"
+                },
+                {
+                  "id": "mth1_c2_t367",
+                  "text": "Pteranodon"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s55",
+              "zh": "那只生物在空中划出一道弧线。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t368",
+                  "text": "这只"
+                },
+                {
+                  "id": "mth1_c2_t369",
+                  "text": "生物"
+                },
+                {
+                  "id": "mth1_c2_t370",
+                  "text": "呈弧线飞"
+                },
+                {
+                  "id": "mth1_c2_t371",
+                  "text": "穿过"
+                },
+                {
+                  "id": "mth1_c2_t372",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t373",
+                  "text": "天空"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t368",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t369",
+                  "text": "creature"
+                },
+                {
+                  "id": "mth1_c2_t370",
+                  "text": "curved"
+                },
+                {
+                  "id": "mth1_c2_t371",
+                  "text": "through"
+                },
+                {
+                  "id": "mth1_c2_t372",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t373",
+                  "text": "sky"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s56",
+              "zh": "他正笔直地朝树屋飞来。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t374",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t375",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t376",
+                  "text": "飞来"
+                },
+                {
+                  "id": "mth1_c2_t377",
+                  "text": "笔直地"
+                },
+                {
+                  "id": "mth1_c2_t378",
+                  "text": "朝向"
+                },
+                {
+                  "id": "mth1_c2_t379",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t380",
+                  "text": "树屋"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t374",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t375",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t376",
+                  "text": "coming"
+                },
+                {
+                  "id": "mth1_c2_t377",
+                  "text": "straight"
+                },
+                {
+                  "id": "mth1_c2_t378",
+                  "text": "toward"
+                },
+                {
+                  "id": "mth1_c2_t379",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t380",
+                  "text": "tree house"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s57",
+              "zh": "他看起来就像一架滑翔机！",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t381",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t382",
+                  "text": "看起来"
+                },
+                {
+                  "id": "mth1_c2_t383",
+                  "text": "像"
+                },
+                {
+                  "id": "mth1_c2_t384",
+                  "text": "一架"
+                },
+                {
+                  "id": "mth1_c2_t385",
+                  "text": "滑翔机"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t381",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t382",
+                  "text": "looked"
+                },
+                {
+                  "id": "mth1_c2_t383",
+                  "text": "like"
+                },
+                {
+                  "id": "mth1_c2_t384",
+                  "text": "a"
+                },
+                {
+                  "id": "mth1_c2_t385",
+                  "text": "glider plane"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s58",
+              "zh": "风开始刮了起来。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t386",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t387",
+                  "text": "风"
+                },
+                {
+                  "id": "mth1_c2_t388",
+                  "text": "开始"
+                },
+                {
+                  "id": "mth1_c2_t389",
+                  "text": "去"
+                },
+                {
+                  "id": "mth1_c2_t390",
+                  "text": "吹"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t386",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t387",
+                  "text": "wind"
+                },
+                {
+                  "id": "mth1_c2_t388",
+                  "text": "began"
+                },
+                {
+                  "id": "mth1_c2_t389",
+                  "text": "to"
+                },
+                {
+                  "id": "mth1_c2_t390",
+                  "text": "blow"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s59",
+              "zh": "树叶颤抖起来。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t391",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t392",
+                  "text": "树叶（们）"
+                },
+                {
+                  "id": "mth1_c2_t393",
+                  "text": "颤抖"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t391",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t392",
+                  "text": "leaves"
+                },
+                {
+                  "id": "mth1_c2_t393",
+                  "text": "trembled"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s60",
+              "zh": "突然，那只生物猛地向高空飞去。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t394",
+                  "text": "突然"
+                },
+                {
+                  "id": "mth1_c2_t395",
+                  "text": "这只"
+                },
+                {
+                  "id": "mth1_c2_t396",
+                  "text": "生物"
+                },
+                {
+                  "id": "mth1_c2_t397",
+                  "text": "向上高飞"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t394",
+                  "text": "Suddenly"
+                },
+                {
+                  "id": "mth1_c2_t395",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t396",
+                  "text": "creature"
+                },
+                {
+                  "id": "mth1_c2_t397",
+                  "text": "soared up"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s61",
+              "zh": "直冲高空。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t398",
+                  "text": "高高地"
+                },
+                {
+                  "id": "mth1_c2_t399",
+                  "text": "进入"
+                },
+                {
+                  "id": "mth1_c2_t400",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t401",
+                  "text": "天空"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t398",
+                  "text": "High"
+                },
+                {
+                  "id": "mth1_c2_t399",
+                  "text": "into"
+                },
+                {
+                  "id": "mth1_c2_t400",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t401",
+                  "text": "sky"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s62",
+              "zh": "杰克为了看它，差点从窗户摔出去。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t402",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t403",
+                  "text": "差点儿"
+                },
+                {
+                  "id": "mth1_c2_t404",
+                  "text": "摔出去"
+                },
+                {
+                  "id": "mth1_c2_t405",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t406",
+                  "text": "窗户"
+                },
+                {
+                  "id": "mth1_c2_t407",
+                  "text": "试图"
+                },
+                {
+                  "id": "mth1_c2_t408",
+                  "text": "去"
+                },
+                {
+                  "id": "mth1_c2_t409",
+                  "text": "看到"
+                },
+                {
+                  "id": "mth1_c2_t410",
+                  "text": "它"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t402",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t403",
+                  "text": "nearly"
+                },
+                {
+                  "id": "mth1_c2_t404",
+                  "text": "fell out"
+                },
+                {
+                  "id": "mth1_c2_t405",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t406",
+                  "text": "window"
+                },
+                {
+                  "id": "mth1_c2_t407",
+                  "text": "trying"
+                },
+                {
+                  "id": "mth1_c2_t408",
+                  "text": "to"
+                },
+                {
+                  "id": "mth1_c2_t409",
+                  "text": "see"
+                },
+                {
+                  "id": "mth1_c2_t410",
+                  "text": "it"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s63",
+              "zh": "风越刮越大。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t411",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t412",
+                  "text": "风"
+                },
+                {
+                  "id": "mth1_c2_t413",
+                  "text": "增强"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t411",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t412",
+                  "text": "wind"
+                },
+                {
+                  "id": "mth1_c2_t413",
+                  "text": "picked up"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s64",
+              "zh": "此刻风声呼呼作响。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t414",
+                  "text": "它"
+                },
+                {
+                  "id": "mth1_c2_t415",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t416",
+                  "text": "呼啸"
+                },
+                {
+                  "id": "mth1_c2_t417",
+                  "text": "现在"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t414",
+                  "text": "It"
+                },
+                {
+                  "id": "mth1_c2_t415",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t416",
+                  "text": "whistling"
+                },
+                {
+                  "id": "mth1_c2_t417",
+                  "text": "now"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s65",
+              "zh": "树屋开始旋转起来。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t418",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t419",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t420",
+                  "text": "开始"
+                },
+                {
+                  "id": "mth1_c2_t421",
+                  "text": "去"
+                },
+                {
+                  "id": "mth1_c2_t422",
+                  "text": "旋转"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t418",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t419",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t420",
+                  "text": "started"
+                },
+                {
+                  "id": "mth1_c2_t421",
+                  "text": "to"
+                },
+                {
+                  "id": "mth1_c2_t422",
+                  "text": "spin"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s66",
+              "zh": "“怎么回事？”杰克大喊。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t423",
+                  "text": "什么是"
+                },
+                {
+                  "id": "mth1_c2_t424",
+                  "text": "发生"
+                },
+                {
+                  "text": "？",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t425",
+                  "text": "大喊"
+                },
+                {
+                  "id": "mth1_c2_t426",
+                  "text": "杰克"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t423",
+                  "text": "What’s"
+                },
+                {
+                  "id": "mth1_c2_t424",
+                  "text": "happening"
+                },
+                {
+                  "text": "?",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t425",
+                  "text": "cried"
+                },
+                {
+                  "id": "mth1_c2_t426",
+                  "text": "Jack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s67",
+              "zh": "“趴下！”安妮喊道。",
+              "literalTokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t427",
+                  "text": "趴下"
+                },
+                {
+                  "text": "！",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t428",
+                  "text": "大喊"
+                },
+                {
+                  "id": "mth1_c2_t429",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "text": "“",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t427",
+                  "text": "Get down"
+                },
+                {
+                  "text": "!",
+                  "punct": true
+                },
+                {
+                  "text": "”",
+                  "punct": true
+                },
+                {
+                  "id": "mth1_c2_t428",
+                  "text": "shouted"
+                },
+                {
+                  "id": "mth1_c2_t429",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s68",
+              "zh": "她把他从窗边拉了回来。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t430",
+                  "text": "她"
+                },
+                {
+                  "id": "mth1_c2_t431",
+                  "text": "拉"
+                },
+                {
+                  "id": "mth1_c2_t432",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t433",
+                  "text": "回来"
+                },
+                {
+                  "id": "mth1_c2_t434",
+                  "text": "从"
+                },
+                {
+                  "id": "mth1_c2_t435",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t436",
+                  "text": "窗户"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t430",
+                  "text": "She"
+                },
+                {
+                  "id": "mth1_c2_t431",
+                  "text": "pulled"
+                },
+                {
+                  "id": "mth1_c2_t432",
+                  "text": "him"
+                },
+                {
+                  "id": "mth1_c2_t433",
+                  "text": "back"
+                },
+                {
+                  "id": "mth1_c2_t434",
+                  "text": "from"
+                },
+                {
+                  "id": "mth1_c2_t435",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t436",
+                  "text": "window"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s69",
+              "zh": "树屋在不停旋转。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t437",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t438",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t439",
+                  "text": "正在"
+                },
+                {
+                  "id": "mth1_c2_t440",
+                  "text": "旋转"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t437",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t438",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t439",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t440",
+                  "text": "spinning"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s70",
+              "zh": "越转越快。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t441",
+                  "text": "更快地"
+                },
+                {
+                  "id": "mth1_c2_t442",
+                  "text": "和"
+                },
+                {
+                  "id": "mth1_c2_t443",
+                  "text": "更快地"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t441",
+                  "text": "Faster"
+                },
+                {
+                  "id": "mth1_c2_t442",
+                  "text": "and"
+                },
+                {
+                  "id": "mth1_c2_t443",
+                  "text": "faster"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s71",
+              "zh": "杰克紧紧闭上眼睛。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t444",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t445",
+                  "text": "用力闭紧"
+                },
+                {
+                  "id": "mth1_c2_t446",
+                  "text": "他的"
+                },
+                {
+                  "id": "mth1_c2_t447",
+                  "text": "眼睛（们）"
+                },
+                {
+                  "id": "mth1_c2_t448",
+                  "text": "闭上的"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t444",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t445",
+                  "text": "squeezed"
+                },
+                {
+                  "id": "mth1_c2_t446",
+                  "text": "his"
+                },
+                {
+                  "id": "mth1_c2_t447",
+                  "text": "eyes"
+                },
+                {
+                  "id": "mth1_c2_t448",
+                  "text": "shut"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s72",
+              "zh": "他死死抓住安妮。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t449",
+                  "text": "他"
+                },
+                {
+                  "id": "mth1_c2_t450",
+                  "text": "紧紧抓住"
+                },
+                {
+                  "id": "mth1_c2_t451",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t449",
+                  "text": "He"
+                },
+                {
+                  "id": "mth1_c2_t450",
+                  "text": "held on to"
+                },
+                {
+                  "id": "mth1_c2_t451",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s73",
+              "zh": "接着，一切都静止了。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t452",
+                  "text": "接着"
+                },
+                {
+                  "id": "mth1_c2_t453",
+                  "text": "一切"
+                },
+                {
+                  "id": "mth1_c2_t454",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t455",
+                  "text": "静止的"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t452",
+                  "text": "Then"
+                },
+                {
+                  "id": "mth1_c2_t453",
+                  "text": "everything"
+                },
+                {
+                  "id": "mth1_c2_t454",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t455",
+                  "text": "still"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s74",
+              "zh": "彻底静止了。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t456",
+                  "text": "完全地"
+                },
+                {
+                  "id": "mth1_c2_t457",
+                  "text": "静止的"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t456",
+                  "text": "Absolutely"
+                },
+                {
+                  "id": "mth1_c2_t457",
+                  "text": "still"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s75",
+              "zh": "杰克睁开眼睛。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t458",
+                  "text": "杰克"
+                },
+                {
+                  "id": "mth1_c2_t459",
+                  "text": "睁开"
+                },
+                {
+                  "id": "mth1_c2_t460",
+                  "text": "他的"
+                },
+                {
+                  "id": "mth1_c2_t461",
+                  "text": "眼睛（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t458",
+                  "text": "Jack"
+                },
+                {
+                  "id": "mth1_c2_t459",
+                  "text": "opened"
+                },
+                {
+                  "id": "mth1_c2_t460",
+                  "text": "his"
+                },
+                {
+                  "id": "mth1_c2_t461",
+                  "text": "eyes"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s76",
+              "zh": "阳光斜斜地照进窗户。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t462",
+                  "text": "阳光"
+                },
+                {
+                  "id": "mth1_c2_t463",
+                  "text": "斜射"
+                },
+                {
+                  "id": "mth1_c2_t464",
+                  "text": "穿过"
+                },
+                {
+                  "id": "mth1_c2_t465",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t466",
+                  "text": "窗户"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t462",
+                  "text": "Sunlight"
+                },
+                {
+                  "id": "mth1_c2_t463",
+                  "text": "slanted"
+                },
+                {
+                  "id": "mth1_c2_t464",
+                  "text": "through"
+                },
+                {
+                  "id": "mth1_c2_t465",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t466",
+                  "text": "window"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s77",
+              "zh": "安妮还在。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t467",
+                  "text": "那里"
+                },
+                {
+                  "id": "mth1_c2_t468",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t469",
+                  "text": "安妮"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t467",
+                  "text": "There"
+                },
+                {
+                  "id": "mth1_c2_t468",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t469",
+                  "text": "Annie"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s78",
+              "zh": "书也还在。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t470",
+                  "text": "这些"
+                },
+                {
+                  "id": "mth1_c2_t471",
+                  "text": "书（们）"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t470",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t471",
+                  "text": "books"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            },
+            {
+              "id": "mth1_c2_s79",
+              "zh": "他的背包也还在。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t472",
+                  "text": "他的"
+                },
+                {
+                  "id": "mth1_c2_t473",
+                  "text": "背包"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t472",
+                  "text": "His"
+                },
+                {
+                  "id": "mth1_c2_t473",
+                  "text": "backpack"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s80",
+              "zh": "树屋仍然高高地架在一棵橡树上。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t474",
+                  "text": "这个"
+                },
+                {
+                  "id": "mth1_c2_t475",
+                  "text": "树屋"
+                },
+                {
+                  "id": "mth1_c2_t476",
+                  "text": "是"
+                },
+                {
+                  "id": "mth1_c2_t477",
+                  "text": "仍然"
+                },
+                {
+                  "id": "mth1_c2_t478",
+                  "text": "高高地"
+                },
+                {
+                  "id": "mth1_c2_t479",
+                  "text": "在……里"
+                },
+                {
+                  "id": "mth1_c2_t480",
+                  "text": "一棵"
+                },
+                {
+                  "id": "mth1_c2_t481",
+                  "text": "橡树"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t474",
+                  "text": "The"
+                },
+                {
+                  "id": "mth1_c2_t475",
+                  "text": "tree house"
+                },
+                {
+                  "id": "mth1_c2_t476",
+                  "text": "was"
+                },
+                {
+                  "id": "mth1_c2_t477",
+                  "text": "still"
+                },
+                {
+                  "id": "mth1_c2_t478",
+                  "text": "high up"
+                },
+                {
+                  "id": "mth1_c2_t479",
+                  "text": "in"
+                },
+                {
+                  "id": "mth1_c2_t480",
+                  "text": "an"
+                },
+                {
+                  "id": "mth1_c2_t481",
+                  "text": "oak tree"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "id": "mth1_c2_s81",
+              "zh": "但它已经不是同一棵橡树了。",
+              "literalTokens": [
+                {
+                  "id": "mth1_c2_t482",
+                  "text": "但是"
+                },
+                {
+                  "id": "mth1_c2_t483",
+                  "text": "它"
+                },
+                {
+                  "id": "mth1_c2_t484",
+                  "text": "不是"
+                },
+                {
+                  "id": "mth1_c2_t485",
+                  "text": "这"
+                },
+                {
+                  "id": "mth1_c2_t486",
+                  "text": "同一棵"
+                },
+                {
+                  "id": "mth1_c2_t487",
+                  "text": "橡树"
+                },
+                {
+                  "text": "。",
+                  "punct": true
+                }
+              ],
+              "tokens": [
+                {
+                  "id": "mth1_c2_t482",
+                  "text": "But"
+                },
+                {
+                  "id": "mth1_c2_t483",
+                  "text": "it"
+                },
+                {
+                  "id": "mth1_c2_t484",
+                  "text": "wasn’t"
+                },
+                {
+                  "id": "mth1_c2_t485",
+                  "text": "the"
+                },
+                {
+                  "id": "mth1_c2_t486",
+                  "text": "same"
+                },
+                {
+                  "id": "mth1_c2_t487",
+                  "text": "oak tree"
+                },
+                {
+                  "text": ".",
+                  "punct": true
+                }
+              ]
+            }
+          ]
+        ],
+        "words": {
+          "mth1_c2_t1": {
+            "word": "Chapter",
+            "phonetic": "/ˈtʃæptər/",
+            "pos": "名词",
+            "meaning": "章，章节",
+            "lemma": "本身即原型",
+            "grammar": "书里的每一章都叫 Chapter。"
+          },
+          "mth1_c2_t2": {
+            "word": "2",
+            "phonetic": "/tuː/",
+            "pos": "数词",
+            "meaning": "二，第2",
+            "lemma": "two",
+            "grammar": "章节编号。"
+          },
+          "mth1_c2_t3": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t4": {
+            "word": "Monster",
+            "phonetic": "/ˈmɑːnstər/",
+            "pos": "名词",
+            "meaning": "怪物，怪兽",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词，指让人害怕的庞然大物。"
+          },
+          "mth1_c2_t5": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t6": {
+            "word": "crawled",
+            "phonetic": "/krɔːld/",
+            "pos": "动词（过去式）",
+            "meaning": "爬，爬行",
+            "lemma": "crawl",
+            "grammar": "crawl 后面加 ed 变成过去式，表示过去“爬过”。"
+          },
+          "mth1_c2_t7": {
+            "word": "through",
+            "phonetic": "/θruː/",
+            "pos": "介词",
+            "meaning": "穿过，通过",
+            "lemma": "本身即原型",
+            "grammar": "表示从洞口或通道中间穿过去。"
+          },
+          "mth1_c2_t8": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t9": {
+            "word": "hole",
+            "phonetic": "/hoʊl/",
+            "pos": "名词",
+            "meaning": "洞，孔",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词，指树屋地板上的入口洞。"
+          },
+          "mth1_c2_t10": {
+            "word": "in",
+            "phonetic": "/ɪn/",
+            "pos": "介词",
+            "meaning": "在……里面",
+            "lemma": "本身即原型",
+            "grammar": "表示位置在某个空间或物体里面。"
+          },
+          "mth1_c2_t11": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t12": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t13": {
+            "word": "floor",
+            "phonetic": "/flɔːr/",
+            "pos": "名词",
+            "meaning": "地板，地面",
+            "lemma": "本身即原型",
+            "grammar": "tree house floor 指“树屋的地板”。"
+          },
+          "mth1_c2_t14": {
+            "word": "Wow",
+            "phonetic": "/waʊ/",
+            "pos": "感叹词",
+            "meaning": "哇，天哪",
+            "lemma": "本身即原型",
+            "grammar": "表示惊讶或赞叹的语气词。"
+          },
+          "mth1_c2_t15": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t16": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t17": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t18": {
+            "word": "filled with",
+            "phonetic": "/fɪld wɪð/",
+            "pos": "动词短语",
+            "meaning": "装满，充满",
+            "lemma": "fill with",
+            "grammar": "be filled with 是固定搭配，意思是“里面装满了……”。",
+            "parts": [
+              {
+                "word": "filled",
+                "phonetic": "/fɪld/",
+                "pos": "过去分词",
+                "meaning": "装满（原型 fill）"
+              },
+              {
+                "word": "with",
+                "phonetic": "/wɪð/",
+                "pos": "介词",
+                "meaning": "用，以"
+              }
+            ]
+          },
+          "mth1_c2_t19": {
+            "word": "books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t20": {
+            "word": "Books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t21": {
+            "word": "everywhere",
+            "phonetic": "/ˈɛvriwɛr/",
+            "pos": "副词",
+            "meaning": "到处，处处",
+            "lemma": "本身即原型",
+            "grammar": "every（每个）+ where（地方）= 到处都是。"
+          },
+          "mth1_c2_t22": {
+            "word": "Very",
+            "phonetic": "/ˈvɛri/",
+            "pos": "副词",
+            "meaning": "非常，很",
+            "lemma": "本身即原型",
+            "grammar": "放在形容词前面加强程度。"
+          },
+          "mth1_c2_t23": {
+            "word": "old",
+            "phonetic": "/oʊld/",
+            "pos": "形容词",
+            "meaning": "旧的，古老的",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的名词 books。"
+          },
+          "mth1_c2_t24": {
+            "word": "books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t25": {
+            "word": "with",
+            "phonetic": "/wɪð/",
+            "pos": "介词",
+            "meaning": "带有，有着",
+            "lemma": "本身即原型",
+            "grammar": "表示“带有某种特征或封面”。"
+          },
+          "mth1_c2_t26": {
+            "word": "dusty",
+            "phonetic": "/ˈdʌsti/",
+            "pos": "形容词",
+            "meaning": "满是灰尘的，落满灰的",
+            "lemma": "dust",
+            "grammar": "dust（灰尘）加 y 变成形容词 dusty。"
+          },
+          "mth1_c2_t27": {
+            "word": "covers",
+            "phonetic": "/ˈkʌvərz/",
+            "pos": "名词（复数）",
+            "meaning": "封面",
+            "lemma": "cover",
+            "grammar": "多本书有多个封面，所以 cover 加 s 变复数。"
+          },
+          "mth1_c2_t28": {
+            "word": "New",
+            "phonetic": "/nuː/",
+            "pos": "形容词",
+            "meaning": "新的",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的名词 books。"
+          },
+          "mth1_c2_t29": {
+            "word": "books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t30": {
+            "word": "with",
+            "phonetic": "/wɪð/",
+            "pos": "介词",
+            "meaning": "带有，有着",
+            "lemma": "本身即原型",
+            "grammar": "表示“带有某种特征或封面”。"
+          },
+          "mth1_c2_t31": {
+            "word": "shiny",
+            "phonetic": "/ˈʃaɪni/",
+            "pos": "形容词",
+            "meaning": "闪亮的，有光泽的",
+            "lemma": "shine",
+            "grammar": "由 shine（发光）变化而来的形容词。"
+          },
+          "mth1_c2_t32": {
+            "word": "bright",
+            "phonetic": "/braɪt/",
+            "pos": "形容词",
+            "meaning": "鲜艳的，明亮的",
+            "lemma": "本身即原型",
+            "grammar": "形容封面颜色鲜亮。"
+          },
+          "mth1_c2_t33": {
+            "word": "covers",
+            "phonetic": "/ˈkʌvərz/",
+            "pos": "名词（复数）",
+            "meaning": "封面",
+            "lemma": "cover",
+            "grammar": "多本书有多个封面，所以 cover 加 s 变复数。"
+          },
+          "mth1_c2_t34": {
+            "word": "Look",
+            "phonetic": "/lʊk/",
+            "pos": "动词（原型）",
+            "meaning": "看，瞧",
+            "lemma": "本身即原型",
+            "grammar": "单独放句首提醒别人看，用动词原型。"
+          },
+          "mth1_c2_t35": {
+            "word": "You",
+            "phonetic": "/juː/",
+            "pos": "代词",
+            "meaning": "你，你们",
+            "lemma": "本身即原型",
+            "grammar": "作主语或宾语。"
+          },
+          "mth1_c2_t36": {
+            "word": "can",
+            "phonetic": "/kæn/",
+            "pos": "情态动词",
+            "meaning": "能够，可以",
+            "lemma": "本身即原型",
+            "grammar": "情态动词后面必须接动词原型。"
+          },
+          "mth1_c2_t37": {
+            "word": "see",
+            "phonetic": "/siː/",
+            "pos": "动词（原型）",
+            "meaning": "看见，看到",
+            "lemma": "本身即原型",
+            "grammar": "跟在 can 或 to 后面保持动词原型。"
+          },
+          "mth1_c2_t38": {
+            "word": "far",
+            "phonetic": "/fɑːr/",
+            "pos": "副词",
+            "meaning": "远，遥远地",
+            "lemma": "本身即原型",
+            "grammar": "far, far away 表示“非常非常远”。"
+          },
+          "mth1_c2_t39": {
+            "word": "far",
+            "phonetic": "/fɑːr/",
+            "pos": "副词",
+            "meaning": "远，遥远地",
+            "lemma": "本身即原型",
+            "grammar": "far, far away 表示“非常非常远”。"
+          },
+          "mth1_c2_t40": {
+            "word": "away",
+            "phonetic": "/əˈweɪ/",
+            "pos": "副词",
+            "meaning": "离开，在远处",
+            "lemma": "本身即原型",
+            "grammar": "far away 是固定搭配，“在很远的地方”。"
+          },
+          "mth1_c2_t41": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t42": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t43": {
+            "word": "She",
+            "phonetic": "/ʃiː/",
+            "pos": "代词",
+            "meaning": "她（指安妮）",
+            "lemma": "本身即原型",
+            "grammar": "女性单数第三人称主格。"
+          },
+          "mth1_c2_t44": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t45": {
+            "word": "peering out",
+            "phonetic": "/ˈpɪrɪŋ aʊt/",
+            "pos": "动词短语（现在分词）",
+            "meaning": "向外探头看，仔细往外看",
+            "lemma": "peer out",
+            "grammar": "was peering out 表示“当时正往窗外张望”。",
+            "parts": [
+              {
+                "word": "peering",
+                "phonetic": "/ˈpɪrɪŋ/",
+                "pos": "现在分词",
+                "meaning": "探看（原型 peer）"
+              },
+              {
+                "word": "out",
+                "phonetic": "/aʊt/",
+                "pos": "副词",
+                "meaning": "向外"
+              }
+            ]
+          },
+          "mth1_c2_t46": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t47": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t48": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t49": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t50": {
+            "word": "looked out",
+            "phonetic": "/lʊkt aʊt/",
+            "pos": "动词短语（过去式）",
+            "meaning": "向……外看",
+            "lemma": "look out",
+            "grammar": "look 加 ed 变成过去式 looked，out 表示“向外”。",
+            "parts": [
+              {
+                "word": "looked",
+                "phonetic": "/lʊkt/",
+                "pos": "动词（过去式）",
+                "meaning": "看（原型 look）"
+              },
+              {
+                "word": "out",
+                "phonetic": "/aʊt/",
+                "pos": "副词",
+                "meaning": "向外"
+              }
+            ]
+          },
+          "mth1_c2_t51": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t52": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t53": {
+            "word": "with",
+            "phonetic": "/wɪð/",
+            "pos": "介词",
+            "meaning": "带有，有着",
+            "lemma": "本身即原型",
+            "grammar": "表示“带有某种特征或封面”。"
+          },
+          "mth1_c2_t54": {
+            "word": "her",
+            "phonetic": "/hɜːr/",
+            "pos": "代词（宾格）",
+            "meaning": "她",
+            "lemma": "she",
+            "grammar": "跟在介词 with 后面作宾语时，she 要变成 her。"
+          },
+          "mth1_c2_t55": {
+            "word": "Down below",
+            "phonetic": "/daʊn bɪˈloʊ/",
+            "pos": "副词短语",
+            "meaning": "在下面，在下方",
+            "lemma": "本身即原型",
+            "grammar": "down（向下）+ below（在下面），强调从树屋往底下看。",
+            "parts": [
+              {
+                "word": "down",
+                "phonetic": "/daʊn/",
+                "pos": "副词",
+                "meaning": "向下"
+              },
+              {
+                "word": "below",
+                "phonetic": "/bɪˈloʊ/",
+                "pos": "副词",
+                "meaning": "在下面"
+              }
+            ]
+          },
+          "mth1_c2_t56": {
+            "word": "were",
+            "phonetic": "/wɜːr/",
+            "pos": "be 动词（过去式复数）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "are 的过去式，主语是复数（如 they / tops / bookmarks）时用 were。"
+          },
+          "mth1_c2_t57": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t58": {
+            "word": "tops",
+            "phonetic": "/tɑːps/",
+            "pos": "名词（复数）",
+            "meaning": "顶部，树梢",
+            "lemma": "top",
+            "grammar": "不止一棵树的顶部，所以 top 加 s 变复数。"
+          },
+          "mth1_c2_t59": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t60": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t61": {
+            "word": "other",
+            "phonetic": "/ˈʌðər/",
+            "pos": "形容词",
+            "meaning": "其他的，别的",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t62": {
+            "word": "trees",
+            "phonetic": "/triːz/",
+            "pos": "名词（复数）",
+            "meaning": "树",
+            "lemma": "tree",
+            "grammar": "tree 加 s 变成复数“树木”。"
+          },
+          "mth1_c2_t63": {
+            "word": "In the distance",
+            "phonetic": "/ɪn ðə ˈdɪstəns/",
+            "pos": "介词短语",
+            "meaning": "在远处",
+            "lemma": "本身即原型",
+            "grammar": "固定表达，意思是“在远方”。",
+            "parts": [
+              {
+                "word": "in",
+                "phonetic": "/ɪn/",
+                "pos": "介词",
+                "meaning": "在……里"
+              },
+              {
+                "word": "the",
+                "phonetic": "/ðə/",
+                "pos": "定冠词",
+                "meaning": "这个"
+              },
+              {
+                "word": "distance",
+                "phonetic": "/ˈdɪstəns/",
+                "pos": "名词",
+                "meaning": "距离，远处"
+              }
+            ]
+          },
+          "mth1_c2_t64": {
+            "word": "he",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t65": {
+            "word": "saw",
+            "phonetic": "/sɔː/",
+            "pos": "动词（过去式）",
+            "meaning": "看见",
+            "lemma": "see",
+            "grammar": "see（看见）是不规则动词，过去式是 saw。"
+          },
+          "mth1_c2_t66": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t67": {
+            "word": "Frog Creek",
+            "phonetic": "/frɔːɡ kriːk/",
+            "pos": "专有名词（地名）",
+            "meaning": "蛙溪镇（故事发生的小镇名）",
+            "lemma": "本身即原型",
+            "grammar": "Frog 是“青蛙”，Creek 是“小溪”，合起来是小镇地名。",
+            "parts": [
+              {
+                "word": "Frog",
+                "phonetic": "/frɔːɡ/",
+                "pos": "名词",
+                "meaning": "青蛙"
+              },
+              {
+                "word": "Creek",
+                "phonetic": "/kriːk/",
+                "pos": "名词",
+                "meaning": "小溪"
+              }
+            ]
+          },
+          "mth1_c2_t68": {
+            "word": "library",
+            "phonetic": "/ˈlaɪbrɛri/",
+            "pos": "名词",
+            "meaning": "图书馆",
+            "lemma": "本身即原型",
+            "grammar": "Frog Creek library 指“蛙溪镇图书馆”。"
+          },
+          "mth1_c2_t69": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t70": {
+            "word": "elementary school",
+            "phonetic": "/ˌɛlɪˈmɛntəri skuːl/",
+            "pos": "名词短语",
+            "meaning": "小学",
+            "lemma": "本身即原型",
+            "grammar": "elementary 是“初级的”，school 是“学校”，合起来就是“小学”。",
+            "parts": [
+              {
+                "word": "elementary",
+                "phonetic": "/ˌɛlɪˈmɛntəri/",
+                "pos": "形容词",
+                "meaning": "初级的，基础的"
+              },
+              {
+                "word": "school",
+                "phonetic": "/skuːl/",
+                "pos": "名词",
+                "meaning": "学校"
+              }
+            ]
+          },
+          "mth1_c2_t71": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t72": {
+            "word": "park",
+            "phonetic": "/pɑːrk/",
+            "pos": "名词",
+            "meaning": "公园",
+            "lemma": "本身即原型",
+            "grammar": "指镇上的公园。"
+          },
+          "mth1_c2_t73": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t74": {
+            "word": "pointed",
+            "phonetic": "/ˈpɔɪntɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "指，指向",
+            "lemma": "point",
+            "grammar": "point 加 ed 变成过去式 pointed。"
+          },
+          "mth1_c2_t75": {
+            "word": "in",
+            "phonetic": "/ɪn/",
+            "pos": "介词",
+            "meaning": "在……里面",
+            "lemma": "本身即原型",
+            "grammar": "表示位置在某个空间或物体里面。"
+          },
+          "mth1_c2_t76": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t77": {
+            "word": "other",
+            "phonetic": "/ˈʌðər/",
+            "pos": "形容词",
+            "meaning": "其他的，别的",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t78": {
+            "word": "direction",
+            "phonetic": "/dəˈrɛkʃən/",
+            "pos": "名词",
+            "meaning": "方向",
+            "lemma": "本身即原型",
+            "grammar": "the other direction 表示“另一个方向”。"
+          },
+          "mth1_c2_t79": {
+            "word": "There’s",
+            "phonetic": "/ðɛrz/",
+            "pos": "缩写（There is）",
+            "meaning": "那里有，那是",
+            "lemma": "there is",
+            "grammar": "There is 的缩写形式，指代远处的某物。"
+          },
+          "mth1_c2_t80": {
+            "word": "our",
+            "phonetic": "/ˈaʊər/",
+            "pos": "物主代词",
+            "meaning": "我们的",
+            "lemma": "we",
+            "grammar": "修饰后面的名词 house。"
+          },
+          "mth1_c2_t81": {
+            "word": "house",
+            "phonetic": "/haʊs/",
+            "pos": "名词",
+            "meaning": "房子，家",
+            "lemma": "本身即原型",
+            "grammar": "指杰克和安妮的家。"
+          },
+          "mth1_c2_t82": {
+            "word": "she",
+            "phonetic": "/ʃiː/",
+            "pos": "代词",
+            "meaning": "她（指安妮）",
+            "lemma": "本身即原型",
+            "grammar": "女性单数第三人称主格。"
+          },
+          "mth1_c2_t83": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t84": {
+            "word": "Sure enough",
+            "phonetic": "/ʃʊr ɪˈnʌf/",
+            "pos": "固定短语",
+            "meaning": "果然，不出所料",
+            "lemma": "本身即原型",
+            "grammar": "常见口语短语，表示“真的和说的一样”。",
+            "parts": [
+              {
+                "word": "sure",
+                "phonetic": "/ʃʊr/",
+                "pos": "形容词",
+                "meaning": "确定的"
+              },
+              {
+                "word": "enough",
+                "phonetic": "/ɪˈnʌf/",
+                "pos": "副词",
+                "meaning": "足够地"
+              }
+            ]
+          },
+          "mth1_c2_t85": {
+            "word": "There",
+            "phonetic": "/ðɛr/",
+            "pos": "副词",
+            "meaning": "那里",
+            "lemma": "本身即原型",
+            "grammar": "引导存在句，表示“在那里有……”。"
+          },
+          "mth1_c2_t86": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t87": {
+            "word": "their",
+            "phonetic": "/ðɛr/",
+            "pos": "物主代词",
+            "meaning": "他们的",
+            "lemma": "they",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t88": {
+            "word": "white",
+            "phonetic": "/waɪt/",
+            "pos": "形容词",
+            "meaning": "白色的",
+            "lemma": "本身即原型",
+            "grammar": "颜色形容词，修饰房子。"
+          },
+          "mth1_c2_t89": {
+            "word": "wooden",
+            "phonetic": "/ˈwʊdən/",
+            "pos": "形容词",
+            "meaning": "木制的，木头的",
+            "lemma": "wood",
+            "grammar": "wood（木头）加 -en 变成形容词“木制的”。"
+          },
+          "mth1_c2_t90": {
+            "word": "house",
+            "phonetic": "/haʊs/",
+            "pos": "名词",
+            "meaning": "房子，家",
+            "lemma": "本身即原型",
+            "grammar": "指杰克和安妮的家。"
+          },
+          "mth1_c2_t91": {
+            "word": "with",
+            "phonetic": "/wɪð/",
+            "pos": "介词",
+            "meaning": "带有，有着",
+            "lemma": "本身即原型",
+            "grammar": "表示“带有某种特征或封面”。"
+          },
+          "mth1_c2_t92": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t93": {
+            "word": "green",
+            "phonetic": "/ɡriːn/",
+            "pos": "形容词",
+            "meaning": "绿色的",
+            "lemma": "本身即原型",
+            "grammar": "修饰门廊。"
+          },
+          "mth1_c2_t94": {
+            "word": "porch",
+            "phonetic": "/pɔːrtʃ/",
+            "pos": "名词",
+            "meaning": "门廊，走廊",
+            "lemma": "本身即原型",
+            "grammar": "美式房屋门口带顶棚的小平台。"
+          },
+          "mth1_c2_t95": {
+            "word": "Next door",
+            "phonetic": "/nɛkst dɔːr/",
+            "pos": "副词短语",
+            "meaning": "在隔壁，邻居家",
+            "lemma": "本身即原型",
+            "grammar": "next（紧挨着的）+ door（门）= 隔壁。",
+            "parts": [
+              {
+                "word": "next",
+                "phonetic": "/nɛkst/",
+                "pos": "形容词",
+                "meaning": "下一个，紧挨着的"
+              },
+              {
+                "word": "door",
+                "phonetic": "/dɔːr/",
+                "pos": "名词",
+                "meaning": "门"
+              }
+            ]
+          },
+          "mth1_c2_t96": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t97": {
+            "word": "their",
+            "phonetic": "/ðɛr/",
+            "pos": "物主代词",
+            "meaning": "他们的",
+            "lemma": "they",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t98": {
+            "word": "neighbor’s",
+            "phonetic": "/ˈneɪbərz/",
+            "pos": "名词所有格",
+            "meaning": "邻居的",
+            "lemma": "neighbor",
+            "grammar": "neighbor（邻居）后面加 's 表示“邻居的”。"
+          },
+          "mth1_c2_t99": {
+            "word": "black",
+            "phonetic": "/blæk/",
+            "pos": "形容词",
+            "meaning": "黑色的",
+            "lemma": "本身即原型",
+            "grammar": "修饰狗的颜色。"
+          },
+          "mth1_c2_t100": {
+            "word": "dog",
+            "phonetic": "/dɔːɡ/",
+            "pos": "名词",
+            "meaning": "狗",
+            "lemma": "本身即原型",
+            "grammar": "单数名词。"
+          },
+          "mth1_c2_t101": {
+            "word": "Henry",
+            "phonetic": "/ˈhɛnri/",
+            "pos": "专有名词（宠物名）",
+            "meaning": "亨利（邻居家黑狗的名字）",
+            "lemma": "本身即原型",
+            "grammar": "宠物名字也属于专有名词，首字母大写。"
+          },
+          "mth1_c2_t102": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t103": {
+            "word": "looked",
+            "phonetic": "/lʊkt/",
+            "pos": "动词（过去式）",
+            "meaning": "看起来",
+            "lemma": "look",
+            "grammar": "look 后面接形容词 tiny，表示“看起来很小”。"
+          },
+          "mth1_c2_t104": {
+            "word": "very",
+            "phonetic": "/ˈvɛri/",
+            "pos": "副词",
+            "meaning": "非常，很",
+            "lemma": "本身即原型",
+            "grammar": "放在形容词前面加强程度。"
+          },
+          "mth1_c2_t105": {
+            "word": "tiny",
+            "phonetic": "/ˈtaɪni/",
+            "pos": "形容词",
+            "meaning": "极小的，微小的",
+            "lemma": "本身即原型",
+            "grammar": "从高处往下看，狗显得非常小。"
+          },
+          "mth1_c2_t106": {
+            "word": "Hi",
+            "phonetic": "/haɪ/",
+            "pos": "感叹词",
+            "meaning": "嗨，你好",
+            "lemma": "本身即原型",
+            "grammar": "打招呼用语。"
+          },
+          "mth1_c2_t107": {
+            "word": "Henry",
+            "phonetic": "/ˈhɛnri/",
+            "pos": "专有名词（宠物名）",
+            "meaning": "亨利（邻居家黑狗的名字）",
+            "lemma": "本身即原型",
+            "grammar": "宠物名字也属于专有名词，首字母大写。"
+          },
+          "mth1_c2_t108": {
+            "word": "shouted",
+            "phonetic": "/ˈʃaʊtɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "喊叫，大喊",
+            "lemma": "shout",
+            "grammar": "shout 加 ed 变成过去式 shouted。"
+          },
+          "mth1_c2_t109": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t110": {
+            "word": "Shush",
+            "phonetic": "/ʃʌʃ/",
+            "pos": "感叹词",
+            "meaning": "嘘，小声点",
+            "lemma": "本身即原型",
+            "grammar": "让人安静、别出声的拟声词。"
+          },
+          "mth1_c2_t111": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t112": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t113": {
+            "word": "We’re",
+            "phonetic": "/wɪr/",
+            "pos": "缩写（We are）",
+            "meaning": "我们是",
+            "lemma": "we are",
+            "grammar": "We are 的缩写形式。"
+          },
+          "mth1_c2_t114": {
+            "word": "not",
+            "phonetic": "/nɑːt/",
+            "pos": "副词",
+            "meaning": "不",
+            "lemma": "本身即原型",
+            "grammar": "放在 be 动词后面构成否定。"
+          },
+          "mth1_c2_t115": {
+            "word": "supposed to",
+            "phonetic": "/səˈpoʊzd tuː/",
+            "pos": "固定搭配",
+            "meaning": "应该，被允许",
+            "lemma": "suppose",
+            "grammar": "be not supposed to do 表示“不应该做 / 不被允许做”。",
+            "parts": [
+              {
+                "word": "supposed",
+                "phonetic": "/səˈpoʊzd/",
+                "pos": "形容词/过去分词",
+                "meaning": "被期望的，应当的"
+              },
+              {
+                "word": "to",
+                "phonetic": "/tuː/",
+                "pos": "不定式符号",
+                "meaning": "去"
+              }
+            ]
+          },
+          "mth1_c2_t116": {
+            "word": "be",
+            "phonetic": "/biː/",
+            "pos": "be 动词（原型）",
+            "meaning": "在，是",
+            "lemma": "本身即原型",
+            "grammar": "跟在 to 后面保持原型 be。"
+          },
+          "mth1_c2_t117": {
+            "word": "up here",
+            "phonetic": "/ʌp hɪr/",
+            "pos": "副词短语",
+            "meaning": "在上面这里",
+            "lemma": "本身即原型",
+            "grammar": "up（在上面）+ here（这里），指在树屋上面。",
+            "parts": [
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "向上，在上面"
+              },
+              {
+                "word": "here",
+                "phonetic": "/hɪr/",
+                "pos": "副词",
+                "meaning": "这里"
+              }
+            ]
+          },
+          "mth1_c2_t118": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t119": {
+            "word": "glanced around",
+            "phonetic": "/ɡlænst əˈraʊnd/",
+            "pos": "动词短语（过去式）",
+            "meaning": "环顾四周，扫视周围",
+            "lemma": "glance around",
+            "grammar": "glance 是“快速看一眼”，around 是“四周”。",
+            "parts": [
+              {
+                "word": "glanced",
+                "phonetic": "/ɡlænst/",
+                "pos": "动词（过去式）",
+                "meaning": "扫视（原型 glance）"
+              },
+              {
+                "word": "around",
+                "phonetic": "/əˈraʊnd/",
+                "pos": "副词",
+                "meaning": "向四周"
+              }
+            ]
+          },
+          "mth1_c2_t120": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t121": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t122": {
+            "word": "again",
+            "phonetic": "/əˈɡɛn/",
+            "pos": "副词",
+            "meaning": "再次，又",
+            "lemma": "本身即原型",
+            "grammar": "表示动作再一次发生。"
+          },
+          "mth1_c2_t123": {
+            "word": "I",
+            "phonetic": "/aɪ/",
+            "pos": "代词",
+            "meaning": "我",
+            "lemma": "本身即原型",
+            "grammar": "第一人称单数主格，永远要大写。"
+          },
+          "mth1_c2_t124": {
+            "word": "wonder",
+            "phonetic": "/ˈwʌndər/",
+            "pos": "动词（原型）",
+            "meaning": "想知道，好奇",
+            "lemma": "本身即原型",
+            "grammar": "I wonder ... 表示“我真想知道……”。"
+          },
+          "mth1_c2_t125": {
+            "word": "who",
+            "phonetic": "/huː/",
+            "pos": "疑问代词",
+            "meaning": "谁",
+            "lemma": "本身即原型",
+            "grammar": "用来询问人。"
+          },
+          "mth1_c2_t126": {
+            "word": "owns",
+            "phonetic": "/oʊnz/",
+            "pos": "动词（第三人称单数）",
+            "meaning": "拥有，归……所有",
+            "lemma": "own",
+            "grammar": "who 作主语视为单数，所以 own 加 s 变成 owns。"
+          },
+          "mth1_c2_t127": {
+            "word": "all",
+            "phonetic": "/ɔːl/",
+            "pos": "限定词",
+            "meaning": "所有的，全部",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的 these books。"
+          },
+          "mth1_c2_t128": {
+            "word": "these",
+            "phonetic": "/ðiːz/",
+            "pos": "指示代词",
+            "meaning": "这些",
+            "lemma": "this",
+            "grammar": "this（这个）的复数形式。"
+          },
+          "mth1_c2_t129": {
+            "word": "books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t130": {
+            "word": "he",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t131": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t132": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t133": {
+            "word": "noticed",
+            "phonetic": "/ˈnoʊtɪst/",
+            "pos": "动词（过去式）",
+            "meaning": "注意到，发现",
+            "lemma": "notice",
+            "grammar": "notice 加 d 变成过去式 noticed。"
+          },
+          "mth1_c2_t134": {
+            "word": "bookmarks",
+            "phonetic": "/ˈbʊkmɑːrks/",
+            "pos": "名词（复数）",
+            "meaning": "书签",
+            "lemma": "bookmark",
+            "grammar": "book（书）+ mark（标记）= 书签；加 s 表示多个。"
+          },
+          "mth1_c2_t135": {
+            "word": "were",
+            "phonetic": "/wɜːr/",
+            "pos": "be 动词（过去式复数）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "are 的过去式，主语是复数（如 they / tops / bookmarks）时用 were。"
+          },
+          "mth1_c2_t136": {
+            "word": "sticking out",
+            "phonetic": "/ˈstɪkɪŋ aʊt/",
+            "pos": "动词短语（现在分词）",
+            "meaning": "伸出来，露出来",
+            "lemma": "stick out",
+            "grammar": "书签露在书页外面。",
+            "parts": [
+              {
+                "word": "sticking",
+                "phonetic": "/ˈstɪkɪŋ/",
+                "pos": "现在分词",
+                "meaning": "伸出（原型 stick）"
+              },
+              {
+                "word": "out",
+                "phonetic": "/aʊt/",
+                "pos": "副词",
+                "meaning": "向外"
+              }
+            ]
+          },
+          "mth1_c2_t137": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t138": {
+            "word": "many",
+            "phonetic": "/ˈmɛni/",
+            "pos": "代词/限定词",
+            "meaning": "许多",
+            "lemma": "本身即原型",
+            "grammar": "many of them 表示“它们中的许多（书）”。"
+          },
+          "mth1_c2_t139": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t140": {
+            "word": "them",
+            "phonetic": "/ðɛm/",
+            "pos": "代词（宾格）",
+            "meaning": "它们",
+            "lemma": "they",
+            "grammar": "跟在介词 of 后面，用宾格 them。"
+          },
+          "mth1_c2_t141": {
+            "word": "I",
+            "phonetic": "/aɪ/",
+            "pos": "代词",
+            "meaning": "我",
+            "lemma": "本身即原型",
+            "grammar": "第一人称单数主格，永远要大写。"
+          },
+          "mth1_c2_t142": {
+            "word": "like",
+            "phonetic": "/laɪk/",
+            "pos": "动词（原型）",
+            "meaning": "喜欢",
+            "lemma": "本身即原型",
+            "grammar": "主语是 I，一般现在时用原型。"
+          },
+          "mth1_c2_t143": {
+            "word": "this",
+            "phonetic": "/ðɪs/",
+            "pos": "指示代词",
+            "meaning": "这个，这",
+            "lemma": "本身即原型",
+            "grammar": "指代近处的事物。"
+          },
+          "mth1_c2_t144": {
+            "word": "one",
+            "phonetic": "/wʌn/",
+            "pos": "代词",
+            "meaning": "一本，一个",
+            "lemma": "本身即原型",
+            "grammar": "代替前面提到过的 book，避免重复。"
+          },
+          "mth1_c2_t145": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t146": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t147": {
+            "word": "She",
+            "phonetic": "/ʃiː/",
+            "pos": "代词",
+            "meaning": "她（指安妮）",
+            "lemma": "本身即原型",
+            "grammar": "女性单数第三人称主格。"
+          },
+          "mth1_c2_t148": {
+            "word": "held up",
+            "phonetic": "/hɛld ʌp/",
+            "pos": "动词短语（过去式）",
+            "meaning": "举起，拿起来",
+            "lemma": "hold up",
+            "grammar": "hold 的不规则过去式是 held。",
+            "parts": [
+              {
+                "word": "held",
+                "phonetic": "/hɛld/",
+                "pos": "动词（过去式）",
+                "meaning": "拿着（原型 hold）"
+              },
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "向上"
+              }
+            ]
+          },
+          "mth1_c2_t149": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t150": {
+            "word": "book",
+            "phonetic": "/bʊk/",
+            "pos": "名词",
+            "meaning": "书",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词。"
+          },
+          "mth1_c2_t151": {
+            "word": "with",
+            "phonetic": "/wɪð/",
+            "pos": "介词",
+            "meaning": "带有，有着",
+            "lemma": "本身即原型",
+            "grammar": "表示“带有某种特征或封面”。"
+          },
+          "mth1_c2_t152": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t153": {
+            "word": "castle",
+            "phonetic": "/ˈkæsəl/",
+            "pos": "名词",
+            "meaning": "城堡",
+            "lemma": "本身即原型",
+            "grammar": "注意字母 t 不发音！"
+          },
+          "mth1_c2_t154": {
+            "word": "on",
+            "phonetic": "/ɑːn/",
+            "pos": "介词",
+            "meaning": "在……上面",
+            "lemma": "本身即原型",
+            "grammar": "画在封面上用介词 on。"
+          },
+          "mth1_c2_t155": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t156": {
+            "word": "cover",
+            "phonetic": "/ˈkʌvər/",
+            "pos": "名词",
+            "meaning": "封面",
+            "lemma": "本身即原型",
+            "grammar": "指一本书的封面。"
+          },
+          "mth1_c2_t157": {
+            "word": "Here’s",
+            "phonetic": "/hɪrz/",
+            "pos": "缩写（Here is）",
+            "meaning": "这儿有",
+            "lemma": "here is",
+            "grammar": "Here is 的缩写，用来递给别人东西或展示发现。"
+          },
+          "mth1_c2_t158": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t159": {
+            "word": "book",
+            "phonetic": "/bʊk/",
+            "pos": "名词",
+            "meaning": "书",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词。"
+          },
+          "mth1_c2_t160": {
+            "word": "about",
+            "phonetic": "/əˈbaʊt/",
+            "pos": "介词",
+            "meaning": "关于",
+            "lemma": "本身即原型",
+            "grammar": "a book about... 表示“一本关于……的书”。"
+          },
+          "mth1_c2_t161": {
+            "word": "Pennsylvania",
+            "phonetic": "/ˌpɛnsəlˈveɪniə/",
+            "pos": "专有名词（州名）",
+            "meaning": "宾夕法尼亚州（美国东部的一个州）",
+            "lemma": "本身即原型",
+            "grammar": "美国州名，属于专有名词，首字母大写。"
+          },
+          "mth1_c2_t162": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t163": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t164": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t165": {
+            "word": "turned to",
+            "phonetic": "/tɜːrnd tuː/",
+            "pos": "动词短语（过去式）",
+            "meaning": "翻到（某页）",
+            "lemma": "turn to",
+            "grammar": "turn 加 ed 变过去式，翻书翻到那一页。",
+            "parts": [
+              {
+                "word": "turned",
+                "phonetic": "/tɜːrnd/",
+                "pos": "动词（过去式）",
+                "meaning": "翻（原型 turn）"
+              },
+              {
+                "word": "to",
+                "phonetic": "/tuː/",
+                "pos": "介词",
+                "meaning": "到"
+              }
+            ]
+          },
+          "mth1_c2_t166": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t167": {
+            "word": "page",
+            "phonetic": "/peɪdʒ/",
+            "pos": "名词",
+            "meaning": "页，书页",
+            "lemma": "本身即原型",
+            "grammar": "单数名词。"
+          },
+          "mth1_c2_t168": {
+            "word": "with",
+            "phonetic": "/wɪð/",
+            "pos": "介词",
+            "meaning": "带有，有着",
+            "lemma": "本身即原型",
+            "grammar": "表示“带有某种特征或封面”。"
+          },
+          "mth1_c2_t169": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t170": {
+            "word": "bookmark",
+            "phonetic": "/ˈbʊkmɑːrk/",
+            "pos": "名词",
+            "meaning": "书签",
+            "lemma": "本身即原型",
+            "grammar": "单数名词。"
+          },
+          "mth1_c2_t171": {
+            "word": "Hey",
+            "phonetic": "/heɪ/",
+            "pos": "感叹词",
+            "meaning": "嘿，喂",
+            "lemma": "本身即原型",
+            "grammar": "引起注意的口语感叹词。"
+          },
+          "mth1_c2_t172": {
+            "word": "there’s",
+            "phonetic": "/ðɛrz/",
+            "pos": "缩写（There is）",
+            "meaning": "那里有，那是",
+            "lemma": "there is",
+            "grammar": "There is 的缩写形式，指代远处的某物。"
+          },
+          "mth1_c2_t173": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t174": {
+            "word": "picture",
+            "phonetic": "/ˈpɪktʃər/",
+            "pos": "名词",
+            "meaning": "图画，照片，插图",
+            "lemma": "本身即原型",
+            "grammar": "a picture of... 表示“一幅……的图片”。"
+          },
+          "mth1_c2_t175": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t176": {
+            "word": "Frog Creek",
+            "phonetic": "/frɔːɡ kriːk/",
+            "pos": "专有名词（地名）",
+            "meaning": "蛙溪镇（故事发生的小镇名）",
+            "lemma": "本身即原型",
+            "grammar": "Frog 是“青蛙”，Creek 是“小溪”，合起来是小镇地名。",
+            "parts": [
+              {
+                "word": "Frog",
+                "phonetic": "/frɔːɡ/",
+                "pos": "名词",
+                "meaning": "青蛙"
+              },
+              {
+                "word": "Creek",
+                "phonetic": "/kriːk/",
+                "pos": "名词",
+                "meaning": "小溪"
+              }
+            ]
+          },
+          "mth1_c2_t177": {
+            "word": "in",
+            "phonetic": "/ɪn/",
+            "pos": "介词",
+            "meaning": "在……里面",
+            "lemma": "本身即原型",
+            "grammar": "表示位置在某个空间或物体里面。"
+          },
+          "mth1_c2_t178": {
+            "word": "here",
+            "phonetic": "/ʌp hɪr/",
+            "pos": "副词短语",
+            "meaning": "在上面这里",
+            "lemma": "本身即原型",
+            "grammar": "up（在上面）+ here（这里），指在树屋上面。",
+            "parts": [
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "向上，在上面"
+              },
+              {
+                "word": "here",
+                "phonetic": "/hɪr/",
+                "pos": "副词",
+                "meaning": "这里"
+              }
+            ]
+          },
+          "mth1_c2_t179": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t180": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t181": {
+            "word": "It’s",
+            "phonetic": "/ɪts/",
+            "pos": "缩写（It is）",
+            "meaning": "它是",
+            "lemma": "it is",
+            "grammar": "It is 的缩写形式。"
+          },
+          "mth1_c2_t182": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t183": {
+            "word": "picture",
+            "phonetic": "/ˈpɪktʃər/",
+            "pos": "名词",
+            "meaning": "图画，照片，插图",
+            "lemma": "本身即原型",
+            "grammar": "a picture of... 表示“一幅……的图片”。"
+          },
+          "mth1_c2_t184": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t185": {
+            "word": "these",
+            "phonetic": "/ðiːz/",
+            "pos": "指示代词",
+            "meaning": "这些",
+            "lemma": "this",
+            "grammar": "this（这个）的复数形式。"
+          },
+          "mth1_c2_t186": {
+            "word": "woods",
+            "phonetic": "/wʊdz/",
+            "pos": "名词（复数）",
+            "meaning": "树林，森林",
+            "lemma": "wood",
+            "grammar": "woods 加 s 固定表示“树林”。"
+          },
+          "mth1_c2_t187": {
+            "word": "Oh",
+            "phonetic": "/oʊ/",
+            "pos": "感叹词",
+            "meaning": "哦，啊",
+            "lemma": "本身即原型",
+            "grammar": "表示突然发现或想起的语气词。"
+          },
+          "mth1_c2_t188": {
+            "word": "here’s",
+            "phonetic": "/hɪrz/",
+            "pos": "缩写（Here is）",
+            "meaning": "这儿有",
+            "lemma": "here is",
+            "grammar": "Here is 的缩写，用来递给别人东西或展示发现。"
+          },
+          "mth1_c2_t189": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t190": {
+            "word": "book",
+            "phonetic": "/bʊk/",
+            "pos": "名词",
+            "meaning": "书",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词。"
+          },
+          "mth1_c2_t191": {
+            "word": "for",
+            "phonetic": "/fɔːr/",
+            "pos": "介词",
+            "meaning": "给，为了",
+            "lemma": "本身即原型",
+            "grammar": "a book for you 表示“给你的书”。"
+          },
+          "mth1_c2_t192": {
+            "word": "you",
+            "phonetic": "/juː/",
+            "pos": "代词",
+            "meaning": "你，你们",
+            "lemma": "本身即原型",
+            "grammar": "作主语或宾语。"
+          },
+          "mth1_c2_t193": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t194": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t195": {
+            "word": "She",
+            "phonetic": "/ʃiː/",
+            "pos": "代词",
+            "meaning": "她（指安妮）",
+            "lemma": "本身即原型",
+            "grammar": "女性单数第三人称主格。"
+          },
+          "mth1_c2_t196": {
+            "word": "held up",
+            "phonetic": "/hɛld ʌp/",
+            "pos": "动词短语（过去式）",
+            "meaning": "举起，拿起来",
+            "lemma": "hold up",
+            "grammar": "hold 的不规则过去式是 held。",
+            "parts": [
+              {
+                "word": "held",
+                "phonetic": "/hɛld/",
+                "pos": "动词（过去式）",
+                "meaning": "拿着（原型 hold）"
+              },
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "向上"
+              }
+            ]
+          },
+          "mth1_c2_t197": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t198": {
+            "word": "book",
+            "phonetic": "/bʊk/",
+            "pos": "名词",
+            "meaning": "书",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词。"
+          },
+          "mth1_c2_t199": {
+            "word": "about",
+            "phonetic": "/əˈbaʊt/",
+            "pos": "介词",
+            "meaning": "关于",
+            "lemma": "本身即原型",
+            "grammar": "a book about... 表示“一本关于……的书”。"
+          },
+          "mth1_c2_t200": {
+            "word": "dinosaurs",
+            "phonetic": "/ˈdaɪnəsɔːrz/",
+            "pos": "名词（复数）",
+            "meaning": "恐龙",
+            "lemma": "dinosaur",
+            "grammar": "泛指恐龙这一类动物，用复数。"
+          },
+          "mth1_c2_t201": {
+            "word": "A",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t202": {
+            "word": "blue",
+            "phonetic": "/bluː/",
+            "pos": "形容词",
+            "meaning": "蓝色的",
+            "lemma": "本身即原型",
+            "grammar": "修饰书签的颜色。"
+          },
+          "mth1_c2_t203": {
+            "word": "silk",
+            "phonetic": "/sɪlk/",
+            "pos": "名词（作定语）",
+            "meaning": "丝绸的，丝质的",
+            "lemma": "本身即原型",
+            "grammar": "放在名词 bookmark 前面说明材质。"
+          },
+          "mth1_c2_t204": {
+            "word": "bookmark",
+            "phonetic": "/ˈbʊkmɑːrk/",
+            "pos": "名词",
+            "meaning": "书签",
+            "lemma": "本身即原型",
+            "grammar": "单数名词。"
+          },
+          "mth1_c2_t205": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t206": {
+            "word": "sticking out",
+            "phonetic": "/ˈstɪkɪŋ aʊt/",
+            "pos": "动词短语（现在分词）",
+            "meaning": "伸出来，露出来",
+            "lemma": "stick out",
+            "grammar": "书签露在书页外面。",
+            "parts": [
+              {
+                "word": "sticking",
+                "phonetic": "/ˈstɪkɪŋ/",
+                "pos": "现在分词",
+                "meaning": "伸出（原型 stick）"
+              },
+              {
+                "word": "out",
+                "phonetic": "/aʊt/",
+                "pos": "副词",
+                "meaning": "向外"
+              }
+            ]
+          },
+          "mth1_c2_t207": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t208": {
+            "word": "it",
+            "phonetic": "/ɪt/",
+            "pos": "代词",
+            "meaning": "它",
+            "lemma": "本身即原型",
+            "grammar": "指代前面提到的那本书或那个生物。"
+          },
+          "mth1_c2_t209": {
+            "word": "Let",
+            "phonetic": "/lɛt/",
+            "pos": "动词（原型）",
+            "meaning": "让",
+            "lemma": "本身即原型",
+            "grammar": "let me see 表示“让我看看”。"
+          },
+          "mth1_c2_t210": {
+            "word": "me",
+            "phonetic": "/miː/",
+            "pos": "代词（宾格）",
+            "meaning": "我",
+            "lemma": "I",
+            "grammar": "跟在动词 let 后面作宾语，I 变成 me。"
+          },
+          "mth1_c2_t211": {
+            "word": "see",
+            "phonetic": "/siː/",
+            "pos": "动词（原型）",
+            "meaning": "看见，看到",
+            "lemma": "本身即原型",
+            "grammar": "跟在 can 或 to 后面保持动词原型。"
+          },
+          "mth1_c2_t212": {
+            "word": "it",
+            "phonetic": "/ɪt/",
+            "pos": "代词",
+            "meaning": "它",
+            "lemma": "本身即原型",
+            "grammar": "指代前面提到的那本书或那个生物。"
+          },
+          "mth1_c2_t213": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t214": {
+            "word": "set down",
+            "phonetic": "/sɛt daʊn/",
+            "pos": "动词短语（过去式）",
+            "meaning": "放下",
+            "lemma": "set down",
+            "grammar": "set 的过去式和原型一样，都是 set。",
+            "parts": [
+              {
+                "word": "set",
+                "phonetic": "/sɛt/",
+                "pos": "动词（过去式）",
+                "meaning": "放"
+              },
+              {
+                "word": "down",
+                "phonetic": "/daʊn/",
+                "pos": "副词",
+                "meaning": "向下"
+              }
+            ]
+          },
+          "mth1_c2_t215": {
+            "word": "his",
+            "phonetic": "/hɪz/",
+            "pos": "物主代词",
+            "meaning": "他的",
+            "lemma": "he",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t216": {
+            "word": "backpack",
+            "phonetic": "/ˈbækpæk/",
+            "pos": "名词",
+            "meaning": "背包，双肩包",
+            "lemma": "本身即原型",
+            "grammar": "back（背）+ pack（包）= 背包。"
+          },
+          "mth1_c2_t217": {
+            "word": "and",
+            "phonetic": "/ænd/",
+            "pos": "连词",
+            "meaning": "和，并且",
+            "lemma": "本身即原型",
+            "grammar": "连接两个并列的词或句子。"
+          },
+          "mth1_c2_t218": {
+            "word": "grabbed",
+            "phonetic": "/ɡræbd/",
+            "pos": "动词（过去式）",
+            "meaning": "一把抓住，抢过",
+            "lemma": "grab",
+            "grammar": "grab 双写末尾的 b 再加 ed 变成过去式 grabbed。"
+          },
+          "mth1_c2_t219": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t220": {
+            "word": "book",
+            "phonetic": "/bʊk/",
+            "pos": "名词",
+            "meaning": "书",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词。"
+          },
+          "mth1_c2_t221": {
+            "word": "from",
+            "phonetic": "/frʌm/",
+            "pos": "介词",
+            "meaning": "从……（手里）",
+            "lemma": "本身即原型",
+            "grammar": "grab ... from her 表示“从她手里拿过来”。"
+          },
+          "mth1_c2_t222": {
+            "word": "her",
+            "phonetic": "/hɜːr/",
+            "pos": "代词（宾格）",
+            "meaning": "她",
+            "lemma": "she",
+            "grammar": "跟在介词 with 后面作宾语时，she 要变成 her。"
+          },
+          "mth1_c2_t223": {
+            "word": "You",
+            "phonetic": "/juː/",
+            "pos": "代词",
+            "meaning": "你，你们",
+            "lemma": "本身即原型",
+            "grammar": "作主语或宾语。"
+          },
+          "mth1_c2_t224": {
+            "word": "look at",
+            "phonetic": "/lʊk æt/",
+            "pos": "动词短语",
+            "meaning": "看",
+            "lemma": "本身即原型",
+            "grammar": "look 后面接具体看的东西时要加 at。",
+            "parts": [
+              {
+                "word": "look",
+                "phonetic": "/lʊk/",
+                "pos": "动词",
+                "meaning": "看"
+              },
+              {
+                "word": "at",
+                "phonetic": "/æt/",
+                "pos": "介词",
+                "meaning": "朝向"
+              }
+            ]
+          },
+          "mth1_c2_t225": {
+            "word": "that",
+            "phonetic": "/ðæt/",
+            "pos": "指示代词",
+            "meaning": "那个",
+            "lemma": "本身即原型",
+            "grammar": "指代对方手里的那本。"
+          },
+          "mth1_c2_t226": {
+            "word": "one",
+            "phonetic": "/wʌn/",
+            "pos": "代词",
+            "meaning": "一本，一个",
+            "lemma": "本身即原型",
+            "grammar": "代替前面提到过的 book，避免重复。"
+          },
+          "mth1_c2_t227": {
+            "word": "and",
+            "phonetic": "/ænd/",
+            "pos": "连词",
+            "meaning": "和，并且",
+            "lemma": "本身即原型",
+            "grammar": "连接两个并列的词或句子。"
+          },
+          "mth1_c2_t228": {
+            "word": "I’ll",
+            "phonetic": "/aɪl/",
+            "pos": "缩写（I will）",
+            "meaning": "我将要",
+            "lemma": "I will",
+            "grammar": "I will 的缩写，表示“我打算/我要”。"
+          },
+          "mth1_c2_t229": {
+            "word": "look at",
+            "phonetic": "/lʊk æt/",
+            "pos": "动词短语",
+            "meaning": "看",
+            "lemma": "本身即原型",
+            "grammar": "look 后面接具体看的东西时要加 at。",
+            "parts": [
+              {
+                "word": "look",
+                "phonetic": "/lʊk/",
+                "pos": "动词",
+                "meaning": "看"
+              },
+              {
+                "word": "at",
+                "phonetic": "/æt/",
+                "pos": "介词",
+                "meaning": "朝向"
+              }
+            ]
+          },
+          "mth1_c2_t230": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t231": {
+            "word": "one",
+            "phonetic": "/wʌn/",
+            "pos": "代词",
+            "meaning": "一本，一个",
+            "lemma": "本身即原型",
+            "grammar": "代替前面提到过的 book，避免重复。"
+          },
+          "mth1_c2_t232": {
+            "word": "about",
+            "phonetic": "/əˈbaʊt/",
+            "pos": "介词",
+            "meaning": "关于",
+            "lemma": "本身即原型",
+            "grammar": "a book about... 表示“一本关于……的书”。"
+          },
+          "mth1_c2_t233": {
+            "word": "castles",
+            "phonetic": "/ˈkæsəlz/",
+            "pos": "名词（复数）",
+            "meaning": "城堡（们）",
+            "lemma": "castle",
+            "grammar": "加 s 表示复数，泛指关于城堡的内容。"
+          },
+          "mth1_c2_t234": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t235": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t236": {
+            "word": "No",
+            "phonetic": "/noʊ/",
+            "pos": "感叹词",
+            "meaning": "不，不行",
+            "lemma": "本身即原型",
+            "grammar": "表示否定或拒绝。"
+          },
+          "mth1_c2_t237": {
+            "word": "we",
+            "phonetic": "/wiː/",
+            "pos": "代词",
+            "meaning": "我们",
+            "lemma": "本身即原型",
+            "grammar": "复数第一人称主格。"
+          },
+          "mth1_c2_t238": {
+            "word": "better not",
+            "phonetic": "/ˈbɛtər nɑːt/",
+            "pos": "固定口语",
+            "meaning": "最好不要",
+            "lemma": "had better not",
+            "grammar": "口语里省略了 had，意思是“我们最好别这么做”。",
+            "parts": [
+              {
+                "word": "better",
+                "phonetic": "/ˈbɛtər/",
+                "pos": "副词",
+                "meaning": "更好地"
+              },
+              {
+                "word": "not",
+                "phonetic": "/nɑːt/",
+                "pos": "副词",
+                "meaning": "不"
+              }
+            ]
+          },
+          "mth1_c2_t239": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t240": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t241": {
+            "word": "We",
+            "phonetic": "/wiː/",
+            "pos": "代词",
+            "meaning": "我们",
+            "lemma": "本身即原型",
+            "grammar": "复数第一人称主格。"
+          },
+          "mth1_c2_t242": {
+            "word": "don’t",
+            "phonetic": "/doʊnt/",
+            "pos": "缩写（do not）",
+            "meaning": "不",
+            "lemma": "do not",
+            "grammar": "do not 的缩写，构成一般现在时的否定。"
+          },
+          "mth1_c2_t243": {
+            "word": "know",
+            "phonetic": "/noʊ/",
+            "pos": "动词（原型）",
+            "meaning": "知道",
+            "lemma": "本身即原型",
+            "grammar": "注意开头的 k 不发音！"
+          },
+          "mth1_c2_t244": {
+            "word": "who",
+            "phonetic": "/huː/",
+            "pos": "疑问代词",
+            "meaning": "谁",
+            "lemma": "本身即原型",
+            "grammar": "用来询问人。"
+          },
+          "mth1_c2_t245": {
+            "word": "these",
+            "phonetic": "/ðiːz/",
+            "pos": "指示代词",
+            "meaning": "这些",
+            "lemma": "this",
+            "grammar": "this（这个）的复数形式。"
+          },
+          "mth1_c2_t246": {
+            "word": "books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t247": {
+            "word": "belong to",
+            "phonetic": "/bɪˈlɔːŋ tuː/",
+            "pos": "动词短语",
+            "meaning": "属于",
+            "lemma": "本身即原型",
+            "grammar": "who these books belong to 意思是“这些书属于谁”。",
+            "parts": [
+              {
+                "word": "belong",
+                "phonetic": "/bɪˈlɔːŋ/",
+                "pos": "动词",
+                "meaning": "属于"
+              },
+              {
+                "word": "to",
+                "phonetic": "/tuː/",
+                "pos": "介词",
+                "meaning": "归于"
+              }
+            ]
+          },
+          "mth1_c2_t248": {
+            "word": "But",
+            "phonetic": "/bʌt/",
+            "pos": "连词",
+            "meaning": "但是",
+            "lemma": "本身即原型",
+            "grammar": "表示转折。"
+          },
+          "mth1_c2_t249": {
+            "word": "even as",
+            "phonetic": "/ˈiːvən æz/",
+            "pos": "连词短语",
+            "meaning": "就在……的同时",
+            "lemma": "本身即原型",
+            "grammar": "even as he said this 表示“甚至在他正说着这句话的时候”。",
+            "parts": [
+              {
+                "word": "even",
+                "phonetic": "/ˈiːvən/",
+                "pos": "副词",
+                "meaning": "甚至"
+              },
+              {
+                "word": "as",
+                "phonetic": "/æz/",
+                "pos": "连词",
+                "meaning": "当……时"
+              }
+            ]
+          },
+          "mth1_c2_t250": {
+            "word": "he",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t251": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t252": {
+            "word": "this",
+            "phonetic": "/ðɪs/",
+            "pos": "指示代词",
+            "meaning": "这个，这",
+            "lemma": "本身即原型",
+            "grammar": "指代近处的事物。"
+          },
+          "mth1_c2_t253": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t254": {
+            "word": "opened",
+            "phonetic": "/ˈoʊpənd/",
+            "pos": "动词（过去式）",
+            "meaning": "打开，翻开",
+            "lemma": "open",
+            "grammar": "open 加 ed 变成过去式 opened。"
+          },
+          "mth1_c2_t255": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t256": {
+            "word": "dinosaur",
+            "phonetic": "/ˈdaɪnəsɔːr/",
+            "pos": "名词",
+            "meaning": "恐龙",
+            "lemma": "本身即原型",
+            "grammar": "放在 book 前面修饰，表示“恐龙书”。"
+          },
+          "mth1_c2_t257": {
+            "word": "book",
+            "phonetic": "/bʊk/",
+            "pos": "名词",
+            "meaning": "书",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词。"
+          },
+          "mth1_c2_t258": {
+            "word": "to",
+            "phonetic": "/tuː/",
+            "pos": "介词/不定式",
+            "meaning": "到，去",
+            "lemma": "本身即原型",
+            "grammar": "表示翻到某一页，或连接动词目的。"
+          },
+          "mth1_c2_t259": {
+            "word": "where",
+            "phonetic": "/wɛr/",
+            "pos": "关系副词",
+            "meaning": "……的地方",
+            "lemma": "本身即原型",
+            "grammar": "where the bookmark was 指“书签夹在的那一页”。"
+          },
+          "mth1_c2_t260": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t261": {
+            "word": "bookmark",
+            "phonetic": "/ˈbʊkmɑːrk/",
+            "pos": "名词",
+            "meaning": "书签",
+            "lemma": "本身即原型",
+            "grammar": "单数名词。"
+          },
+          "mth1_c2_t262": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t263": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t264": {
+            "word": "couldn’t help",
+            "phonetic": "/ˈkʊdənt hɛlp/",
+            "pos": "固定短语",
+            "meaning": "忍不住，控制不住",
+            "lemma": "can't help",
+            "grammar": "couldn't help himself 意思是“他实在忍不住（还是翻开了）”。",
+            "parts": [
+              {
+                "word": "couldn't",
+                "phonetic": "/ˈkʊdənt/",
+                "pos": "情态动词否定",
+                "meaning": "不能（could not）"
+              },
+              {
+                "word": "help",
+                "phonetic": "/hɛlp/",
+                "pos": "动词",
+                "meaning": "控制，避免"
+              }
+            ]
+          },
+          "mth1_c2_t265": {
+            "word": "himself",
+            "phonetic": "/hɪmˈsɛlf/",
+            "pos": "反身代词",
+            "meaning": "他自己",
+            "lemma": "he",
+            "grammar": "couldn't help himself 是固定用法，指“没忍住”。"
+          },
+          "mth1_c2_t266": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t267": {
+            "word": "turned to",
+            "phonetic": "/tɜːrnd tuː/",
+            "pos": "动词短语（过去式）",
+            "meaning": "翻到（某页）",
+            "lemma": "turn to",
+            "grammar": "turn 加 ed 变过去式，翻书翻到那一页。",
+            "parts": [
+              {
+                "word": "turned",
+                "phonetic": "/tɜːrnd/",
+                "pos": "动词（过去式）",
+                "meaning": "翻（原型 turn）"
+              },
+              {
+                "word": "to",
+                "phonetic": "/tuː/",
+                "pos": "介词",
+                "meaning": "到"
+              }
+            ]
+          },
+          "mth1_c2_t268": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t269": {
+            "word": "picture",
+            "phonetic": "/ˈpɪktʃər/",
+            "pos": "名词",
+            "meaning": "图画，照片，插图",
+            "lemma": "本身即原型",
+            "grammar": "a picture of... 表示“一幅……的图片”。"
+          },
+          "mth1_c2_t270": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t271": {
+            "word": "an",
+            "phonetic": "/æn/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "后面单词以元音音素开头时，用 an 代替 a。"
+          },
+          "mth1_c2_t272": {
+            "word": "ancient",
+            "phonetic": "/ˈeɪnʃənt/",
+            "pos": "形容词",
+            "meaning": "古老的，远古的",
+            "lemma": "本身即原型",
+            "grammar": "修饰远古时期的生物。"
+          },
+          "mth1_c2_t273": {
+            "word": "flying",
+            "phonetic": "/ˈflaɪɪŋ/",
+            "pos": "形容词/现在分词",
+            "meaning": "会飞的，飞行的",
+            "lemma": "fly",
+            "grammar": "修饰 reptile，表示“会飞的爬行动物”。"
+          },
+          "mth1_c2_t274": {
+            "word": "reptile",
+            "phonetic": "/ˈrɛptaɪl/",
+            "pos": "名词",
+            "meaning": "爬行动物",
+            "lemma": "本身即原型",
+            "grammar": "如恐龙、蜥蜴、鳄鱼等都属于爬行动物。"
+          },
+          "mth1_c2_t275": {
+            "word": "A",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t276": {
+            "word": "Pteranodon",
+            "phonetic": "/təˈrænədɑːn/",
+            "pos": "专有名词（史前动物名）",
+            "meaning": "无齿翼龙（一种会飞的史前爬行动物）",
+            "lemma": "本身即原型",
+            "grammar": "注意开头的字母 P 不发音！直接从 t 开始读。"
+          },
+          "mth1_c2_t277": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t278": {
+            "word": "touched",
+            "phonetic": "/tʌtʃt/",
+            "pos": "动词（过去式）",
+            "meaning": "触摸，摸",
+            "lemma": "touch",
+            "grammar": "touch 加 ed 变成过去式 touched。"
+          },
+          "mth1_c2_t279": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t280": {
+            "word": "huge",
+            "phonetic": "/hjuːdʒ/",
+            "pos": "形容词",
+            "meaning": "巨大的",
+            "lemma": "本身即原型",
+            "grammar": "形容翅膀非常大。"
+          },
+          "mth1_c2_t281": {
+            "word": "bat-like",
+            "phonetic": "/ˈbæt laɪk/",
+            "pos": "复合形容词",
+            "meaning": "像蝙蝠一样的",
+            "lemma": "本身即原型",
+            "grammar": "bat（蝙蝠）+ like（像……的），形容翼龙的翅膀像蝙蝠。",
+            "parts": [
+              {
+                "word": "bat",
+                "phonetic": "/bæt/",
+                "pos": "名词",
+                "meaning": "蝙蝠"
+              },
+              {
+                "word": "like",
+                "phonetic": "/laɪk/",
+                "pos": "后缀/介词",
+                "meaning": "像……的"
+              }
+            ]
+          },
+          "mth1_c2_t282": {
+            "word": "wings",
+            "phonetic": "/wɪŋz/",
+            "pos": "名词（复数）",
+            "meaning": "翅膀",
+            "lemma": "wing",
+            "grammar": "一对翅膀有两只，所以 wing 加 s 变成复数。"
+          },
+          "mth1_c2_t283": {
+            "word": "Wow",
+            "phonetic": "/waʊ/",
+            "pos": "感叹词",
+            "meaning": "哇，天哪",
+            "lemma": "本身即原型",
+            "grammar": "表示惊讶或赞叹的语气词。"
+          },
+          "mth1_c2_t284": {
+            "word": "whispered",
+            "phonetic": "/ˈwɪspərd/",
+            "pos": "动词（过去式）",
+            "meaning": "低声说，耳语",
+            "lemma": "whisper",
+            "grammar": "whisper 加 ed 变成过去式 whispered。"
+          },
+          "mth1_c2_t285": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t286": {
+            "word": "I",
+            "phonetic": "/aɪ/",
+            "pos": "代词",
+            "meaning": "我",
+            "lemma": "本身即原型",
+            "grammar": "第一人称单数主格，永远要大写。"
+          },
+          "mth1_c2_t287": {
+            "word": "wish",
+            "phonetic": "/wɪʃ/",
+            "pos": "动词（原型）",
+            "meaning": "希望，但愿",
+            "lemma": "本身即原型",
+            "grammar": "I wish I could... 表示“我真希望能……”。"
+          },
+          "mth1_c2_t288": {
+            "word": "I",
+            "phonetic": "/aɪ/",
+            "pos": "代词",
+            "meaning": "我",
+            "lemma": "本身即原型",
+            "grammar": "第一人称单数主格，永远要大写。"
+          },
+          "mth1_c2_t289": {
+            "word": "could",
+            "phonetic": "/kʊd/",
+            "pos": "情态动词",
+            "meaning": "能够",
+            "lemma": "can",
+            "grammar": "在 I wish 后面用 could 表示一种美好的愿望。"
+          },
+          "mth1_c2_t290": {
+            "word": "see",
+            "phonetic": "/siː/",
+            "pos": "动词（原型）",
+            "meaning": "看见，看到",
+            "lemma": "本身即原型",
+            "grammar": "跟在 can 或 to 后面保持动词原型。"
+          },
+          "mth1_c2_t291": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t292": {
+            "word": "Pteranodon",
+            "phonetic": "/təˈrænədɑːn/",
+            "pos": "专有名词（史前动物名）",
+            "meaning": "无齿翼龙（一种会飞的史前爬行动物）",
+            "lemma": "本身即原型",
+            "grammar": "注意开头的字母 P 不发音！直接从 t 开始读。"
+          },
+          "mth1_c2_t293": {
+            "word": "for real",
+            "phonetic": "/fɔːr riːl/",
+            "pos": "固定短语",
+            "meaning": "真正地，在现实中",
+            "lemma": "本身即原型",
+            "grammar": "口语常用，意思是“亲眼看到真的 / 不是画里的”。",
+            "parts": [
+              {
+                "word": "for",
+                "phonetic": "/fɔːr/",
+                "pos": "介词",
+                "meaning": "作为"
+              },
+              {
+                "word": "real",
+                "phonetic": "/riːl/",
+                "pos": "形容词",
+                "meaning": "真实的"
+              }
+            ]
+          },
+          "mth1_c2_t294": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t295": {
+            "word": "studied",
+            "phonetic": "/ˈstʌdid/",
+            "pos": "动词（过去式）",
+            "meaning": "仔细端详，研究",
+            "lemma": "study",
+            "grammar": "study 变 y 为 i 加 ed 变成过去式 studied。"
+          },
+          "mth1_c2_t296": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t297": {
+            "word": "picture",
+            "phonetic": "/ˈpɪktʃər/",
+            "pos": "名词",
+            "meaning": "图画，照片，插图",
+            "lemma": "本身即原型",
+            "grammar": "a picture of... 表示“一幅……的图片”。"
+          },
+          "mth1_c2_t298": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t299": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t300": {
+            "word": "odd-looking",
+            "phonetic": "/ˈɑːd ˌlʊkɪŋ/",
+            "pos": "复合形容词",
+            "meaning": "长相奇特的，看起来怪怪的",
+            "lemma": "本身即原型",
+            "grammar": "odd（古怪的）+ looking（看起来……的）。",
+            "parts": [
+              {
+                "word": "odd",
+                "phonetic": "/ɑːd/",
+                "pos": "形容词",
+                "meaning": "古怪的"
+              },
+              {
+                "word": "looking",
+                "phonetic": "/ˈlʊkɪŋ/",
+                "pos": "形容词",
+                "meaning": "看起来……的"
+              }
+            ]
+          },
+          "mth1_c2_t301": {
+            "word": "creature",
+            "phonetic": "/ˈkriːtʃər/",
+            "pos": "名词",
+            "meaning": "生物，动物",
+            "lemma": "本身即原型",
+            "grammar": "常用来指代某种动物或奇特的生物。"
+          },
+          "mth1_c2_t302": {
+            "word": "soaring",
+            "phonetic": "/ˈsɔːrɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "翱翔，高飞",
+            "lemma": "soar",
+            "grammar": "soar 加 ing 表示在空中滑翔高飞的画面。"
+          },
+          "mth1_c2_t303": {
+            "word": "through",
+            "phonetic": "/θruː/",
+            "pos": "介词",
+            "meaning": "穿过，通过",
+            "lemma": "本身即原型",
+            "grammar": "表示从洞口或通道中间穿过去。"
+          },
+          "mth1_c2_t304": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t305": {
+            "word": "sky",
+            "phonetic": "/skaɪ/",
+            "pos": "名词",
+            "meaning": "天空",
+            "lemma": "本身即原型",
+            "grammar": "through the sky 表示“穿过天空 / 在天空中”。"
+          },
+          "mth1_c2_t306": {
+            "word": "Ahhh",
+            "phonetic": "/ɑː/",
+            "pos": "拟声词",
+            "meaning": "啊啊啊（尖叫声）",
+            "lemma": "本身即原型",
+            "grammar": "表示受到惊吓时的尖叫声。"
+          },
+          "mth1_c2_t307": {
+            "word": "screamed",
+            "phonetic": "/skriːmd/",
+            "pos": "动词（过去式）",
+            "meaning": "尖叫",
+            "lemma": "scream",
+            "grammar": "scream 加 ed 变成过去式 screamed。"
+          },
+          "mth1_c2_t308": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t309": {
+            "word": "What",
+            "phonetic": "/wʌt/",
+            "pos": "疑问代词",
+            "meaning": "什么",
+            "lemma": "本身即原型",
+            "grammar": "表示惊讶或没听清。"
+          },
+          "mth1_c2_t310": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t311": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t312": {
+            "word": "A",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t313": {
+            "word": "monster",
+            "phonetic": "/ˈmɑːnstər/",
+            "pos": "名词",
+            "meaning": "怪物，怪兽",
+            "lemma": "本身即原型",
+            "grammar": "单数可数名词，指让人害怕的庞然大物。"
+          },
+          "mth1_c2_t314": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t315": {
+            "word": "cried",
+            "phonetic": "/kraɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "大喊，叫道",
+            "lemma": "cry",
+            "grammar": "cry 变 y 为 i 加 ed 变成过去式 cried。"
+          },
+          "mth1_c2_t316": {
+            "word": "She",
+            "phonetic": "/ʃiː/",
+            "pos": "代词",
+            "meaning": "她（指安妮）",
+            "lemma": "本身即原型",
+            "grammar": "女性单数第三人称主格。"
+          },
+          "mth1_c2_t317": {
+            "word": "pointed",
+            "phonetic": "/ˈpɔɪntɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "指，指向",
+            "lemma": "point",
+            "grammar": "point 加 ed 变成过去式 pointed。"
+          },
+          "mth1_c2_t318": {
+            "word": "to",
+            "phonetic": "/tuː/",
+            "pos": "介词/不定式",
+            "meaning": "到，去",
+            "lemma": "本身即原型",
+            "grammar": "表示翻到某一页，或连接动词目的。"
+          },
+          "mth1_c2_t319": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t320": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t321": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t322": {
+            "word": "Stop",
+            "phonetic": "/stɑːp/",
+            "pos": "动词（原型）",
+            "meaning": "停止，别……了",
+            "lemma": "本身即原型",
+            "grammar": "stop + 动词ing 表示“停止做某事”。"
+          },
+          "mth1_c2_t323": {
+            "word": "pretending",
+            "phonetic": "/prɪˈtɛndɪŋ/",
+            "pos": "动名词",
+            "meaning": "假装，装腔作势",
+            "lemma": "pretend",
+            "grammar": "跟在 stop 后面，pretend 要加 ing。"
+          },
+          "mth1_c2_t324": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t325": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t326": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t327": {
+            "word": "No",
+            "phonetic": "/noʊ/",
+            "pos": "感叹词",
+            "meaning": "不，不行",
+            "lemma": "本身即原型",
+            "grammar": "表示否定或拒绝。"
+          },
+          "mth1_c2_t328": {
+            "word": "really",
+            "phonetic": "/ˈrɪli/",
+            "pos": "副词",
+            "meaning": "真的",
+            "lemma": "real",
+            "grammar": "No, really! 意思是“不，是真的！”。"
+          },
+          "mth1_c2_t329": {
+            "word": "said",
+            "phonetic": "/sɛd/",
+            "pos": "动词（过去式）",
+            "meaning": "说",
+            "lemma": "say",
+            "grammar": "say 的不规则过去式是 said，小说对话里最常用。"
+          },
+          "mth1_c2_t330": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t331": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t332": {
+            "word": "looked out",
+            "phonetic": "/lʊkt aʊt/",
+            "pos": "动词短语（过去式）",
+            "meaning": "向……外看",
+            "lemma": "look out",
+            "grammar": "look 加 ed 变成过去式 looked，out 表示“向外”。",
+            "parts": [
+              {
+                "word": "looked",
+                "phonetic": "/lʊkt/",
+                "pos": "动词（过去式）",
+                "meaning": "看（原型 look）"
+              },
+              {
+                "word": "out",
+                "phonetic": "/aʊt/",
+                "pos": "副词",
+                "meaning": "向外"
+              }
+            ]
+          },
+          "mth1_c2_t333": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t334": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t335": {
+            "word": "A",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t336": {
+            "word": "giant",
+            "phonetic": "/ˈdʒaɪənt/",
+            "pos": "形容词",
+            "meaning": "巨大的，庞大的",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的生物 creature。"
+          },
+          "mth1_c2_t337": {
+            "word": "creature",
+            "phonetic": "/ˈkriːtʃər/",
+            "pos": "名词",
+            "meaning": "生物，动物",
+            "lemma": "本身即原型",
+            "grammar": "常用来指代某种动物或奇特的生物。"
+          },
+          "mth1_c2_t338": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t339": {
+            "word": "gliding",
+            "phonetic": "/ˈɡlaɪdɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "滑翔",
+            "lemma": "glide",
+            "grammar": "was gliding 表示“当时正在滑翔”。"
+          },
+          "mth1_c2_t340": {
+            "word": "above",
+            "phonetic": "/əˈbʌv/",
+            "pos": "介词",
+            "meaning": "在……上方",
+            "lemma": "本身即原型",
+            "grammar": "指飞在树梢的正上方。"
+          },
+          "mth1_c2_t341": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t342": {
+            "word": "treetops",
+            "phonetic": "/ˈtriːtɑːps/",
+            "pos": "名词（复数）",
+            "meaning": "树梢，树顶",
+            "lemma": "treetop",
+            "grammar": "tree（树）+ top（顶部）合成词，加 s 变复数。"
+          },
+          "mth1_c2_t343": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t344": {
+            "word": "had",
+            "phonetic": "/hæd/",
+            "pos": "动词（过去式）",
+            "meaning": "有，长着",
+            "lemma": "have",
+            "grammar": "have 的过去式是 had。"
+          },
+          "mth1_c2_t345": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t346": {
+            "word": "long",
+            "phonetic": "/lɔːŋ/",
+            "pos": "形容词",
+            "meaning": "长的",
+            "lemma": "本身即原型",
+            "grammar": "修饰头冠 crest。"
+          },
+          "mth1_c2_t347": {
+            "word": "weird",
+            "phonetic": "/wɪrd/",
+            "pos": "形容词",
+            "meaning": "奇异的，古怪的",
+            "lemma": "本身即原型",
+            "grammar": "修饰后面的 crest。"
+          },
+          "mth1_c2_t348": {
+            "word": "crest",
+            "phonetic": "/krɛst/",
+            "pos": "名词",
+            "meaning": "头冠，羽冠",
+            "lemma": "本身即原型",
+            "grammar": "指翼龙头后部长出的尖尖冠部。"
+          },
+          "mth1_c2_t349": {
+            "word": "on",
+            "phonetic": "/ɑːn/",
+            "pos": "介词",
+            "meaning": "在……上面",
+            "lemma": "本身即原型",
+            "grammar": "画在封面上用介词 on。"
+          },
+          "mth1_c2_t350": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t351": {
+            "word": "back",
+            "phonetic": "/bæk/",
+            "pos": "名词",
+            "meaning": "背部，后面",
+            "lemma": "本身即原型",
+            "grammar": "the back of his head 指“他的后脑勺”。"
+          },
+          "mth1_c2_t352": {
+            "word": "of",
+            "phonetic": "/ʌv/",
+            "pos": "介词",
+            "meaning": "……的，关于",
+            "lemma": "本身即原型",
+            "grammar": "连接前后两个名词，表示“B 的 A”。"
+          },
+          "mth1_c2_t353": {
+            "word": "his",
+            "phonetic": "/hɪz/",
+            "pos": "物主代词",
+            "meaning": "他的",
+            "lemma": "he",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t354": {
+            "word": "head",
+            "phonetic": "/hɛd/",
+            "pos": "名词",
+            "meaning": "头，脑袋",
+            "lemma": "本身即原型",
+            "grammar": "单数名词。"
+          },
+          "mth1_c2_t355": {
+            "word": "A",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t356": {
+            "word": "skinny",
+            "phonetic": "/ˈskɪni/",
+            "pos": "形容词",
+            "meaning": "细长的，瘦削的",
+            "lemma": "skin",
+            "grammar": "形容嘴巴又细又长。"
+          },
+          "mth1_c2_t357": {
+            "word": "beak",
+            "phonetic": "/biːk/",
+            "pos": "名词",
+            "meaning": "鸟喙，长嘴",
+            "lemma": "本身即原型",
+            "grammar": "鸟类或翼龙的尖嘴。"
+          },
+          "mth1_c2_t358": {
+            "word": "And",
+            "phonetic": "/ænd/",
+            "pos": "连词",
+            "meaning": "和，并且",
+            "lemma": "本身即原型",
+            "grammar": "连接两个并列的词或句子。"
+          },
+          "mth1_c2_t359": {
+            "word": "huge",
+            "phonetic": "/hjuːdʒ/",
+            "pos": "形容词",
+            "meaning": "巨大的",
+            "lemma": "本身即原型",
+            "grammar": "形容翅膀非常大。"
+          },
+          "mth1_c2_t360": {
+            "word": "bat-like",
+            "phonetic": "/ˈbæt laɪk/",
+            "pos": "复合形容词",
+            "meaning": "像蝙蝠一样的",
+            "lemma": "本身即原型",
+            "grammar": "bat（蝙蝠）+ like（像……的），形容翼龙的翅膀像蝙蝠。",
+            "parts": [
+              {
+                "word": "bat",
+                "phonetic": "/bæt/",
+                "pos": "名词",
+                "meaning": "蝙蝠"
+              },
+              {
+                "word": "like",
+                "phonetic": "/laɪk/",
+                "pos": "后缀/介词",
+                "meaning": "像……的"
+              }
+            ]
+          },
+          "mth1_c2_t361": {
+            "word": "wings",
+            "phonetic": "/wɪŋz/",
+            "pos": "名词（复数）",
+            "meaning": "翅膀",
+            "lemma": "wing",
+            "grammar": "一对翅膀有两只，所以 wing 加 s 变成复数。"
+          },
+          "mth1_c2_t362": {
+            "word": "It",
+            "phonetic": "/ɪt/",
+            "pos": "代词",
+            "meaning": "它",
+            "lemma": "本身即原型",
+            "grammar": "指代前面提到的那本书或那个生物。"
+          },
+          "mth1_c2_t363": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t364": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t365": {
+            "word": "real",
+            "phonetic": "/riːl/",
+            "pos": "形容词",
+            "meaning": "真正的",
+            "lemma": "本身即原型",
+            "grammar": "强调不是假的。"
+          },
+          "mth1_c2_t366": {
+            "word": "live",
+            "phonetic": "/laɪv/",
+            "pos": "形容词",
+            "meaning": "活生生的",
+            "lemma": "本身即原型",
+            "grammar": "注意这里读 /laɪv/，表示“活的”（不是“居住” /lɪv/）。"
+          },
+          "mth1_c2_t367": {
+            "word": "Pteranodon",
+            "phonetic": "/təˈrænədɑːn/",
+            "pos": "专有名词（史前动物名）",
+            "meaning": "无齿翼龙（一种会飞的史前爬行动物）",
+            "lemma": "本身即原型",
+            "grammar": "注意开头的字母 P 不发音！直接从 t 开始读。"
+          },
+          "mth1_c2_t368": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t369": {
+            "word": "creature",
+            "phonetic": "/ˈkriːtʃər/",
+            "pos": "名词",
+            "meaning": "生物，动物",
+            "lemma": "本身即原型",
+            "grammar": "常用来指代某种动物或奇特的生物。"
+          },
+          "mth1_c2_t370": {
+            "word": "curved",
+            "phonetic": "/kɜːrvd/",
+            "pos": "动词（过去式）",
+            "meaning": "盘旋，呈弧线飞",
+            "lemma": "curve",
+            "grammar": "curve 加 d 变成过去式，表示在空中拐弯滑翔。"
+          },
+          "mth1_c2_t371": {
+            "word": "through",
+            "phonetic": "/θruː/",
+            "pos": "介词",
+            "meaning": "穿过，通过",
+            "lemma": "本身即原型",
+            "grammar": "表示从洞口或通道中间穿过去。"
+          },
+          "mth1_c2_t372": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t373": {
+            "word": "sky",
+            "phonetic": "/skaɪ/",
+            "pos": "名词",
+            "meaning": "天空",
+            "lemma": "本身即原型",
+            "grammar": "through the sky 表示“穿过天空 / 在天空中”。"
+          },
+          "mth1_c2_t374": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t375": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t376": {
+            "word": "coming",
+            "phonetic": "/ˈkʌmɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "朝……飞来，过来",
+            "lemma": "come",
+            "grammar": "was coming 表示“正飞过来”。"
+          },
+          "mth1_c2_t377": {
+            "word": "straight",
+            "phonetic": "/streɪt/",
+            "pos": "副词",
+            "meaning": "笔直地，径直地",
+            "lemma": "本身即原型",
+            "grammar": "straight toward 表示“笔直朝……方向”。"
+          },
+          "mth1_c2_t378": {
+            "word": "toward",
+            "phonetic": "/tɔːrd/",
+            "pos": "介词",
+            "meaning": "朝，向",
+            "lemma": "本身即原型",
+            "grammar": "表示移动的方向。"
+          },
+          "mth1_c2_t379": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t380": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t381": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t382": {
+            "word": "looked",
+            "phonetic": "/lʊkt/",
+            "pos": "动词（过去式）",
+            "meaning": "看起来",
+            "lemma": "look",
+            "grammar": "look 后面接形容词 tiny，表示“看起来很小”。"
+          },
+          "mth1_c2_t383": {
+            "word": "like",
+            "phonetic": "/laɪk/",
+            "pos": "介词",
+            "meaning": "像……一样",
+            "lemma": "本身即原型",
+            "grammar": "looked like 表示“看起来像……”。"
+          },
+          "mth1_c2_t384": {
+            "word": "a",
+            "phonetic": "/ə/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "放在单数可数名词前面，表示“一个”。"
+          },
+          "mth1_c2_t385": {
+            "word": "glider plane",
+            "phonetic": "/ˈɡlaɪdər pleɪn/",
+            "pos": "名词短语",
+            "meaning": "滑翔机",
+            "lemma": "本身即原型",
+            "grammar": "glider 是“滑翔器”，plane 是“飞机”。",
+            "parts": [
+              {
+                "word": "glider",
+                "phonetic": "/ˈɡlaɪdər/",
+                "pos": "名词",
+                "meaning": "滑翔机"
+              },
+              {
+                "word": "plane",
+                "phonetic": "/pleɪn/",
+                "pos": "名词",
+                "meaning": "飞机"
+              }
+            ]
+          },
+          "mth1_c2_t386": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t387": {
+            "word": "wind",
+            "phonetic": "/wɪnd/",
+            "pos": "名词",
+            "meaning": "风",
+            "lemma": "本身即原型",
+            "grammar": "不可数名词，作主语。"
+          },
+          "mth1_c2_t388": {
+            "word": "began",
+            "phonetic": "/bɪˈɡæn/",
+            "pos": "动词（过去式）",
+            "meaning": "开始",
+            "lemma": "begin",
+            "grammar": "begin 的不规则过去式是 began。"
+          },
+          "mth1_c2_t389": {
+            "word": "to",
+            "phonetic": "/tuː/",
+            "pos": "介词/不定式",
+            "meaning": "到，去",
+            "lemma": "本身即原型",
+            "grammar": "表示翻到某一页，或连接动词目的。"
+          },
+          "mth1_c2_t390": {
+            "word": "blow",
+            "phonetic": "/bloʊ/",
+            "pos": "动词（原型）",
+            "meaning": "吹，刮（风）",
+            "lemma": "本身即原型",
+            "grammar": "跟在 to 后面保持动词原型。"
+          },
+          "mth1_c2_t391": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t392": {
+            "word": "leaves",
+            "phonetic": "/liːvz/",
+            "pos": "名词（复数）",
+            "meaning": "树叶",
+            "lemma": "leaf",
+            "grammar": "leaf（树叶）变复数时，把 f 改成 v 再加 es。"
+          },
+          "mth1_c2_t393": {
+            "word": "trembled",
+            "phonetic": "/ˈtrɛmbəld/",
+            "pos": "动词（过去式）",
+            "meaning": "颤抖，沙沙作响",
+            "lemma": "tremble",
+            "grammar": "树叶在风中晃动发抖。"
+          },
+          "mth1_c2_t394": {
+            "word": "Suddenly",
+            "phonetic": "/ˈsʌdənli/",
+            "pos": "副词",
+            "meaning": "突然，猛然",
+            "lemma": "sudden",
+            "grammar": "形容词 sudden 加 -ly 变成副词。"
+          },
+          "mth1_c2_t395": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t396": {
+            "word": "creature",
+            "phonetic": "/ˈkriːtʃər/",
+            "pos": "名词",
+            "meaning": "生物，动物",
+            "lemma": "本身即原型",
+            "grammar": "常用来指代某种动物或奇特的生物。"
+          },
+          "mth1_c2_t397": {
+            "word": "soared up",
+            "phonetic": "/sɔːrd ʌp/",
+            "pos": "动词短语（过去式）",
+            "meaning": "猛地向上飞起",
+            "lemma": "soar up",
+            "grammar": "soar 加 ed 变过去式，up 表示“向上”。",
+            "parts": [
+              {
+                "word": "soared",
+                "phonetic": "/sɔːrd/",
+                "pos": "动词（过去式）",
+                "meaning": "高飞（原型 soar）"
+              },
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "向上"
+              }
+            ]
+          },
+          "mth1_c2_t398": {
+            "word": "High",
+            "phonetic": "/haɪ/",
+            "pos": "副词",
+            "meaning": "高高地",
+            "lemma": "本身即原型",
+            "grammar": "high into the sky 表示“高高飞入天空”。"
+          },
+          "mth1_c2_t399": {
+            "word": "into",
+            "phonetic": "/ˈɪntuː/",
+            "pos": "介词",
+            "meaning": "进入",
+            "lemma": "本身即原型",
+            "grammar": "表示进入天空之中。"
+          },
+          "mth1_c2_t400": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t401": {
+            "word": "sky",
+            "phonetic": "/skaɪ/",
+            "pos": "名词",
+            "meaning": "天空",
+            "lemma": "本身即原型",
+            "grammar": "through the sky 表示“穿过天空 / 在天空中”。"
+          },
+          "mth1_c2_t402": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t403": {
+            "word": "nearly",
+            "phonetic": "/ˈnɪrli/",
+            "pos": "副词",
+            "meaning": "差点儿，几乎",
+            "lemma": "near",
+            "grammar": "Jack nearly fell out 表示“杰克差点掉出去”。"
+          },
+          "mth1_c2_t404": {
+            "word": "fell out",
+            "phonetic": "/fɛl aʊt/",
+            "pos": "动词短语（过去式）",
+            "meaning": "掉出去，摔出去",
+            "lemma": "fall out",
+            "grammar": "fall 的不规则过去式是 fell。",
+            "parts": [
+              {
+                "word": "fell",
+                "phonetic": "/fɛl/",
+                "pos": "动词（过去式）",
+                "meaning": "掉落（原型 fall）"
+              },
+              {
+                "word": "out",
+                "phonetic": "/aʊt/",
+                "pos": "副词",
+                "meaning": "向外"
+              }
+            ]
+          },
+          "mth1_c2_t405": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t406": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t407": {
+            "word": "trying",
+            "phonetic": "/ˈtraɪɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "试图，努力",
+            "lemma": "try",
+            "grammar": "trying to see it 表示“想努力看清它”。"
+          },
+          "mth1_c2_t408": {
+            "word": "to",
+            "phonetic": "/tuː/",
+            "pos": "介词/不定式",
+            "meaning": "到，去",
+            "lemma": "本身即原型",
+            "grammar": "表示翻到某一页，或连接动词目的。"
+          },
+          "mth1_c2_t409": {
+            "word": "see",
+            "phonetic": "/siː/",
+            "pos": "动词（原型）",
+            "meaning": "看见，看到",
+            "lemma": "本身即原型",
+            "grammar": "跟在 can 或 to 后面保持动词原型。"
+          },
+          "mth1_c2_t410": {
+            "word": "it",
+            "phonetic": "/ɪt/",
+            "pos": "代词",
+            "meaning": "它",
+            "lemma": "本身即原型",
+            "grammar": "指代前面提到的那本书或那个生物。"
+          },
+          "mth1_c2_t411": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t412": {
+            "word": "wind",
+            "phonetic": "/wɪnd/",
+            "pos": "名词",
+            "meaning": "风",
+            "lemma": "本身即原型",
+            "grammar": "不可数名词，作主语。"
+          },
+          "mth1_c2_t413": {
+            "word": "picked up",
+            "phonetic": "/pɪkt ʌp/",
+            "pos": "动词短语（过去式）",
+            "meaning": "（风势）变大，增强",
+            "lemma": "pick up",
+            "grammar": "wind picked up 是固定表达，意思是“风越刮越大”。",
+            "parts": [
+              {
+                "word": "picked",
+                "phonetic": "/pɪkt/",
+                "pos": "动词（过去式）",
+                "meaning": "捡起，增强（原型 pick）"
+              },
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "向上，增强"
+              }
+            ]
+          },
+          "mth1_c2_t414": {
+            "word": "It",
+            "phonetic": "/ɪt/",
+            "pos": "代词",
+            "meaning": "它",
+            "lemma": "本身即原型",
+            "grammar": "指代前面提到的那本书或那个生物。"
+          },
+          "mth1_c2_t415": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t416": {
+            "word": "whistling",
+            "phonetic": "/ˈwɪslɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "呼啸，吹口哨",
+            "lemma": "whistle",
+            "grammar": "注意字母 t 不发音！风声像吹口哨一样呼呼作响。"
+          },
+          "mth1_c2_t417": {
+            "word": "now",
+            "phonetic": "/naʊ/",
+            "pos": "副词",
+            "meaning": "现在，此刻",
+            "lemma": "本身即原型",
+            "grammar": "放在句末表示“这时候”。"
+          },
+          "mth1_c2_t418": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t419": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t420": {
+            "word": "started",
+            "phonetic": "/ˈstɑːrtɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "开始",
+            "lemma": "start",
+            "grammar": "start 加 ed 变成过去式 started。"
+          },
+          "mth1_c2_t421": {
+            "word": "to",
+            "phonetic": "/tuː/",
+            "pos": "介词/不定式",
+            "meaning": "到，去",
+            "lemma": "本身即原型",
+            "grammar": "表示翻到某一页，或连接动词目的。"
+          },
+          "mth1_c2_t422": {
+            "word": "spin",
+            "phonetic": "/spɪn/",
+            "pos": "动词（原型）",
+            "meaning": "旋转，打转",
+            "lemma": "本身即原型",
+            "grammar": "跟在 to 后面用原型。"
+          },
+          "mth1_c2_t423": {
+            "word": "What’s",
+            "phonetic": "/wʌts/",
+            "pos": "缩写（What is）",
+            "meaning": "什么是，怎么",
+            "lemma": "what is",
+            "grammar": "What is 的缩写。"
+          },
+          "mth1_c2_t424": {
+            "word": "happening",
+            "phonetic": "/ˈhæpənɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "发生",
+            "lemma": "happen",
+            "grammar": "What's happening? 是固定问句：“发生什么事了？”。"
+          },
+          "mth1_c2_t425": {
+            "word": "cried",
+            "phonetic": "/kraɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "大喊，叫道",
+            "lemma": "cry",
+            "grammar": "cry 变 y 为 i 加 ed 变成过去式 cried。"
+          },
+          "mth1_c2_t426": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t427": {
+            "word": "Get down",
+            "phonetic": "/ɡɛt daʊn/",
+            "pos": "动词短语",
+            "meaning": "蹲下，趴下",
+            "lemma": "本身即原型",
+            "grammar": "叫别人赶紧低头蹲下躲避危险。",
+            "parts": [
+              {
+                "word": "get",
+                "phonetic": "/ɡɛt/",
+                "pos": "动词",
+                "meaning": "变得，处于"
+              },
+              {
+                "word": "down",
+                "phonetic": "/daʊn/",
+                "pos": "副词",
+                "meaning": "向下"
+              }
+            ]
+          },
+          "mth1_c2_t428": {
+            "word": "shouted",
+            "phonetic": "/ˈʃaʊtɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "喊叫，大喊",
+            "lemma": "shout",
+            "grammar": "shout 加 ed 变成过去式 shouted。"
+          },
+          "mth1_c2_t429": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t430": {
+            "word": "She",
+            "phonetic": "/ʃiː/",
+            "pos": "代词",
+            "meaning": "她（指安妮）",
+            "lemma": "本身即原型",
+            "grammar": "女性单数第三人称主格。"
+          },
+          "mth1_c2_t431": {
+            "word": "pulled",
+            "phonetic": "/pʊld/",
+            "pos": "动词（过去式）",
+            "meaning": "拉，拽",
+            "lemma": "pull",
+            "grammar": "pull 加 ed 变成过去式 pulled。"
+          },
+          "mth1_c2_t432": {
+            "word": "him",
+            "phonetic": "/hɪm/",
+            "pos": "代词（宾格）",
+            "meaning": "他",
+            "lemma": "he",
+            "grammar": "跟在动词 pulled 后面作宾语，he 变成 him。"
+          },
+          "mth1_c2_t433": {
+            "word": "back",
+            "phonetic": "/bæk/",
+            "pos": "副词",
+            "meaning": "向后，回来",
+            "lemma": "本身即原型",
+            "grammar": "pulled him back 表示“把他往后拉回来”。"
+          },
+          "mth1_c2_t434": {
+            "word": "from",
+            "phonetic": "/frʌm/",
+            "pos": "介词",
+            "meaning": "从……（手里）",
+            "lemma": "本身即原型",
+            "grammar": "grab ... from her 表示“从她手里拿过来”。"
+          },
+          "mth1_c2_t435": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t436": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t437": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t438": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t439": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t440": {
+            "word": "spinning",
+            "phonetic": "/ˈspɪnɪŋ/",
+            "pos": "动词（现在分词）",
+            "meaning": "旋转，打转",
+            "lemma": "spin",
+            "grammar": "spin 双写 n 加 ing；was spinning 表示“正在不停旋转”。"
+          },
+          "mth1_c2_t441": {
+            "word": "Faster",
+            "phonetic": "/ˈfæstər/",
+            "pos": "副词（比较级）",
+            "meaning": "更快地",
+            "lemma": "fast",
+            "grammar": "faster and faster 表示“越来越快”。"
+          },
+          "mth1_c2_t442": {
+            "word": "and",
+            "phonetic": "/ænd/",
+            "pos": "连词",
+            "meaning": "和，并且",
+            "lemma": "本身即原型",
+            "grammar": "连接两个并列的词或句子。"
+          },
+          "mth1_c2_t443": {
+            "word": "faster",
+            "phonetic": "/ˈfæstər/",
+            "pos": "副词（比较级）",
+            "meaning": "更快地",
+            "lemma": "fast",
+            "grammar": "faster and faster 表示“越来越快”。"
+          },
+          "mth1_c2_t444": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t445": {
+            "word": "squeezed",
+            "phonetic": "/skwiːzd/",
+            "pos": "动词（过去式）",
+            "meaning": "用力闭紧，挤",
+            "lemma": "squeeze",
+            "grammar": "squeezed his eyes shut 表示“紧紧闭上眼睛”。"
+          },
+          "mth1_c2_t446": {
+            "word": "his",
+            "phonetic": "/hɪz/",
+            "pos": "物主代词",
+            "meaning": "他的",
+            "lemma": "he",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t447": {
+            "word": "eyes",
+            "phonetic": "/aɪz/",
+            "pos": "名词（复数）",
+            "meaning": "眼睛",
+            "lemma": "eye",
+            "grammar": "人有两只眼睛，所以 eye 加 s 变复数。"
+          },
+          "mth1_c2_t448": {
+            "word": "shut",
+            "phonetic": "/ʃʌt/",
+            "pos": "形容词/过去分词",
+            "meaning": "闭上的，合上的",
+            "lemma": "本身即原型",
+            "grammar": "眼睛紧紧闭着的状态。"
+          },
+          "mth1_c2_t449": {
+            "word": "He",
+            "phonetic": "/hiː/",
+            "pos": "代词",
+            "meaning": "他（指杰克或动物）",
+            "lemma": "本身即原型",
+            "grammar": "男性单数第三人称主格。"
+          },
+          "mth1_c2_t450": {
+            "word": "held on to",
+            "phonetic": "/hɛld ɑːn tuː/",
+            "pos": "动词短语（过去式）",
+            "meaning": "紧紧抓住",
+            "lemma": "hold on to",
+            "grammar": "hold 的过去式是 held，表示死死抓住不放。",
+            "parts": [
+              {
+                "word": "held",
+                "phonetic": "/hɛld/",
+                "pos": "动词（过去式）",
+                "meaning": "抓（原型 hold）"
+              },
+              {
+                "word": "on",
+                "phonetic": "/ɑːn/",
+                "pos": "副词",
+                "meaning": "持续"
+              },
+              {
+                "word": "to",
+                "phonetic": "/tuː/",
+                "pos": "介词",
+                "meaning": "到"
+              }
+            ]
+          },
+          "mth1_c2_t451": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t452": {
+            "word": "Then",
+            "phonetic": "/ðɛn/",
+            "pos": "副词",
+            "meaning": "然后，接着",
+            "lemma": "本身即原型",
+            "grammar": "表示时间顺序的下一步。"
+          },
+          "mth1_c2_t453": {
+            "word": "everything",
+            "phonetic": "/ˈɛvriθɪŋ/",
+            "pos": "代词",
+            "meaning": "一切事物，所有东西",
+            "lemma": "本身即原型",
+            "grammar": "作主语时视为单数，所以后面用 was。"
+          },
+          "mth1_c2_t454": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t455": {
+            "word": "still",
+            "phonetic": "/stɪl/",
+            "pos": "形容词",
+            "meaning": "静止不动的，平静的",
+            "lemma": "本身即原型",
+            "grammar": "这里不是“仍然”，而是形容完全停下来、一动不动。"
+          },
+          "mth1_c2_t456": {
+            "word": "Absolutely",
+            "phonetic": "/ˌæbsəˈluːtli/",
+            "pos": "副词",
+            "meaning": "完全地，绝对地",
+            "lemma": "absolute",
+            "grammar": "修饰 still，强调“彻底静止了”。"
+          },
+          "mth1_c2_t457": {
+            "word": "still",
+            "phonetic": "/stɪl/",
+            "pos": "形容词",
+            "meaning": "静止不动的，平静的",
+            "lemma": "本身即原型",
+            "grammar": "这里不是“仍然”，而是形容完全停下来、一动不动。"
+          },
+          "mth1_c2_t458": {
+            "word": "Jack",
+            "phonetic": "/dʒæk/",
+            "pos": "专有名词（人名）",
+            "meaning": "杰克（哥哥的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文男子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t459": {
+            "word": "opened",
+            "phonetic": "/ˈoʊpənd/",
+            "pos": "动词（过去式）",
+            "meaning": "打开，翻开",
+            "lemma": "open",
+            "grammar": "open 加 ed 变成过去式 opened。"
+          },
+          "mth1_c2_t460": {
+            "word": "his",
+            "phonetic": "/hɪz/",
+            "pos": "物主代词",
+            "meaning": "他的",
+            "lemma": "he",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t461": {
+            "word": "eyes",
+            "phonetic": "/aɪz/",
+            "pos": "名词（复数）",
+            "meaning": "眼睛",
+            "lemma": "eye",
+            "grammar": "人有两只眼睛，所以 eye 加 s 变复数。"
+          },
+          "mth1_c2_t462": {
+            "word": "Sunlight",
+            "phonetic": "/ˈsʌnlaɪt/",
+            "pos": "名词（不可数）",
+            "meaning": "阳光，太阳光",
+            "lemma": "本身即原型",
+            "grammar": "sun（太阳）+ light（光）= 阳光。"
+          },
+          "mth1_c2_t463": {
+            "word": "slanted",
+            "phonetic": "/ˈslæntɪd/",
+            "pos": "动词（过去式）",
+            "meaning": "斜射，倾斜照进来",
+            "lemma": "slant",
+            "grammar": "slant 加 ed 变成过去式，描绘阳光斜着照进窗户。"
+          },
+          "mth1_c2_t464": {
+            "word": "through",
+            "phonetic": "/θruː/",
+            "pos": "介词",
+            "meaning": "穿过，通过",
+            "lemma": "本身即原型",
+            "grammar": "表示从洞口或通道中间穿过去。"
+          },
+          "mth1_c2_t465": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t466": {
+            "word": "window",
+            "phonetic": "/ˈwɪndoʊ/",
+            "pos": "名词",
+            "meaning": "窗户",
+            "lemma": "本身即原型",
+            "grammar": "单数名词，指树屋的窗户。"
+          },
+          "mth1_c2_t467": {
+            "word": "There",
+            "phonetic": "/ðɛr/",
+            "pos": "副词",
+            "meaning": "那里",
+            "lemma": "本身即原型",
+            "grammar": "引导存在句，表示“在那里有……”。"
+          },
+          "mth1_c2_t468": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t469": {
+            "word": "Annie",
+            "phonetic": "/ˈæni/",
+            "pos": "专有名词（人名）",
+            "meaning": "安妮（妹妹的名字）",
+            "lemma": "本身即原型",
+            "grammar": "英文女子名，人名首字母必须大写。"
+          },
+          "mth1_c2_t470": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t471": {
+            "word": "books",
+            "phonetic": "/bʊks/",
+            "pos": "名词（复数）",
+            "meaning": "书，书籍",
+            "lemma": "book",
+            "grammar": "不止一本书，所以在 book 后面加 s 变成复数。"
+          },
+          "mth1_c2_t472": {
+            "word": "His",
+            "phonetic": "/hɪz/",
+            "pos": "物主代词",
+            "meaning": "他的",
+            "lemma": "he",
+            "grammar": "修饰后面的名词。"
+          },
+          "mth1_c2_t473": {
+            "word": "backpack",
+            "phonetic": "/ˈbækpæk/",
+            "pos": "名词",
+            "meaning": "背包，双肩包",
+            "lemma": "本身即原型",
+            "grammar": "back（背）+ pack（包）= 背包。"
+          },
+          "mth1_c2_t474": {
+            "word": "The",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，这些",
+            "lemma": "本身即原型",
+            "grammar": "特指前面提到过的事物；放句首时首字母大写。"
+          },
+          "mth1_c2_t475": {
+            "word": "tree house",
+            "phonetic": "/triː haʊs/",
+            "pos": "名词短语",
+            "meaning": "树屋",
+            "lemma": "本身即原型",
+            "grammar": "tree（树）+ house（房子）合起来指建在树上的小屋。",
+            "parts": [
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              },
+              {
+                "word": "house",
+                "phonetic": "/haʊs/",
+                "pos": "名词",
+                "meaning": "房子"
+              }
+            ]
+          },
+          "mth1_c2_t476": {
+            "word": "was",
+            "phonetic": "/wʌz/",
+            "pos": "be 动词（过去式）",
+            "meaning": "是",
+            "lemma": "be",
+            "grammar": "is 的过去式，主语是单数时用 was。"
+          },
+          "mth1_c2_t477": {
+            "word": "still",
+            "phonetic": "/stɪl/",
+            "pos": "副词",
+            "meaning": "仍然，还是",
+            "lemma": "本身即原型",
+            "grammar": "放在 be 动词后面，表示“依然在……”。"
+          },
+          "mth1_c2_t478": {
+            "word": "high up",
+            "phonetic": "/haɪ ʌp/",
+            "pos": "副词短语",
+            "meaning": "高高地",
+            "lemma": "本身即原型",
+            "grammar": "表示树屋依然在高高的树上。",
+            "parts": [
+              {
+                "word": "high",
+                "phonetic": "/haɪ/",
+                "pos": "副词",
+                "meaning": "高"
+              },
+              {
+                "word": "up",
+                "phonetic": "/ʌp/",
+                "pos": "副词",
+                "meaning": "在上面"
+              }
+            ]
+          },
+          "mth1_c2_t479": {
+            "word": "in",
+            "phonetic": "/ɪn/",
+            "pos": "介词",
+            "meaning": "在……里面",
+            "lemma": "本身即原型",
+            "grammar": "表示位置在某个空间或物体里面。"
+          },
+          "mth1_c2_t480": {
+            "word": "an",
+            "phonetic": "/æn/",
+            "pos": "不定冠词",
+            "meaning": "一个，一只",
+            "lemma": "本身即原型",
+            "grammar": "后面单词以元音音素开头时，用 an 代替 a。"
+          },
+          "mth1_c2_t481": {
+            "word": "oak tree",
+            "phonetic": "/oʊk triː/",
+            "pos": "名词短语",
+            "meaning": "橡树",
+            "lemma": "本身即原型",
+            "grammar": "oak（橡木）+ tree（树）= 橡树。",
+            "parts": [
+              {
+                "word": "oak",
+                "phonetic": "/oʊk/",
+                "pos": "名词",
+                "meaning": "橡树"
+              },
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              }
+            ]
+          },
+          "mth1_c2_t482": {
+            "word": "But",
+            "phonetic": "/bʌt/",
+            "pos": "连词",
+            "meaning": "但是",
+            "lemma": "本身即原型",
+            "grammar": "表示转折。"
+          },
+          "mth1_c2_t483": {
+            "word": "it",
+            "phonetic": "/ɪt/",
+            "pos": "代词",
+            "meaning": "它",
+            "lemma": "本身即原型",
+            "grammar": "指代前面提到的那本书或那个生物。"
+          },
+          "mth1_c2_t484": {
+            "word": "wasn’t",
+            "phonetic": "/ˈwʌzənt/",
+            "pos": "缩写（was not）",
+            "meaning": "不是",
+            "lemma": "was not",
+            "grammar": "was not 的缩写形式。"
+          },
+          "mth1_c2_t485": {
+            "word": "the",
+            "phonetic": "/ðə/",
+            "pos": "定冠词",
+            "meaning": "这个，那个",
+            "lemma": "本身即原型",
+            "grammar": "放在名词前面，特指双方都知道或上文提到的那个事物。"
+          },
+          "mth1_c2_t486": {
+            "word": "same",
+            "phonetic": "/seɪm/",
+            "pos": "形容词",
+            "meaning": "相同的，同一棵",
+            "lemma": "本身即原型",
+            "grammar": "the same oak tree 表示“同一棵橡树”。"
+          },
+          "mth1_c2_t487": {
+            "word": "oak tree",
+            "phonetic": "/oʊk triː/",
+            "pos": "名词短语",
+            "meaning": "橡树",
+            "lemma": "本身即原型",
+            "grammar": "oak（橡木）+ tree（树）= 橡树。",
+            "parts": [
+              {
+                "word": "oak",
+                "phonetic": "/oʊk/",
+                "pos": "名词",
+                "meaning": "橡树"
+              },
+              {
+                "word": "tree",
+                "phonetic": "/triː/",
+                "pos": "名词",
+                "meaning": "树"
+              }
+            ]
+          }
+        }
       }
     ]
   }
