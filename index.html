@@ -523,6 +523,9 @@
       flex-direction: column;
       gap: 8px;
       margin-top: 10px;
+      overflow-y: auto;
+      flex: 1;
+      min-height: 0;
     }
 
     .sidebar-quick-list .article-item {
@@ -3806,7 +3809,7 @@
 
       countEl.textContent = `共 ${articles.length} 篇`;
       if (sidebarCurrentArtEl) {
-        sidebarCurrentArtEl.textContent = currentArticle
+        sidebarCurrentArtEl.textContent = (!currentBook && currentArticle)
           ? `当前：${currentArticle.titleText}`
           : "点击查看全部文章";
       }
@@ -3865,6 +3868,43 @@
     function renderSidebarQuickList(completedIds) {
       if (!sidebarQuickListEl) return;
       sidebarQuickListEl.innerHTML = "";
+
+      const inBookshelfView = Boolean(bookshelfView && bookshelfView.classList.contains("visible"));
+      const inLibraryView = Boolean(libraryView && libraryView.classList.contains("visible"));
+
+      if (inBookshelfView && !currentBook) {
+        return;
+      }
+
+      if (currentBook && !inLibraryView) {
+        const chaps = currentBook.chapters || [];
+        const dirTitle = document.createElement("div");
+        dirTitle.className = "sidebar-sub";
+        dirTitle.style.margin = "2px 2px 4px";
+        dirTitle.style.fontWeight = "700";
+        dirTitle.textContent = `📖 ${currentBook.titleZh || currentBook.title} · 目录`;
+        sidebarQuickListEl.appendChild(dirTitle);
+
+        chaps.forEach((ch, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "article-item" + (idx === currentChapterIndex ? " active" : "");
+          const doneBadge = completedIds && completedIds.has(ch.id)
+            ? '<span class="lib-done-badge">✓ 已默写</span>'
+            : "";
+          const rawZh = (ch.title && ch.title.zh) ? ch.title.zh.replace(/^第\s*\d+\s*章[：:]/, "").trim() : "";
+          btn.innerHTML = `<div class="ai-top-row"><span class="ai-date"></span>${doneBadge}</div><div class="ai-title"></div><div class="ai-title-zh"></div>`;
+          btn.querySelector(".ai-date").textContent = `第 ${idx + 1} 章`;
+          btn.querySelector(".ai-title").textContent = ch.titleText || "";
+          btn.querySelector(".ai-title-zh").textContent = rawZh;
+          btn.addEventListener("click", () => {
+            openBookChapter(currentBook, idx);
+          });
+          sidebarQuickListEl.appendChild(btn);
+        });
+        return;
+      }
+
       if (articles.length === 0) return;
 
       const newestFirst = [...articles].reverse();
@@ -6206,7 +6246,10 @@
         const chapsHtml = chaps.map((c, idx) => {
           const isCur = currentBook && currentBook.id === book.id && currentChapterIndex === idx;
           const isBm = idx === savedIdx;
-          return `<button type="button" class="book-chap-btn ${isCur ? "active" : ""}" data-chap-idx="${idx}">第 ${idx + 1} 章${isBm ? " · 书签" : ""}</button>`;
+          const cleanEn = (c.titleText || "").replace(/^\d+\.\s*/, "");
+          const rawZh = (c.title && c.title.zh) ? c.title.zh.replace(/^第\s*\d+\s*章[：:]/, "").trim() : "";
+          const label = cleanEn ? `第 ${idx + 1} 章 · ${cleanEn}${rawZh ? `（${rawZh}）` : ""}` : `第 ${idx + 1} 章`;
+          return `<button type="button" class="book-chap-btn ${isCur ? "active" : ""}" data-chap-idx="${idx}">${label}${isBm ? " · 书签" : ""}</button>`;
         }).join("");
 
         card.innerHTML = `
@@ -6255,6 +6298,7 @@
       if (bookshelfEntryBtn) bookshelfEntryBtn.classList.add("active");
       if (bookshelfView) bookshelfView.classList.add("visible");
       renderBookshelf();
+      renderSidebar();
     }
 
     function switchToLibrary() {
