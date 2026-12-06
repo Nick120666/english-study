@@ -79,14 +79,163 @@
       z-index: 20;
     }
 
+    .mobile-topbar,
+    .sidebar-backdrop,
+    .mobile-bottom-bar {
+      display: none;
+    }
+
+    .sentence-wrap.bookmarked-sentence,
+    .title-block.bookmarked-sentence {
+      border-left: 3px solid #f59e0b;
+      background: #fffbeb;
+    }
+
+    .mini-btn.bm-active {
+      background: #fef3c7;
+      color: #b45309;
+      border-color: #fcd34d;
+      font-weight: 700;
+    }
+
     @media (max-width: 860px) {
+      body {
+        padding: 12px 14px 106px;
+      }
+
+      .mobile-topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        position: sticky;
+        top: 0;
+        z-index: 35;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border);
+        padding: 10px 14px;
+        margin: -12px -14px 12px;
+      }
+
+      .mobile-topbar-title {
+        flex: 1;
+        min-width: 0;
+        font-size: 14px;
+        font-weight: 700;
+        color: #0f172a;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        text-align: center;
+      }
+
+      .mobile-menu-btn {
+        border: 1px solid var(--border);
+        background: #f8fafc;
+        color: #0f172a;
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+
+      .sidebar-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.42);
+        z-index: 55;
+      }
+
+      .sidebar-backdrop.visible {
+        display: block;
+      }
+
       .sidebar {
-        position: static;
-        width: 100%;
-        height: auto;
-        max-height: none;
-        overflow: visible;
-        margin-bottom: 16px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 280px;
+        max-width: 84vw;
+        height: 100vh;
+        max-height: 100vh;
+        border-radius: 0 16px 16px 0;
+        overflow-y: auto;
+        z-index: 60;
+        transform: translateX(-105%);
+        transition: transform 0.22s ease;
+        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.22);
+      }
+
+      .sidebar.mobile-open {
+        transform: translateX(0);
+      }
+
+      .toolbar {
+        padding: 10px 12px;
+        margin-bottom: 12px;
+        gap: 8px;
+      }
+
+      .toolbar .tip {
+        display: none;
+      }
+
+      .toolbar .player-bar {
+        display: none;
+      }
+
+      .mobile-bottom-bar.visible {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        position: fixed;
+        left: 10px;
+        right: 10px;
+        bottom: max(10px, env(safe-area-inset-bottom));
+        z-index: 45;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid #cbd5e1;
+        border-radius: 16px;
+        padding: 8px 10px;
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.16);
+      }
+
+      .mob-bar-btn {
+        flex: 1;
+        border: 1px solid var(--border);
+        background: #f8fafc;
+        color: #1e293b;
+        border-radius: 10px;
+        padding: 8px 4px;
+        font-size: 12.5px;
+        font-weight: 600;
+        cursor: pointer;
+        text-align: center;
+        white-space: nowrap;
+      }
+
+      .mob-bar-btn.primary {
+        background: var(--primary);
+        color: #ffffff;
+        border-color: var(--primary);
+      }
+
+      .mob-bar-btn.active-mode {
+        background: var(--primary-soft);
+        color: var(--primary);
+        border-color: var(--primary);
+      }
+
+      .mob-bar-btn:disabled {
+        opacity: 0.42;
       }
     }
 
@@ -2189,8 +2338,14 @@
   </style>
 </head>
 <body>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
   <div class="layout">
-    <aside class="sidebar">
+    <header class="mobile-topbar" id="mobile-topbar">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" type="button">☰ 菜单</button>
+      <div class="mobile-topbar-title" id="mobile-topbar-title">📕 英语书架</div>
+      <button class="mobile-menu-btn" id="mobile-top-bm-btn" type="button" title="跳到书签">🔖</button>
+    </header>
+    <aside class="sidebar" id="sidebar">
       <div class="nav-tabs">
         <button class="nav-tab active" id="tab-reader" type="button">📖 精读</button>
         <button class="nav-tab" id="tab-practice" type="button">✏️ 默写</button>
@@ -2231,6 +2386,7 @@
                 点词自动发音
               </label>
               <button class="btn primary" id="toggle-all-zh" type="button">显示全部中文</button>
+              <button class="btn" id="jump-bookmark-btn" type="button" style="display:none;">🔖 跳到书签</button>
               <button class="btn amber" id="quick-practice-btn" type="button">✏️ 默写本篇</button>
             </div>
           </div>
@@ -2383,6 +2539,7 @@
             <h2>📚 英语精读文章库</h2>
             <div class="tip" id="library-count-tip">共 0 篇文章</div>
           </div>
+          <button class="btn" id="lib-to-bookshelf-btn" type="button">📕 切换到书架</button>
         </div>
         <input type="search" id="article-search" class="sidebar-search" style="max-width:380px;margin-bottom:14px;" placeholder="🔍 搜索中英文标题或内容..." />
         <div class="library-grid" id="article-list"></div>
@@ -2395,11 +2552,20 @@
             <h2>📕 英语书架</h2>
             <div class="tip" id="bookshelf-count-tip">共 0 本书</div>
           </div>
+          <button class="btn" id="bookshelf-to-lib-btn" type="button">📚 切换到文章库</button>
         </div>
         <input type="search" id="book-search" class="sidebar-search" style="max-width:380px;margin-bottom:14px;" placeholder="🔍 搜索书名或作者..." />
         <div class="bookshelf-grid" id="bookshelf-grid"></div>
       </section>
     </div>
+  </div>
+
+  <div class="mobile-bottom-bar" id="mobile-bottom-bar">
+    <button class="mob-bar-btn primary" id="mob-play-btn" type="button">▶ 朗读</button>
+    <button class="mob-bar-btn" id="mob-stop-btn" type="button" disabled>⏹ 停止</button>
+    <button class="mob-bar-btn" id="mob-zh-btn" type="button">中文</button>
+    <button class="mob-bar-btn" id="mob-guide-btn" type="button">🎙️ 领读</button>
+    <button class="mob-bar-btn" id="mob-bm-btn" type="button">🔖 书签</button>
   </div>
 
   <div class="word-card" id="word-card" role="dialog" aria-modal="false">
@@ -2459,6 +2625,7 @@
     const ACTIVITY_STORAGE_KEY = "english_beginner_activity_v1";
     const ANNOTATIONS_STORAGE_KEY = "english_beginner_annotations_v1";
     const BOOK_PROGRESS_STORAGE_KEY = "english_beginner_book_progress_v1";
+    const BOOKMARK_STORAGE_KEY = "english_beginner_reading_bookmarks_v1";
     const STOP_WORDS = new Set([
       "a", "an", "the", "is", "am", "are", "was", "were", "be", "in", "on", "of",
       "to", "and", "at", "for", "it", "its", "he", "she", "they", "his", "her",
@@ -2552,12 +2719,104 @@
     const readerGridEl = document.getElementById("reader-grid");
     let isReadGuideOn = false;
 
+    const sidebarEl = document.getElementById("sidebar");
+    const sidebarBackdropEl = document.getElementById("sidebar-backdrop");
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileTopbarTitleEl = document.getElementById("mobile-topbar-title");
+    const mobileTopBmBtn = document.getElementById("mobile-top-bm-btn");
+    const mobileBottomBarEl = document.getElementById("mobile-bottom-bar");
+    const mobPlayBtn = document.getElementById("mob-play-btn");
+    const mobStopBtn = document.getElementById("mob-stop-btn");
+    const mobZhBtn = document.getElementById("mob-zh-btn");
+    const mobGuideBtn = document.getElementById("mob-guide-btn");
+    const mobBmBtn = document.getElementById("mob-bm-btn");
+    const jumpBookmarkBtn = document.getElementById("jump-bookmark-btn");
+    const libToBookshelfBtn = document.getElementById("lib-to-bookshelf-btn");
+    const bookshelfToLibBtn = document.getElementById("bookshelf-to-lib-btn");
+
+    function openMobileDrawer() {
+      if (sidebarEl) sidebarEl.classList.add("mobile-open");
+      if (sidebarBackdropEl) sidebarBackdropEl.classList.add("visible");
+    }
+
+    function closeMobileDrawer() {
+      if (sidebarEl) sidebarEl.classList.remove("mobile-open");
+      if (sidebarBackdropEl) sidebarBackdropEl.classList.remove("visible");
+    }
+
+    if (mobileMenuBtn) mobileMenuBtn.addEventListener("click", openMobileDrawer);
+    if (sidebarBackdropEl) sidebarBackdropEl.addEventListener("click", closeMobileDrawer);
+
+    function loadReadingBookmarks() {
+      return loadStore(BOOKMARK_STORAGE_KEY);
+    }
+
+    function getBookmarkForArticle(artId) {
+      if (!artId) return null;
+      return loadReadingBookmarks()[artId] || null;
+    }
+
+    function toggleReadingBookmark(artId, sentId) {
+      if (!artId || !sentId) return;
+      const all = loadReadingBookmarks();
+      if (all[artId] && all[artId].sentId === sentId) {
+        delete all[artId];
+      } else {
+        all[artId] = { sentId, updatedAt: Date.now() };
+      }
+      saveStore(BOOKMARK_STORAGE_KEY, all);
+      refreshBookmarkUI();
+    }
+
+    function refreshBookmarkUI() {
+      const bm = currentArticle ? getBookmarkForArticle(currentArticle.id) : null;
+      root.querySelectorAll("[data-sent-id]").forEach((wrap) => {
+        const isBm = Boolean(bm && wrap.dataset.sentId === bm.sentId);
+        wrap.classList.toggle("bookmarked-sentence", isBm);
+        const btn = wrap.querySelector(".bm-btn");
+        if (btn) {
+          btn.classList.toggle("bm-active", isBm);
+          btn.textContent = isBm ? "🔖 已书签" : "🔖";
+        }
+      });
+      if (jumpBookmarkBtn) {
+        jumpBookmarkBtn.style.display = bm ? "inline-block" : "none";
+      }
+      if (mobBmBtn) {
+        mobBmBtn.classList.toggle("active-mode", Boolean(bm));
+        mobBmBtn.textContent = bm ? "🔖 续读" : "🔖 书签";
+      }
+      if (mobileTopBmBtn) {
+        mobileTopBmBtn.style.opacity = bm ? "1" : "0.45";
+      }
+    }
+
+    function jumpToCurrentBookmark(silentIfNone) {
+      if (!currentArticle) return;
+      const bm = getBookmarkForArticle(currentArticle.id);
+      if (!bm) {
+        if (!silentIfNone) {
+          alert("本篇还没有设置书签。点击任意句子后面的「🔖」即可把那里设为下次续读位置！");
+        }
+        return;
+      }
+      const target = root.querySelector(`[data-sent-id="${bm.sentId}"]`);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+        target.classList.add("jump-highlight");
+        setTimeout(() => target.classList.remove("jump-highlight"), 2000);
+      }
+    }
+
     function setReadGuideOn(on) {
       isReadGuideOn = Boolean(on);
       readerView.classList.toggle("read-guide-on", isReadGuideOn);
       if (toggleReadGuideBtn) {
         toggleReadGuideBtn.classList.toggle("active-mode", isReadGuideOn);
         toggleReadGuideBtn.textContent = isReadGuideOn ? "🎙️ 关闭朗读模式" : "🎙️ 朗读模式";
+      }
+      if (mobGuideBtn) {
+        mobGuideBtn.classList.toggle("active-mode", isReadGuideOn);
       }
     }
 
@@ -2613,6 +2872,7 @@
       ACTIVITY_STORAGE_KEY,
       ANNOTATIONS_STORAGE_KEY,
       BOOK_PROGRESS_STORAGE_KEY,
+      BOOKMARK_STORAGE_KEY,
       "english_beginner_deleted_v1"
     ]);
     let isApplyingCloudSync = false;
@@ -2683,7 +2943,8 @@
         deleted: loadStore("english_beginner_deleted_v1"),
         activity: loadStore(ACTIVITY_STORAGE_KEY),
         annotations: loadStore(ANNOTATIONS_STORAGE_KEY),
-        bookProgress: loadStore(BOOK_PROGRESS_STORAGE_KEY)
+        bookProgress: loadStore(BOOK_PROGRESS_STORAGE_KEY),
+        readingBookmarks: loadStore(BOOKMARK_STORAGE_KEY)
       };
     }
 
@@ -2751,6 +3012,16 @@
           }
         });
         localStorage.setItem(BOOK_PROGRESS_STORAGE_KEY, JSON.stringify(mergedBp));
+
+        const localBm = loadStore(BOOKMARK_STORAGE_KEY);
+        const remBm = remote.readingBookmarks || {};
+        const mergedBm = Object.assign({}, remBm);
+        Object.entries(localBm).forEach(([aid, info]) => {
+          if (!mergedBm[aid] || (info.updatedAt || 0) >= (mergedBm[aid].updatedAt || 0)) {
+            mergedBm[aid] = info;
+          }
+        });
+        localStorage.setItem(BOOKMARK_STORAGE_KEY, JSON.stringify(mergedBm));
 
         updateVocabUI();
         updateSpellErrUI();
@@ -3384,6 +3655,12 @@
       pauseResumeBtn.disabled = !isReadingAll;
       stopReadBtn.disabled = !isReadingAll;
       pauseResumeBtn.textContent = isPaused ? "▶ 继续" : "⏸ 暂停";
+      if (mobPlayBtn) {
+        mobPlayBtn.textContent = !isReadingAll ? "▶ 朗读" : (isPaused ? "▶ 继续" : "⏸ 暂停");
+      }
+      if (mobStopBtn) {
+        mobStopBtn.disabled = !isReadingAll;
+      }
     }
 
     function stopFullReading() {
@@ -3780,8 +4057,21 @@
         zhBtn.textContent = isOpen ? "收起中文" : "中文";
       });
 
+      const bmBtn = document.createElement("button");
+      bmBtn.className = "mini-btn bm-btn";
+      bmBtn.type = "button";
+      bmBtn.textContent = "🔖";
+      bmBtn.title = "设为/取消阅读书签";
+      bmBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (currentArticle) {
+          toggleReadingBookmark(currentArticle.id, sent.id);
+        }
+      });
+
       controls.appendChild(readFromHereBtn);
       controls.appendChild(zhBtn);
+      controls.appendChild(bmBtn);
       enLine.appendChild(controls);
 
       wrap.appendChild(enLine);
@@ -3988,6 +4278,16 @@
       applyAnnotationHighlights();
       renderReviewPane();
       setReviewPaneOpen(false);
+      refreshBookmarkUI();
+      if (mobZhBtn) mobZhBtn.classList.remove("active-mode");
+      if (mobileTopbarTitleEl && currentArticle) {
+        mobileTopbarTitleEl.textContent = currentBook
+          ? `${currentBook.titleZh || currentBook.title} · 第${currentChapterIndex + 1}章`
+          : (currentArticle.titleText || "📖 精读");
+      }
+      if (readerView.style.display !== "none" && currentArticle && getBookmarkForArticle(currentArticle.id)) {
+        setTimeout(() => jumpToCurrentBookmark(true), 120);
+      }
     }
 
     function openWordCard(el, data) {
@@ -6288,6 +6588,8 @@
       statsView.classList.remove("visible");
       if (libraryView) libraryView.classList.remove("visible");
       if (bookshelfView) bookshelfView.classList.remove("visible");
+      if (mobileBottomBarEl) mobileBottomBarEl.classList.remove("visible");
+      closeMobileDrawer();
     }
 
     function switchToBookshelf() {
@@ -6297,6 +6599,7 @@
       hideAllViews();
       if (bookshelfEntryBtn) bookshelfEntryBtn.classList.add("active");
       if (bookshelfView) bookshelfView.classList.add("visible");
+      if (mobileTopbarTitleEl) mobileTopbarTitleEl.textContent = "📕 英语书架";
       renderBookshelf();
       renderSidebar();
     }
@@ -6308,6 +6611,7 @@
       hideAllViews();
       if (libraryEntryBtn) libraryEntryBtn.classList.add("active");
       if (libraryView) libraryView.classList.add("visible");
+      if (mobileTopbarTitleEl) mobileTopbarTitleEl.textContent = "📚 英语精读文章库";
       renderSidebar();
       if (articleSearchEl) setTimeout(() => articleSearchEl.focus(), 30);
     }
@@ -6327,6 +6631,12 @@
       hideAllViews();
       tabReader.classList.add("active");
       readerView.style.display = "block";
+      if (mobileBottomBarEl) mobileBottomBarEl.classList.add("visible");
+      if (mobileTopbarTitleEl && currentArticle) {
+        mobileTopbarTitleEl.textContent = currentBook
+          ? `${currentBook.titleZh || currentBook.title} · 第${currentChapterIndex + 1}章`
+          : (currentArticle.titleText || "📖 精读");
+      }
       renderBookChapterBar();
     }
 
@@ -6598,6 +6908,29 @@
       });
     }
 
+    if (jumpBookmarkBtn) jumpBookmarkBtn.addEventListener("click", () => jumpToCurrentBookmark(false));
+    if (mobileTopBmBtn) mobileTopBmBtn.addEventListener("click", () => jumpToCurrentBookmark(false));
+    if (mobBmBtn) mobBmBtn.addEventListener("click", () => jumpToCurrentBookmark(false));
+    if (mobGuideBtn) mobGuideBtn.addEventListener("click", () => setReadGuideOn(!isReadGuideOn));
+    if (mobZhBtn) {
+      mobZhBtn.addEventListener("click", () => {
+        toggleAllBtn.click();
+        mobZhBtn.classList.toggle("active-mode", allZhVisible);
+      });
+    }
+    if (mobPlayBtn) {
+      mobPlayBtn.addEventListener("click", () => {
+        if (!isReadingAll) {
+          playFromSentenceIndex(0);
+        } else {
+          pauseResumeBtn.click();
+        }
+      });
+    }
+    if (mobStopBtn) mobStopBtn.addEventListener("click", stopFullReading);
+    if (libToBookshelfBtn) libToBookshelfBtn.addEventListener("click", switchToBookshelf);
+    if (bookshelfToLibBtn) bookshelfToLibBtn.addEventListener("click", switchToLibrary);
+
     renderSidebar();
     updateBookshelfSidebarUI();
     renderArticle();
@@ -6605,6 +6938,11 @@
     updateSpellErrUI();
     renderWeekStrip();
     updateCloudSyncBadge();
+    if (window.innerWidth <= 860) {
+      switchToBookshelf();
+    } else if (mobileBottomBarEl) {
+      mobileBottomBarEl.classList.add("visible");
+    }
     pullFromGist(true);
   </script>
 </body>
