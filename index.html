@@ -97,6 +97,56 @@
       font-weight: 700;
     }
 
+    .article-stage {
+      position: relative;
+      min-width: 0;
+    }
+
+    .draw-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 12;
+      touch-action: pan-y;
+    }
+
+    .draw-canvas.pen-active {
+      pointer-events: auto;
+      cursor: crosshair;
+    }
+
+    .draw-toolbar {
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed #e2e8f0;
+      width: 100%;
+    }
+
+    .draw-toolbar.visible {
+      display: flex;
+    }
+
+    .draw-color-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 1px #cbd5e1;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.12s ease;
+    }
+
+    .draw-color-dot.active {
+      box-shadow: 0 0 0 2px #0f172a;
+      transform: scale(1.12);
+    }
+
     .lib-bm-badge {
       font-size: 11px;
       font-weight: 700;
@@ -2406,6 +2456,7 @@
               </select>
             </label>
             <button class="btn" id="toggle-read-guide-btn" type="button" style="margin-left:auto;">🎙️ 朗读模式</button>
+            <button class="btn" id="toggle-draw-btn" type="button">✏️ 画笔</button>
             <button class="btn" id="toggle-review-btn" type="button">💬 审阅批注</button>
           </div>
           <div class="read-guide-legend" id="read-guide-legend">
@@ -2415,6 +2466,20 @@
             <span><strong style="color:#ea580c;">‿</strong> 连读</span>
             <span><strong style="color:#d97706;">↗</strong> 升调</span>
             <span><strong style="color:#16a34a;">↘</strong> 降调</span>
+          </div>
+          <div class="draw-toolbar" id="draw-toolbar">
+            <button class="btn active-mode" id="draw-tool-pen" type="button">✏️ 细字笔</button>
+            <button class="btn" id="draw-tool-hl" type="button">🖍️ 荧光笔</button>
+            <button class="btn" id="draw-tool-eraser" type="button">🧹 橡皮擦</button>
+            <span style="display:inline-flex;align-items:center;gap:6px;margin:0 4px;">
+              <button class="draw-color-dot active" data-draw-color="#ef4444" style="background:#ef4444;" type="button" title="红色"></button>
+              <button class="draw-color-dot" data-draw-color="#facc15" style="background:#facc15;" type="button" title="黄色"></button>
+              <button class="draw-color-dot" data-draw-color="#2563eb" style="background:#2563eb;" type="button" title="蓝色"></button>
+              <button class="draw-color-dot" data-draw-color="#16a34a" style="background:#16a34a;" type="button" title="绿色"></button>
+            </span>
+            <button class="btn" id="draw-finger-btn" type="button" title="默认仅平板笔可画、手指滑屏；开启后手指或鼠标也能画">👆 手指也可画</button>
+            <button class="btn" id="draw-undo-btn" type="button" style="margin-left:auto;">↩️ 撤销</button>
+            <button class="btn" id="draw-clear-btn" type="button">🗑️ 清空</button>
           </div>
         </div>
 
@@ -2429,7 +2494,10 @@
         </div>
 
         <div class="reader-grid review-collapsed" id="reader-grid">
-          <main class="article-card" id="article-root"></main>
+          <div class="article-stage" id="article-stage">
+            <main class="article-card" id="article-root"></main>
+            <canvas class="draw-canvas" id="draw-canvas"></canvas>
+          </div>
           <aside class="review-pane" id="review-pane">
             <div class="review-pane-head">
               <h3>💬 审阅批注</h3>
@@ -2618,6 +2686,7 @@
     const ANNOTATIONS_STORAGE_KEY = "english_beginner_annotations_v1";
     const BOOK_PROGRESS_STORAGE_KEY = "english_beginner_book_progress_v1";
     const BOOKMARK_STORAGE_KEY = "english_beginner_reading_bookmarks_v1";
+    const DRAWINGS_STORAGE_KEY = "english_beginner_drawings_v1";
     const STOP_WORDS = new Set([
       "a", "an", "the", "is", "am", "are", "was", "were", "be", "in", "on", "of",
       "to", "and", "at", "for", "it", "its", "he", "she", "they", "his", "her",
@@ -2868,6 +2937,7 @@
       ANNOTATIONS_STORAGE_KEY,
       BOOK_PROGRESS_STORAGE_KEY,
       BOOKMARK_STORAGE_KEY,
+      DRAWINGS_STORAGE_KEY,
       "english_beginner_deleted_v1"
     ]);
     let isApplyingCloudSync = false;
@@ -2939,7 +3009,8 @@
         activity: loadStore(ACTIVITY_STORAGE_KEY),
         annotations: loadStore(ANNOTATIONS_STORAGE_KEY),
         bookProgress: loadStore(BOOK_PROGRESS_STORAGE_KEY),
-        readingBookmarks: loadStore(BOOKMARK_STORAGE_KEY)
+        readingBookmarks: loadStore(BOOKMARK_STORAGE_KEY),
+        drawings: loadStore(DRAWINGS_STORAGE_KEY)
       };
     }
 
@@ -3017,6 +3088,17 @@
           }
         });
         localStorage.setItem(BOOKMARK_STORAGE_KEY, JSON.stringify(mergedBm));
+
+        const localDr = loadStore(DRAWINGS_STORAGE_KEY);
+        const remDr = remote.drawings || {};
+        const mergedDr = Object.assign({}, remDr);
+        Object.entries(localDr).forEach(([aid, info]) => {
+          if (!mergedDr[aid] || (info.updatedAt || 0) >= (mergedDr[aid].updatedAt || 0)) {
+            mergedDr[aid] = info;
+          }
+        });
+        localStorage.setItem(DRAWINGS_STORAGE_KEY, JSON.stringify(mergedDr));
+        if (typeof redrawDrawings === "function") redrawDrawings();
 
         updateVocabUI();
         updateSpellErrUI();
@@ -4313,6 +4395,9 @@
         mobileTopbarTitleEl.textContent = currentBook
           ? `${currentBook.titleZh || currentBook.title} · 第${currentChapterIndex + 1}章`
           : (currentArticle.titleText || "📖 精读");
+      }
+      if (typeof resizeDrawCanvas === "function") {
+        setTimeout(resizeDrawCanvas, 60);
       }
       if (readerView.style.display !== "none" && currentArticle && getBookmarkForArticle(currentArticle.id)) {
         setTimeout(() => jumpToCurrentBookmark(true), 120);
@@ -6935,6 +7020,255 @@
         syncStatusMsg.textContent = "已清除本机云同步配置";
         syncStatusMsg.style.color = "#64748b";
       });
+    }
+
+    // --- Tablet Stylus / Pen Drawing Overlay ---
+    const articleStageEl = document.getElementById("article-stage");
+    const drawCanvas = document.getElementById("draw-canvas");
+    const drawCtx = drawCanvas ? drawCanvas.getContext("2d") : null;
+    const toggleDrawBtn = document.getElementById("toggle-draw-btn");
+    const drawToolbarEl = document.getElementById("draw-toolbar");
+    const drawToolPenBtn = document.getElementById("draw-tool-pen");
+    const drawToolHlBtn = document.getElementById("draw-tool-hl");
+    const drawToolEraserBtn = document.getElementById("draw-tool-eraser");
+    const drawFingerBtn = document.getElementById("draw-finger-btn");
+    const drawUndoBtn = document.getElementById("draw-undo-btn");
+    const drawClearBtn = document.getElementById("draw-clear-btn");
+
+    let isDrawModeOn = false;
+    let allowFingerDraw = false;
+    let currentDrawTool = "pen"; // "pen" | "highlighter" | "eraser"
+    let currentDrawColor = "#ef4444";
+    let activeStroke = null;
+    let activePointerId = null;
+    let tapCandidate = null;
+
+    function loadAllDrawings() {
+      return loadStore(DRAWINGS_STORAGE_KEY);
+    }
+
+    function getCurrentStrokes() {
+      if (!currentArticle) return [];
+      const all = loadAllDrawings();
+      const rec = all[currentArticle.id];
+      return rec && Array.isArray(rec.strokes) ? rec.strokes : [];
+    }
+
+    function saveCurrentStrokes(strokes) {
+      if (!currentArticle) return;
+      const all = loadAllDrawings();
+      if (!strokes.length) {
+        all[currentArticle.id] = { updatedAt: Date.now(), strokes: [] };
+      } else {
+        all[currentArticle.id] = { updatedAt: Date.now(), strokes };
+      }
+      saveStore(DRAWINGS_STORAGE_KEY, all);
+    }
+
+    function drawSingleStroke(ctx, st, widthCss) {
+      if (!st || !st.points || st.points.length === 0) return;
+      ctx.save();
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      if (st.tool === "eraser") {
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.strokeStyle = "rgba(0,0,0,1)";
+        ctx.lineWidth = st.width || 18;
+      } else if (st.tool === "highlighter") {
+        ctx.globalCompositeOperation = "source-over";
+        ctx.globalAlpha = 0.34;
+        ctx.strokeStyle = st.color || "#facc15";
+        ctx.lineWidth = st.width || 16;
+      } else {
+        ctx.globalCompositeOperation = "source-over";
+        ctx.globalAlpha = 0.92;
+        ctx.strokeStyle = st.color || "#ef4444";
+        ctx.lineWidth = st.width || 2.6;
+      }
+
+      ctx.beginPath();
+      const pts = st.points;
+      ctx.moveTo(pts[0].x * widthCss, pts[0].y);
+      if (pts.length === 1) {
+        ctx.lineTo(pts[0].x * widthCss + 0.1, pts[0].y + 0.1);
+      } else {
+        for (let i = 1; i < pts.length; i++) {
+          ctx.lineTo(pts[i].x * widthCss, pts[i].y);
+        }
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function redrawDrawings() {
+      if (!drawCanvas || !drawCtx || !articleStageEl) return;
+      const w = articleStageEl.clientWidth;
+      const h = articleStageEl.clientHeight;
+      drawCtx.clearRect(0, 0, drawCanvas.width, drawCanvas.height);
+      if (!w || !h) return;
+      const strokes = getCurrentStrokes();
+      strokes.forEach((st) => drawSingleStroke(drawCtx, st, w));
+      if (activeStroke) {
+        drawSingleStroke(drawCtx, activeStroke, w);
+      }
+    }
+
+    function resizeDrawCanvas() {
+      if (!drawCanvas || !drawCtx || !articleStageEl) return;
+      const w = articleStageEl.clientWidth;
+      const h = articleStageEl.clientHeight;
+      if (!w || !h) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const targetW = Math.round(w * dpr);
+      const targetH = Math.round(h * dpr);
+      if (drawCanvas.width !== targetW || drawCanvas.height !== targetH) {
+        drawCanvas.width = targetW;
+        drawCanvas.height = targetH;
+      }
+      drawCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      redrawDrawings();
+    }
+
+    function setDrawModeOn(on) {
+      isDrawModeOn = Boolean(on);
+      if (drawCanvas) {
+        drawCanvas.classList.toggle("pen-active", isDrawModeOn);
+        drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "pan-y";
+      }
+      if (toggleDrawBtn) {
+        toggleDrawBtn.classList.toggle("active-mode", isDrawModeOn);
+        toggleDrawBtn.textContent = isDrawModeOn ? "✏️ 关闭画笔" : "✏️ 画笔";
+      }
+      if (drawToolbarEl) {
+        drawToolbarEl.classList.toggle("visible", isDrawModeOn);
+      }
+      resizeDrawCanvas();
+    }
+
+    function selectDrawTool(tool) {
+      currentDrawTool = tool;
+      if (drawToolPenBtn) drawToolPenBtn.classList.toggle("active-mode", tool === "pen");
+      if (drawToolHlBtn) drawToolHlBtn.classList.toggle("active-mode", tool === "highlighter");
+      if (drawToolEraserBtn) drawToolEraserBtn.classList.toggle("active-mode", tool === "eraser");
+    }
+
+    if (toggleDrawBtn) toggleDrawBtn.addEventListener("click", () => setDrawModeOn(!isDrawModeOn));
+    if (drawToolPenBtn) drawToolPenBtn.addEventListener("click", () => selectDrawTool("pen"));
+    if (drawToolHlBtn) drawToolHlBtn.addEventListener("click", () => selectDrawTool("highlighter"));
+    if (drawToolEraserBtn) drawToolEraserBtn.addEventListener("click", () => selectDrawTool("eraser"));
+
+    document.querySelectorAll("[data-draw-color]").forEach((dot) => {
+      dot.addEventListener("click", () => {
+        currentDrawColor = dot.dataset.drawColor;
+        document.querySelectorAll("[data-draw-color]").forEach((d) => d.classList.remove("active"));
+        dot.classList.add("active");
+        if (currentDrawTool === "eraser") selectDrawTool("pen");
+      });
+    });
+
+    if (drawFingerBtn) {
+      drawFingerBtn.addEventListener("click", () => {
+        allowFingerDraw = !allowFingerDraw;
+        drawFingerBtn.classList.toggle("active-mode", allowFingerDraw);
+        if (drawCanvas) {
+          drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "pan-y";
+        }
+      });
+    }
+
+    if (drawUndoBtn) {
+      drawUndoBtn.addEventListener("click", () => {
+        const strokes = getCurrentStrokes();
+        if (!strokes.length) return;
+        strokes.pop();
+        saveCurrentStrokes(strokes);
+        redrawDrawings();
+      });
+    }
+
+    if (drawClearBtn) {
+      drawClearBtn.addEventListener("click", () => {
+        const strokes = getCurrentStrokes();
+        if (!strokes.length) return;
+        if (confirm("确定要清空本篇文章的所有手写笔记吗？")) {
+          saveCurrentStrokes([]);
+          redrawDrawings();
+        }
+      });
+    }
+
+    if (drawCanvas) {
+      drawCanvas.addEventListener("pointerdown", (e) => {
+        if (!isDrawModeOn || !currentArticle) return;
+        const canDraw = (e.pointerType === "pen") || allowFingerDraw;
+        if (!canDraw) {
+          tapCandidate = { id: e.pointerId, x: e.clientX, y: e.clientY };
+          return;
+        }
+        e.preventDefault();
+        activePointerId = e.pointerId;
+        try { drawCanvas.setPointerCapture(e.pointerId); } catch (_) {}
+        const rect = drawCanvas.getBoundingClientRect();
+        const xNorm = Math.max(0, Math.min(1, (e.clientX - rect.left) / (rect.width || 1)));
+        const yPx = e.clientY - rect.top;
+        activeStroke = {
+          tool: currentDrawTool,
+          color: currentDrawColor,
+          width: currentDrawTool === "eraser" ? 20 : (currentDrawTool === "highlighter" ? 16 : 2.6),
+          points: [{ x: Number(xNorm.toFixed(4)), y: Number(yPx.toFixed(1)) }]
+        };
+        redrawDrawings();
+      });
+
+      drawCanvas.addEventListener("pointermove", (e) => {
+        if (tapCandidate && e.pointerId === tapCandidate.id) {
+          if (Math.hypot(e.clientX - tapCandidate.x, e.clientY - tapCandidate.y) > 8) {
+            tapCandidate = null;
+          }
+          return;
+        }
+        if (!activeStroke || e.pointerId !== activePointerId) return;
+        e.preventDefault();
+        const rect = drawCanvas.getBoundingClientRect();
+        const xNorm = Math.max(0, Math.min(1, (e.clientX - rect.left) / (rect.width || 1)));
+        const yPx = e.clientY - rect.top;
+        const last = activeStroke.points[activeStroke.points.length - 1];
+        if (!last || Math.hypot((xNorm - last.x) * rect.width, yPx - last.y) >= 1.5) {
+          activeStroke.points.push({ x: Number(xNorm.toFixed(4)), y: Number(yPx.toFixed(1)) });
+          redrawDrawings();
+        }
+      });
+
+      function finishStroke(e) {
+        if (tapCandidate && e.pointerId === tapCandidate.id) {
+          const cx = tapCandidate.x;
+          const cy = tapCandidate.y;
+          tapCandidate = null;
+          drawCanvas.style.pointerEvents = "none";
+          const under = document.elementFromPoint(cx, cy);
+          drawCanvas.style.pointerEvents = isDrawModeOn ? "auto" : "none";
+          if (under) {
+            const target = under.closest(".word, .mini-btn, button");
+            if (target) target.click();
+          }
+          return;
+        }
+        if (!activeStroke || e.pointerId !== activePointerId) return;
+        const strokes = getCurrentStrokes();
+        strokes.push(activeStroke);
+        activeStroke = null;
+        activePointerId = null;
+        saveCurrentStrokes(strokes);
+        redrawDrawings();
+      }
+
+      drawCanvas.addEventListener("pointerup", finishStroke);
+      drawCanvas.addEventListener("pointercancel", finishStroke);
+    }
+
+    if (typeof ResizeObserver !== "undefined" && articleStageEl) {
+      const ro = new ResizeObserver(() => resizeDrawCanvas());
+      ro.observe(articleStageEl);
     }
 
     if (jumpBookmarkBtn) jumpBookmarkBtn.addEventListener("click", () => jumpToCurrentBookmark(false));
