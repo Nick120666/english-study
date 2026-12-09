@@ -109,7 +109,7 @@
       height: 100%;
       pointer-events: none;
       z-index: 12;
-      touch-action: pan-y;
+      touch-action: auto;
     }
 
     .draw-canvas.pen-active {
@@ -2477,7 +2477,7 @@
               <button class="draw-color-dot" data-draw-color="#2563eb" style="background:#2563eb;" type="button" title="蓝色"></button>
               <button class="draw-color-dot" data-draw-color="#16a34a" style="background:#16a34a;" type="button" title="绿色"></button>
             </span>
-            <button class="btn" id="draw-finger-btn" type="button" title="默认仅平板笔可画、手指滑屏；开启后手指或鼠标也能画">👆 手指也可画</button>
+            <button class="btn" id="draw-finger-btn" type="button" title="如果用的是普通电容笔或仍会误滑，开启此项可锁定单指滚动（笔/手都可画）">🔒 锁定页面画画</button>
             <button class="btn" id="draw-undo-btn" type="button" style="margin-left:auto;">↩️ 撤销</button>
             <button class="btn" id="draw-clear-btn" type="button">🗑️ 清空</button>
           </div>
@@ -7133,7 +7133,7 @@
       isDrawModeOn = Boolean(on);
       if (drawCanvas) {
         drawCanvas.classList.toggle("pen-active", isDrawModeOn);
-        drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "pan-y";
+        drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "auto";
       }
       if (toggleDrawBtn) {
         toggleDrawBtn.classList.toggle("active-mode", isDrawModeOn);
@@ -7171,7 +7171,7 @@
         allowFingerDraw = !allowFingerDraw;
         drawFingerBtn.classList.toggle("active-mode", allowFingerDraw);
         if (drawCanvas) {
-          drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "pan-y";
+          drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "auto";
         }
       });
     }
@@ -7198,6 +7198,28 @@
     }
 
     if (drawCanvas) {
+      function isStylusTouchEvent(e) {
+        if (!e.touches || !e.touches.length) return false;
+        for (let i = 0; i < e.touches.length; i++) {
+          if (e.touches[i].touchType === "stylus") return true;
+        }
+        return false;
+      }
+
+      drawCanvas.addEventListener("touchstart", (e) => {
+        if (!isDrawModeOn || !currentArticle) return;
+        if (allowFingerDraw || isStylusTouchEvent(e)) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+
+      drawCanvas.addEventListener("touchmove", (e) => {
+        if (!isDrawModeOn || !currentArticle) return;
+        if (allowFingerDraw || isStylusTouchEvent(e)) {
+          e.preventDefault();
+        }
+      }, { passive: false });
+
       drawCanvas.addEventListener("pointerdown", (e) => {
         if (!isDrawModeOn || !currentArticle) return;
         const canDraw = (e.pointerType === "pen") || allowFingerDraw;
