@@ -2477,7 +2477,7 @@
               <button class="draw-color-dot" data-draw-color="#2563eb" style="background:#2563eb;" type="button" title="蓝色"></button>
               <button class="draw-color-dot" data-draw-color="#16a34a" style="background:#16a34a;" type="button" title="绿色"></button>
             </span>
-            <button class="btn" id="draw-finger-btn" type="button" title="如果用的是普通电容笔或仍会误滑，开启此项可锁定单指滚动（笔/手都可画）">🔒 锁定页面画画</button>
+            <span class="tip" style="font-size:12px;">💡 单指/笔直接画，双指上下滑屏</span>
             <button class="btn" id="draw-undo-btn" type="button" style="margin-left:auto;">↩️ 撤销</button>
             <button class="btn" id="draw-clear-btn" type="button">🗑️ 清空</button>
           </div>
@@ -7031,17 +7031,14 @@
     const drawToolPenBtn = document.getElementById("draw-tool-pen");
     const drawToolHlBtn = document.getElementById("draw-tool-hl");
     const drawToolEraserBtn = document.getElementById("draw-tool-eraser");
-    const drawFingerBtn = document.getElementById("draw-finger-btn");
     const drawUndoBtn = document.getElementById("draw-undo-btn");
     const drawClearBtn = document.getElementById("draw-clear-btn");
 
     let isDrawModeOn = false;
-    let allowFingerDraw = false;
     let currentDrawTool = "pen"; // "pen" | "highlighter" | "eraser"
     let currentDrawColor = "#ef4444";
     let activeStroke = null;
     let activePointerId = null;
-    let tapCandidate = null;
 
     function loadAllDrawings() {
       return loadStore(DRAWINGS_STORAGE_KEY);
@@ -7133,7 +7130,7 @@
       isDrawModeOn = Boolean(on);
       if (drawCanvas) {
         drawCanvas.classList.toggle("pen-active", isDrawModeOn);
-        drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "auto";
+        drawCanvas.style.touchAction = "auto";
       }
       if (toggleDrawBtn) {
         toggleDrawBtn.classList.toggle("active-mode", isDrawModeOn);
@@ -7166,15 +7163,7 @@
       });
     });
 
-    if (drawFingerBtn) {
-      drawFingerBtn.addEventListener("click", () => {
-        allowFingerDraw = !allowFingerDraw;
-        drawFingerBtn.classList.toggle("active-mode", allowFingerDraw);
-        if (drawCanvas) {
-          drawCanvas.style.touchAction = (isDrawModeOn && allowFingerDraw) ? "none" : "auto";
-        }
-      });
-    }
+
 
     if (drawUndoBtn) {
       drawUndoBtn.addEventListener("click", () => {
@@ -7198,33 +7187,35 @@
     }
 
     if (drawCanvas) {
-      function isStylusTouchEvent(e) {
-        if (!e.touches || !e.touches.length) return false;
-        for (let i = 0; i < e.touches.length; i++) {
-          if (e.touches[i].touchType === "stylus") return true;
-        }
-        return false;
-      }
-
       drawCanvas.addEventListener("touchstart", (e) => {
         if (!isDrawModeOn || !currentArticle) return;
-        if (allowFingerDraw || isStylusTouchEvent(e)) {
+        if (e.touches.length === 1) {
           e.preventDefault();
+        } else {
+          // Two fingers: allow native scroll and cancel any accidental dot
+          if (activeStroke && activeStroke.points.length <= 4) {
+            activeStroke = null;
+            activePointerId = null;
+            redrawDrawings();
+          }
         }
       }, { passive: false });
 
       drawCanvas.addEventListener("touchmove", (e) => {
         if (!isDrawModeOn || !currentArticle) return;
-        if (allowFingerDraw || isStylusTouchEvent(e)) {
+        if (e.touches.length === 1) {
           e.preventDefault();
         }
       }, { passive: false });
 
       drawCanvas.addEventListener("pointerdown", (e) => {
         if (!isDrawModeOn || !currentArticle) return;
-        const canDraw = (e.pointerType === "pen") || allowFingerDraw;
-        if (!canDraw) {
-          tapCandidate = { id: e.pointerId, x: e.clientX, y: e.clientY };
+        if (!e.isPrimary) {
+          if (activeStroke && activeStroke.points.length <= 4) {
+            activeStroke = null;
+            activePointerId = null;
+            redrawDrawings();
+          }
           return;
         }
         e.preventDefault();
@@ -7243,12 +7234,6 @@
       });
 
       drawCanvas.addEventListener("pointermove", (e) => {
-        if (tapCandidate && e.pointerId === tapCandidate.id) {
-          if (Math.hypot(e.clientX - tapCandidate.x, e.clientY - tapCandidate.y) > 8) {
-            tapCandidate = null;
-          }
-          return;
-        }
         if (!activeStroke || e.pointerId !== activePointerId) return;
         e.preventDefault();
         const rect = drawCanvas.getBoundingClientRect();
@@ -7262,19 +7247,6 @@
       });
 
       function finishStroke(e) {
-        if (tapCandidate && e.pointerId === tapCandidate.id) {
-          const cx = tapCandidate.x;
-          const cy = tapCandidate.y;
-          tapCandidate = null;
-          drawCanvas.style.pointerEvents = "none";
-          const under = document.elementFromPoint(cx, cy);
-          drawCanvas.style.pointerEvents = isDrawModeOn ? "auto" : "none";
-          if (under) {
-            const target = under.closest(".word, .mini-btn, button");
-            if (target) target.click();
-          }
-          return;
-        }
         if (!activeStroke || e.pointerId !== activePointerId) return;
         const strokes = getCurrentStrokes();
         strokes.push(activeStroke);
