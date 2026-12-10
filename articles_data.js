@@ -4764,6 +4764,2076 @@ window.ENGLISH_ARTICLES = [
       mr_world_11: { word: "world", phonetic: "/wɜːrld/", pos: "名词", meaning: "世界", lemma: "本身即原型", grammar: "单数名词。" }
     }
   }
+,
+  {
+  "id": "suzhou-robot-guide-dogs-2026-12-10",
+  "date": "2026-12-10",
+  "titleText": "People Can Book Robot Guide Dogs in Suzhou",
+  "title": {
+    "id": "sz_s0",
+    "zh": "人们可以在苏州预约机器导盲犬",
+    "literalTokens": [
+      {
+        "id": "sz_t1",
+        "text": "人们"
+      },
+      {
+        "id": "sz_t2",
+        "text": "可以"
+      },
+      {
+        "id": "sz_t3",
+        "text": "预约"
+      },
+      {
+        "id": "sz_t4",
+        "text": "机器"
+      },
+      {
+        "id": "sz_t5",
+        "text": "导盲犬（们）"
+      },
+      {
+        "id": "sz_t6",
+        "text": "在"
+      },
+      {
+        "id": "sz_t7",
+        "text": "苏州"
+      }
+    ],
+    "tokens": [
+      {
+        "id": "sz_t1",
+        "text": "People"
+      },
+      {
+        "id": "sz_t2",
+        "text": "Can"
+      },
+      {
+        "id": "sz_t3",
+        "text": "Book"
+      },
+      {
+        "id": "sz_t4",
+        "text": "Robot"
+      },
+      {
+        "id": "sz_t5",
+        "text": "Guide Dogs"
+      },
+      {
+        "id": "sz_t6",
+        "text": "in"
+      },
+      {
+        "id": "sz_t7",
+        "text": "Suzhou"
+      }
+    ]
+  },
+  "paragraphs": [
+    [
+      {
+        "id": "sz_s1",
+        "zh": "在中国苏州，人们可以用手机应用预约一只机器导盲犬。",
+        "literalTokens": [
+          {
+            "id": "sz_t8",
+            "text": "在"
+          },
+          {
+            "id": "sz_t9",
+            "text": "苏州"
+          },
+          {
+            "text": "，",
+            "punct": true
+          },
+          {
+            "id": "sz_t10",
+            "text": "中国"
+          },
+          {
+            "text": "，",
+            "punct": true
+          },
+          {
+            "id": "sz_t11",
+            "text": "人们"
+          },
+          {
+            "id": "sz_t12",
+            "text": "可以"
+          },
+          {
+            "id": "sz_t13",
+            "text": "预约"
+          },
+          {
+            "id": "sz_t14",
+            "text": "一只"
+          },
+          {
+            "id": "sz_t15",
+            "text": "机器"
+          },
+          {
+            "id": "sz_t16",
+            "text": "导盲犬"
+          },
+          {
+            "id": "sz_t17",
+            "text": "用"
+          },
+          {
+            "id": "sz_t18",
+            "text": "一个"
+          },
+          {
+            "id": "sz_t19",
+            "text": "手机应用"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t8",
+            "text": "In"
+          },
+          {
+            "id": "sz_t9",
+            "text": "Suzhou"
+          },
+          {
+            "text": ",",
+            "punct": true
+          },
+          {
+            "id": "sz_t10",
+            "text": "China"
+          },
+          {
+            "text": ",",
+            "punct": true
+          },
+          {
+            "id": "sz_t11",
+            "text": "people"
+          },
+          {
+            "id": "sz_t12",
+            "text": "can"
+          },
+          {
+            "id": "sz_t13",
+            "text": "book"
+          },
+          {
+            "id": "sz_t14",
+            "text": "a"
+          },
+          {
+            "id": "sz_t15",
+            "text": "robot"
+          },
+          {
+            "id": "sz_t16",
+            "text": "guide dog"
+          },
+          {
+            "id": "sz_t17",
+            "text": "with"
+          },
+          {
+            "id": "sz_t18",
+            "text": "a"
+          },
+          {
+            "id": "sz_t19",
+            "text": "phone app"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s2",
+        "zh": "导盲犬帮助视力不好的人安全出行。",
+        "literalTokens": [
+          {
+            "id": "sz_t20",
+            "text": "一只"
+          },
+          {
+            "id": "sz_t21",
+            "text": "导盲犬"
+          },
+          {
+            "id": "sz_t22",
+            "text": "帮助"
+          },
+          {
+            "id": "sz_t23",
+            "text": "人们"
+          },
+          {
+            "id": "sz_t24",
+            "text": "……的人"
+          },
+          {
+            "id": "sz_t25",
+            "text": "不能"
+          },
+          {
+            "id": "sz_t26",
+            "text": "看见"
+          },
+          {
+            "id": "sz_t27",
+            "text": "清楚地"
+          },
+          {
+            "id": "sz_t28",
+            "text": "四处走动"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t20",
+            "text": "A"
+          },
+          {
+            "id": "sz_t21",
+            "text": "guide dog"
+          },
+          {
+            "id": "sz_t22",
+            "text": "helps"
+          },
+          {
+            "id": "sz_t23",
+            "text": "people"
+          },
+          {
+            "id": "sz_t24",
+            "text": "who"
+          },
+          {
+            "id": "sz_t25",
+            "text": "cannot"
+          },
+          {
+            "id": "sz_t26",
+            "text": "see"
+          },
+          {
+            "id": "sz_t27",
+            "text": "well"
+          },
+          {
+            "id": "sz_t28",
+            "text": "get around"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s3",
+        "zh": "这只机器人有四条腿。",
+        "literalTokens": [
+          {
+            "id": "sz_t29",
+            "text": "这只"
+          },
+          {
+            "id": "sz_t30",
+            "text": "机器人"
+          },
+          {
+            "id": "sz_t31",
+            "text": "有"
+          },
+          {
+            "id": "sz_t32",
+            "text": "四条"
+          },
+          {
+            "id": "sz_t33",
+            "text": "腿"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t29",
+            "text": "The"
+          },
+          {
+            "id": "sz_t30",
+            "text": "robot"
+          },
+          {
+            "id": "sz_t31",
+            "text": "has"
+          },
+          {
+            "id": "sz_t32",
+            "text": "four"
+          },
+          {
+            "id": "sz_t33",
+            "text": "legs"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s4",
+        "zh": "它的名字叫小苏。",
+        "literalTokens": [
+          {
+            "id": "sz_t34",
+            "text": "它的"
+          },
+          {
+            "id": "sz_t35",
+            "text": "名字"
+          },
+          {
+            "id": "sz_t36",
+            "text": "是"
+          },
+          {
+            "id": "sz_t37",
+            "text": "小苏"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t34",
+            "text": "Its"
+          },
+          {
+            "id": "sz_t35",
+            "text": "name"
+          },
+          {
+            "id": "sz_t36",
+            "text": "is"
+          },
+          {
+            "id": "sz_t37",
+            "text": "Xiaosu"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s5",
+        "zh": "人们可以和它说话，它也能对人们开口讲话。",
+        "literalTokens": [
+          {
+            "id": "sz_t38",
+            "text": "人们"
+          },
+          {
+            "id": "sz_t39",
+            "text": "可以"
+          },
+          {
+            "id": "sz_t40",
+            "text": "说话"
+          },
+          {
+            "id": "sz_t41",
+            "text": "向"
+          },
+          {
+            "id": "sz_t42",
+            "text": "它"
+          },
+          {
+            "text": "，",
+            "punct": true
+          },
+          {
+            "id": "sz_t43",
+            "text": "并且"
+          },
+          {
+            "id": "sz_t44",
+            "text": "它"
+          },
+          {
+            "id": "sz_t45",
+            "text": "能够"
+          },
+          {
+            "id": "sz_t46",
+            "text": "讲话"
+          },
+          {
+            "id": "sz_t47",
+            "text": "向"
+          },
+          {
+            "id": "sz_t48",
+            "text": "他们"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t38",
+            "text": "People"
+          },
+          {
+            "id": "sz_t39",
+            "text": "can"
+          },
+          {
+            "id": "sz_t40",
+            "text": "talk"
+          },
+          {
+            "id": "sz_t41",
+            "text": "to"
+          },
+          {
+            "id": "sz_t42",
+            "text": "it"
+          },
+          {
+            "text": ",",
+            "punct": true
+          },
+          {
+            "id": "sz_t43",
+            "text": "and"
+          },
+          {
+            "id": "sz_t44",
+            "text": "it"
+          },
+          {
+            "id": "sz_t45",
+            "text": "can"
+          },
+          {
+            "id": "sz_t46",
+            "text": "speak"
+          },
+          {
+            "id": "sz_t47",
+            "text": "to"
+          },
+          {
+            "id": "sz_t48",
+            "text": "them"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "sz_s6",
+        "zh": "小苏能发现挡在路上的物体。",
+        "literalTokens": [
+          {
+            "id": "sz_t49",
+            "text": "小苏"
+          },
+          {
+            "id": "sz_t50",
+            "text": "能够"
+          },
+          {
+            "id": "sz_t51",
+            "text": "发现"
+          },
+          {
+            "id": "sz_t52",
+            "text": "东西"
+          },
+          {
+            "id": "sz_t53",
+            "text": "挡在它路上的"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t49",
+            "text": "Xiaosu"
+          },
+          {
+            "id": "sz_t50",
+            "text": "can"
+          },
+          {
+            "id": "sz_t51",
+            "text": "find"
+          },
+          {
+            "id": "sz_t52",
+            "text": "things"
+          },
+          {
+            "id": "sz_t53",
+            "text": "in its way"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s7",
+        "zh": "它可以走另一条路绕开它们。",
+        "literalTokens": [
+          {
+            "id": "sz_t54",
+            "text": "它"
+          },
+          {
+            "id": "sz_t55",
+            "text": "可以"
+          },
+          {
+            "id": "sz_t56",
+            "text": "走"
+          },
+          {
+            "id": "sz_t57",
+            "text": "一条"
+          },
+          {
+            "id": "sz_t58",
+            "text": "不同的"
+          },
+          {
+            "id": "sz_t59",
+            "text": "路"
+          },
+          {
+            "id": "sz_t60",
+            "text": "去"
+          },
+          {
+            "id": "sz_t61",
+            "text": "绕开"
+          },
+          {
+            "id": "sz_t62",
+            "text": "它们"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t54",
+            "text": "It"
+          },
+          {
+            "id": "sz_t55",
+            "text": "can"
+          },
+          {
+            "id": "sz_t56",
+            "text": "take"
+          },
+          {
+            "id": "sz_t57",
+            "text": "a"
+          },
+          {
+            "id": "sz_t58",
+            "text": "different"
+          },
+          {
+            "id": "sz_t59",
+            "text": "path"
+          },
+          {
+            "id": "sz_t60",
+            "text": "to"
+          },
+          {
+            "id": "sz_t61",
+            "text": "go around"
+          },
+          {
+            "id": "sz_t62",
+            "text": "them"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s8",
+        "zh": "在一次测试中，小苏帮助一个人走到了公交车站。",
+        "literalTokens": [
+          {
+            "id": "sz_t63",
+            "text": "在"
+          },
+          {
+            "id": "sz_t64",
+            "text": "一次"
+          },
+          {
+            "id": "sz_t65",
+            "text": "测试"
+          },
+          {
+            "text": "，",
+            "punct": true
+          },
+          {
+            "id": "sz_t66",
+            "text": "小苏"
+          },
+          {
+            "id": "sz_t67",
+            "text": "帮助了"
+          },
+          {
+            "id": "sz_t68",
+            "text": "一个"
+          },
+          {
+            "id": "sz_t69",
+            "text": "人"
+          },
+          {
+            "id": "sz_t70",
+            "text": "到达"
+          },
+          {
+            "id": "sz_t71",
+            "text": "一个"
+          },
+          {
+            "id": "sz_t72",
+            "text": "公交车站"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t63",
+            "text": "In"
+          },
+          {
+            "id": "sz_t64",
+            "text": "a"
+          },
+          {
+            "id": "sz_t65",
+            "text": "test"
+          },
+          {
+            "text": ",",
+            "punct": true
+          },
+          {
+            "id": "sz_t66",
+            "text": "Xiaosu"
+          },
+          {
+            "id": "sz_t67",
+            "text": "helped"
+          },
+          {
+            "id": "sz_t68",
+            "text": "a"
+          },
+          {
+            "id": "sz_t69",
+            "text": "person"
+          },
+          {
+            "id": "sz_t70",
+            "text": "get to"
+          },
+          {
+            "id": "sz_t71",
+            "text": "a"
+          },
+          {
+            "id": "sz_t72",
+            "text": "bus stop"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "sz_s9",
+        "zh": "这台机器人需要电力才能工作。",
+        "literalTokens": [
+          {
+            "id": "sz_t73",
+            "text": "这台"
+          },
+          {
+            "id": "sz_t74",
+            "text": "机器人"
+          },
+          {
+            "id": "sz_t75",
+            "text": "需要"
+          },
+          {
+            "id": "sz_t76",
+            "text": "电力"
+          },
+          {
+            "id": "sz_t77",
+            "text": "去"
+          },
+          {
+            "id": "sz_t78",
+            "text": "工作"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t73",
+            "text": "The"
+          },
+          {
+            "id": "sz_t74",
+            "text": "robot"
+          },
+          {
+            "id": "sz_t75",
+            "text": "needs"
+          },
+          {
+            "id": "sz_t76",
+            "text": "power"
+          },
+          {
+            "id": "sz_t77",
+            "text": "to"
+          },
+          {
+            "id": "sz_t78",
+            "text": "work"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s10",
+        "zh": "繁忙拥挤的街道对它来说可能有些困难。",
+        "literalTokens": [
+          {
+            "id": "sz_t79",
+            "text": "繁忙的"
+          },
+          {
+            "id": "sz_t80",
+            "text": "街道（们）"
+          },
+          {
+            "id": "sz_t81",
+            "text": "可能"
+          },
+          {
+            "id": "sz_t82",
+            "text": "是"
+          },
+          {
+            "id": "sz_t83",
+            "text": "困难的"
+          },
+          {
+            "id": "sz_t84",
+            "text": "对"
+          },
+          {
+            "id": "sz_t85",
+            "text": "它"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t79",
+            "text": "Busy"
+          },
+          {
+            "id": "sz_t80",
+            "text": "streets"
+          },
+          {
+            "id": "sz_t81",
+            "text": "can"
+          },
+          {
+            "id": "sz_t82",
+            "text": "be"
+          },
+          {
+            "id": "sz_t83",
+            "text": "hard"
+          },
+          {
+            "id": "sz_t84",
+            "text": "for"
+          },
+          {
+            "id": "sz_t85",
+            "text": "it"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s11",
+        "zh": "人们也许会把像小苏这样的机器人当作另一种出行方式。",
+        "literalTokens": [
+          {
+            "id": "sz_t86",
+            "text": "人们"
+          },
+          {
+            "id": "sz_t87",
+            "text": "也许"
+          },
+          {
+            "id": "sz_t88",
+            "text": "使用"
+          },
+          {
+            "id": "sz_t89",
+            "text": "机器人（们）"
+          },
+          {
+            "id": "sz_t90",
+            "text": "像"
+          },
+          {
+            "id": "sz_t91",
+            "text": "小苏"
+          },
+          {
+            "id": "sz_t92",
+            "text": "作为"
+          },
+          {
+            "id": "sz_t93",
+            "text": "另一种"
+          },
+          {
+            "id": "sz_t94",
+            "text": "方式"
+          },
+          {
+            "id": "sz_t95",
+            "text": "去"
+          },
+          {
+            "id": "sz_t96",
+            "text": "出行"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t86",
+            "text": "People"
+          },
+          {
+            "id": "sz_t87",
+            "text": "may"
+          },
+          {
+            "id": "sz_t88",
+            "text": "use"
+          },
+          {
+            "id": "sz_t89",
+            "text": "robots"
+          },
+          {
+            "id": "sz_t90",
+            "text": "like"
+          },
+          {
+            "id": "sz_t91",
+            "text": "Xiaosu"
+          },
+          {
+            "id": "sz_t92",
+            "text": "as"
+          },
+          {
+            "id": "sz_t93",
+            "text": "another"
+          },
+          {
+            "id": "sz_t94",
+            "text": "way"
+          },
+          {
+            "id": "sz_t95",
+            "text": "to"
+          },
+          {
+            "id": "sz_t96",
+            "text": "get around"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "sz_s12",
+        "zh": "他们仍然可以继续使用导盲犬或盲杖。",
+        "literalTokens": [
+          {
+            "id": "sz_t97",
+            "text": "他们"
+          },
+          {
+            "id": "sz_t98",
+            "text": "可以"
+          },
+          {
+            "id": "sz_t99",
+            "text": "仍然"
+          },
+          {
+            "id": "sz_t100",
+            "text": "使用"
+          },
+          {
+            "id": "sz_t101",
+            "text": "导盲犬（们）"
+          },
+          {
+            "id": "sz_t102",
+            "text": "或者"
+          },
+          {
+            "id": "sz_t103",
+            "text": "盲杖（们）"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "sz_t97",
+            "text": "They"
+          },
+          {
+            "id": "sz_t98",
+            "text": "can"
+          },
+          {
+            "id": "sz_t99",
+            "text": "still"
+          },
+          {
+            "id": "sz_t100",
+            "text": "use"
+          },
+          {
+            "id": "sz_t101",
+            "text": "guide dogs"
+          },
+          {
+            "id": "sz_t102",
+            "text": "or"
+          },
+          {
+            "id": "sz_t103",
+            "text": "white canes"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      }
+    ]
+  ],
+  "words": {
+    "sz_t1": {
+      "word": "People",
+      "phonetic": "/ˈpiːpəl/",
+      "pos": "名词（复数）",
+      "meaning": "人们",
+      "lemma": "person",
+      "grammar": "people 本身就是复数概念，后面直接用动词原型。"
+    },
+    "sz_t2": {
+      "word": "Can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t3": {
+      "word": "Book",
+      "phonetic": "/bʊk/",
+      "pos": "动词（原型）",
+      "meaning": "预约，预订",
+      "lemma": "本身即原型",
+      "grammar": "这里不是名词“书”，而是动词“预约”，跟在 can 后面用原型。"
+    },
+    "sz_t4": {
+      "word": "Robot",
+      "phonetic": "/ˈroʊbɑːt/",
+      "pos": "名词（作定语）",
+      "meaning": "机器人，机器的",
+      "lemma": "本身即原型",
+      "grammar": "放在 guide dog 前面，表示“机器导盲犬”。"
+    },
+    "sz_t5": {
+      "word": "Guide Dogs",
+      "phonetic": "/ɡaɪd dɔːɡz/",
+      "pos": "名词短语（复数）",
+      "meaning": "导盲犬",
+      "lemma": "guide dog",
+      "grammar": "guide（引导）+ dog（狗）= 导盲犬，加 s 表复数。",
+      "parts": [
+        {
+          "word": "guide",
+          "phonetic": "/ɡaɪd/",
+          "pos": "名词/动词",
+          "meaning": "引导，向导"
+        },
+        {
+          "word": "dogs",
+          "phonetic": "/dɔːɡz/",
+          "pos": "名词（复数）",
+          "meaning": "狗"
+        }
+      ]
+    },
+    "sz_t6": {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "pos": "介词",
+      "meaning": "在……里面",
+      "lemma": "本身即原型",
+      "grammar": "表示地点在城市或国家里面。"
+    },
+    "sz_t7": {
+      "word": "Suzhou",
+      "phonetic": "/ˈsuːdʒoʊ/",
+      "pos": "专有名词（地名）",
+      "meaning": "苏州（中国江苏省的城市）",
+      "lemma": "本身即原型",
+      "grammar": "中国城市名，首字母大写。"
+    },
+    "sz_t8": {
+      "word": "In",
+      "phonetic": "/ɪn/",
+      "pos": "介词",
+      "meaning": "在……里面",
+      "lemma": "本身即原型",
+      "grammar": "表示地点在城市或国家里面。"
+    },
+    "sz_t9": {
+      "word": "Suzhou",
+      "phonetic": "/ˈsuːdʒoʊ/",
+      "pos": "专有名词（地名）",
+      "meaning": "苏州（中国江苏省的城市）",
+      "lemma": "本身即原型",
+      "grammar": "中国城市名，首字母大写。"
+    },
+    "sz_t10": {
+      "word": "China",
+      "phonetic": "/ˈtʃaɪnə/",
+      "pos": "专有名词（国名）",
+      "meaning": "中国",
+      "lemma": "本身即原型",
+      "grammar": "国家名属于专有名词，首字母大写。"
+    },
+    "sz_t11": {
+      "word": "people",
+      "phonetic": "/ˈpiːpəl/",
+      "pos": "名词（复数）",
+      "meaning": "人们",
+      "lemma": "person",
+      "grammar": "people 本身就是复数概念，后面直接用动词原型。"
+    },
+    "sz_t12": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t13": {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "pos": "动词（原型）",
+      "meaning": "预约，预订",
+      "lemma": "本身即原型",
+      "grammar": "这里不是名词“书”，而是动词“预约”，跟在 can 后面用原型。"
+    },
+    "sz_t14": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t15": {
+      "word": "robot",
+      "phonetic": "/ˈroʊbɑːt/",
+      "pos": "名词（作定语）",
+      "meaning": "机器人，机器的",
+      "lemma": "本身即原型",
+      "grammar": "放在 guide dog 前面，表示“机器导盲犬”。"
+    },
+    "sz_t16": {
+      "word": "guide dog",
+      "phonetic": "/ɡaɪd dɔːɡ/",
+      "pos": "名词短语",
+      "meaning": "导盲犬",
+      "lemma": "本身即原型",
+      "grammar": "guide（引导）+ dog（狗）= 导盲犬。",
+      "parts": [
+        {
+          "word": "guide",
+          "phonetic": "/ɡaɪd/",
+          "pos": "名词/动词",
+          "meaning": "引导，向导"
+        },
+        {
+          "word": "dog",
+          "phonetic": "/dɔːɡ/",
+          "pos": "名词",
+          "meaning": "狗"
+        }
+      ]
+    },
+    "sz_t17": {
+      "word": "with",
+      "phonetic": "/wɪð/",
+      "pos": "介词",
+      "meaning": "用，通过",
+      "lemma": "本身即原型",
+      "grammar": "表示使用某种工具或方式。"
+    },
+    "sz_t18": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t19": {
+      "word": "phone app",
+      "phonetic": "/foʊn æp/",
+      "pos": "名词短语",
+      "meaning": "手机应用程序，手机 App",
+      "lemma": "本身即原型",
+      "grammar": "phone（手机）+ app（应用软件）。",
+      "parts": [
+        {
+          "word": "phone",
+          "phonetic": "/foʊn/",
+          "pos": "名词",
+          "meaning": "手机，电话"
+        },
+        {
+          "word": "app",
+          "phonetic": "/æp/",
+          "pos": "名词",
+          "meaning": "应用程序"
+        }
+      ]
+    },
+    "sz_t20": {
+      "word": "A",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t21": {
+      "word": "guide dog",
+      "phonetic": "/ɡaɪd dɔːɡ/",
+      "pos": "名词短语",
+      "meaning": "导盲犬",
+      "lemma": "本身即原型",
+      "grammar": "guide（引导）+ dog（狗）= 导盲犬。",
+      "parts": [
+        {
+          "word": "guide",
+          "phonetic": "/ɡaɪd/",
+          "pos": "名词/动词",
+          "meaning": "引导，向导"
+        },
+        {
+          "word": "dog",
+          "phonetic": "/dɔːɡ/",
+          "pos": "名词",
+          "meaning": "狗"
+        }
+      ]
+    },
+    "sz_t22": {
+      "word": "helps",
+      "phonetic": "/hɛlps/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "帮助",
+      "lemma": "help",
+      "grammar": "主语 A guide dog 是单数，所以 help 加 s 变成 helps。"
+    },
+    "sz_t23": {
+      "word": "people",
+      "phonetic": "/ˈpiːpəl/",
+      "pos": "名词（复数）",
+      "meaning": "人们",
+      "lemma": "person",
+      "grammar": "people 本身就是复数概念，后面直接用动词原型。"
+    },
+    "sz_t24": {
+      "word": "who",
+      "phonetic": "/huː/",
+      "pos": "关系代词",
+      "meaning": "……的人",
+      "lemma": "本身即原型",
+      "grammar": "用来连接后面的内容，说明前面的 people 是“视力不好的人”。"
+    },
+    "sz_t25": {
+      "word": "cannot",
+      "phonetic": "/ˈkænɑːt/",
+      "pos": "情态动词否定",
+      "meaning": "不能，无法",
+      "lemma": "can not",
+      "grammar": "can 的否定形式，等于 can't，后面接动词原型。"
+    },
+    "sz_t26": {
+      "word": "see",
+      "phonetic": "/siː/",
+      "pos": "动词（原型）",
+      "meaning": "看见，看",
+      "lemma": "本身即原型",
+      "grammar": "跟在 cannot 后面用原型。"
+    },
+    "sz_t27": {
+      "word": "well",
+      "phonetic": "/wɛl/",
+      "pos": "副词",
+      "meaning": "好，清楚地",
+      "lemma": "本身即原型",
+      "grammar": "修饰动词 see，see well 表示“看得清”。"
+    },
+    "sz_t28": {
+      "word": "get around",
+      "phonetic": "/ɡɛt əˈraʊnd/",
+      "pos": "动词短语（原型）",
+      "meaning": "四处走动，出行",
+      "lemma": "本身即原型",
+      "grammar": "固定搭配，指去不同的地方出行活动。",
+      "parts": [
+        {
+          "word": "get",
+          "phonetic": "/ɡɛt/",
+          "pos": "动词",
+          "meaning": "到达，移动"
+        },
+        {
+          "word": "around",
+          "phonetic": "/əˈraʊnd/",
+          "pos": "副词",
+          "meaning": "四处，到处"
+        }
+      ]
+    },
+    "sz_t29": {
+      "word": "The",
+      "phonetic": "/ðə/",
+      "pos": "定冠词",
+      "meaning": "这个，这只",
+      "lemma": "本身即原型",
+      "grammar": "特指前面提到过的那台机器人。"
+    },
+    "sz_t30": {
+      "word": "robot",
+      "phonetic": "/ˈroʊbɑːt/",
+      "pos": "名词",
+      "meaning": "机器人",
+      "lemma": "本身即原型",
+      "grammar": "单数可数名词，指小苏这台机器狗。"
+    },
+    "sz_t31": {
+      "word": "has",
+      "phonetic": "/hæz/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "有，长着",
+      "lemma": "have",
+      "grammar": "主语 The robot 是单数，have 要变成 has。"
+    },
+    "sz_t32": {
+      "word": "four",
+      "phonetic": "/fɔːr/",
+      "pos": "数词",
+      "meaning": "四",
+      "lemma": "本身即原型",
+      "grammar": "数字 4，修饰后面的复数名词 legs。"
+    },
+    "sz_t33": {
+      "word": "legs",
+      "phonetic": "/lɛɡz/",
+      "pos": "名词（复数）",
+      "meaning": "腿",
+      "lemma": "leg",
+      "grammar": "4 条腿不止一条，所以 leg 加 s 变成复数。"
+    },
+    "sz_t34": {
+      "word": "Its",
+      "phonetic": "/ɪts/",
+      "pos": "物主代词",
+      "meaning": "它的",
+      "lemma": "it",
+      "grammar": "修饰后面的名词 name，注意没有撇号（区别于 it's = it is）。"
+    },
+    "sz_t35": {
+      "word": "name",
+      "phonetic": "/neɪm/",
+      "pos": "名词",
+      "meaning": "名字",
+      "lemma": "本身即原型",
+      "grammar": "单数名词。"
+    },
+    "sz_t36": {
+      "word": "is",
+      "phonetic": "/ɪz/",
+      "pos": "be 动词",
+      "meaning": "是",
+      "lemma": "be",
+      "grammar": "主语 Its name 是单数，一般现在时用 is。"
+    },
+    "sz_t37": {
+      "word": "Xiaosu",
+      "phonetic": "/ˌʃaʊˈsuː/",
+      "pos": "专有名词（名字）",
+      "meaning": "小苏（导盲机器狗的名字）",
+      "lemma": "本身即原型",
+      "grammar": "中文拼音名字“小苏”，首字母大写。"
+    },
+    "sz_t38": {
+      "word": "People",
+      "phonetic": "/ˈpiːpəl/",
+      "pos": "名词（复数）",
+      "meaning": "人们",
+      "lemma": "person",
+      "grammar": "people 本身就是复数概念，后面直接用动词原型。"
+    },
+    "sz_t39": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t40": {
+      "word": "talk",
+      "phonetic": "/tɔːk/",
+      "pos": "动词（原型）",
+      "meaning": "说话，交谈",
+      "lemma": "本身即原型",
+      "grammar": "talk to ... 表示“和……说话”。"
+    },
+    "sz_t41": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "介词",
+      "meaning": "对，向",
+      "lemma": "本身即原型",
+      "grammar": "表示说话的对象。"
+    },
+    "sz_t42": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代小苏这台机器狗。"
+    },
+    "sz_t43": {
+      "word": "and",
+      "phonetic": "/ænd/",
+      "pos": "连词",
+      "meaning": "和，并且",
+      "lemma": "本身即原型",
+      "grammar": "连接前后两个并列的句子。"
+    },
+    "sz_t44": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代小苏这台机器狗。"
+    },
+    "sz_t45": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t46": {
+      "word": "speak",
+      "phonetic": "/spiːk/",
+      "pos": "动词（原型）",
+      "meaning": "讲话，开口说",
+      "lemma": "本身即原型",
+      "grammar": "speak to ... 表示“对……说话”。"
+    },
+    "sz_t47": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "介词",
+      "meaning": "对，向",
+      "lemma": "本身即原型",
+      "grammar": "表示说话的对象。"
+    },
+    "sz_t48": {
+      "word": "them",
+      "phonetic": "/ðɛm/",
+      "pos": "代词（宾格）",
+      "meaning": "他们",
+      "lemma": "they",
+      "grammar": "跟在介词 to 后面作宾语，they 要变成 them。"
+    },
+    "sz_t49": {
+      "word": "Xiaosu",
+      "phonetic": "/ˌʃaʊˈsuː/",
+      "pos": "专有名词（名字）",
+      "meaning": "小苏（导盲机器狗的名字）",
+      "lemma": "本身即原型",
+      "grammar": "中文拼音名字“小苏”，首字母大写。"
+    },
+    "sz_t50": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t51": {
+      "word": "find",
+      "phonetic": "/faɪnd/",
+      "pos": "动词（原型）",
+      "meaning": "发现，找到",
+      "lemma": "本身即原型",
+      "grammar": "跟在 can 后面用原型。"
+    },
+    "sz_t52": {
+      "word": "things",
+      "phonetic": "/θɪŋz/",
+      "pos": "名词（复数）",
+      "meaning": "东西，障碍物",
+      "lemma": "thing",
+      "grammar": "thing 加 s 变复数，指路上的各种物体。"
+    },
+    "sz_t53": {
+      "word": "in its way",
+      "phonetic": "/ɪn ɪts weɪ/",
+      "pos": "介词短语",
+      "meaning": "挡在它路上的",
+      "lemma": "in one's way",
+      "grammar": "固定短语，意思是“挡在前进路上”。",
+      "parts": [
+        {
+          "word": "in",
+          "phonetic": "/ɪn/",
+          "pos": "介词",
+          "meaning": "在……里"
+        },
+        {
+          "word": "its",
+          "phonetic": "/ɪts/",
+          "pos": "物主代词",
+          "meaning": "它的"
+        },
+        {
+          "word": "way",
+          "phonetic": "/weɪ/",
+          "pos": "名词",
+          "meaning": "路"
+        }
+      ]
+    },
+    "sz_t54": {
+      "word": "It",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代小苏这台机器狗。"
+    },
+    "sz_t55": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t56": {
+      "word": "take",
+      "phonetic": "/teɪk/",
+      "pos": "动词（原型）",
+      "meaning": "走（某条路），采取",
+      "lemma": "本身即原型",
+      "grammar": "take a path 表示“走另一条路线”。"
+    },
+    "sz_t57": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t58": {
+      "word": "different",
+      "phonetic": "/ˈdɪfrənt/",
+      "pos": "形容词",
+      "meaning": "不同的，另一条的",
+      "lemma": "本身即原型",
+      "grammar": "修饰后面的名词 path。"
+    },
+    "sz_t59": {
+      "word": "path",
+      "phonetic": "/pæθ/",
+      "pos": "名词",
+      "meaning": "路线，小路",
+      "lemma": "本身即原型",
+      "grammar": "单数可数名词。"
+    },
+    "sz_t60": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，为了",
+      "lemma": "本身即原型",
+      "grammar": "表示目的，“为了绕开它们”，后面接动词原型。"
+    },
+    "sz_t61": {
+      "word": "go around",
+      "phonetic": "/ɡoʊ əˈraʊnd/",
+      "pos": "动词短语（原型）",
+      "meaning": "绕过，绕开",
+      "lemma": "本身即原型",
+      "grammar": "go（走）+ around（绕着）= 绕开障碍物。",
+      "parts": [
+        {
+          "word": "go",
+          "phonetic": "/ɡoʊ/",
+          "pos": "动词",
+          "meaning": "走"
+        },
+        {
+          "word": "around",
+          "phonetic": "/əˈraʊnd/",
+          "pos": "介词",
+          "meaning": "绕过"
+        }
+      ]
+    },
+    "sz_t62": {
+      "word": "them",
+      "phonetic": "/ðɛm/",
+      "pos": "代词（宾格）",
+      "meaning": "他们",
+      "lemma": "they",
+      "grammar": "跟在介词 to 后面作宾语，they 要变成 them。"
+    },
+    "sz_t63": {
+      "word": "In",
+      "phonetic": "/ɪn/",
+      "pos": "介词",
+      "meaning": "在……里面",
+      "lemma": "本身即原型",
+      "grammar": "表示地点在城市或国家里面。"
+    },
+    "sz_t64": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t65": {
+      "word": "test",
+      "phonetic": "/tɛst/",
+      "pos": "名词",
+      "meaning": "测试，试验",
+      "lemma": "本身即原型",
+      "grammar": "in a test 表示“在一次测试中”。"
+    },
+    "sz_t66": {
+      "word": "Xiaosu",
+      "phonetic": "/ˌʃaʊˈsuː/",
+      "pos": "专有名词（名字）",
+      "meaning": "小苏（导盲机器狗的名字）",
+      "lemma": "本身即原型",
+      "grammar": "中文拼音名字“小苏”，首字母大写。"
+    },
+    "sz_t67": {
+      "word": "helped",
+      "phonetic": "/hɛlpt/",
+      "pos": "动词（过去式）",
+      "meaning": "帮助了",
+      "lemma": "help",
+      "grammar": "测试是过去发生的事，所以 help 加 ed 变成过去式。"
+    },
+    "sz_t68": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t69": {
+      "word": "person",
+      "phonetic": "/ˈpɜːrsən/",
+      "pos": "名词",
+      "meaning": "人，一个人",
+      "lemma": "本身即原型",
+      "grammar": "单数名词，复数是 people。"
+    },
+    "sz_t70": {
+      "word": "get to",
+      "phonetic": "/ɡɛt tuː/",
+      "pos": "动词短语（原型）",
+      "meaning": "到达",
+      "lemma": "本身即原型",
+      "grammar": "help sb. get to ... 表示“帮助某人到达某地”。",
+      "parts": [
+        {
+          "word": "get",
+          "phonetic": "/ɡɛt/",
+          "pos": "动词",
+          "meaning": "到达"
+        },
+        {
+          "word": "to",
+          "phonetic": "/tuː/",
+          "pos": "介词",
+          "meaning": "到"
+        }
+      ]
+    },
+    "sz_t71": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一只，一个",
+      "lemma": "本身即原型",
+      "grammar": "放在单数可数名词前面，表示“一个/一只”。"
+    },
+    "sz_t72": {
+      "word": "bus stop",
+      "phonetic": "/bʌs stɑːp/",
+      "pos": "名词短语",
+      "meaning": "公交车站",
+      "lemma": "本身即原型",
+      "grammar": "bus（公交车）+ stop（停靠站）= 公交站。",
+      "parts": [
+        {
+          "word": "bus",
+          "phonetic": "/bʌs/",
+          "pos": "名词",
+          "meaning": "公交车"
+        },
+        {
+          "word": "stop",
+          "phonetic": "/stɑːp/",
+          "pos": "名词",
+          "meaning": "车站，停靠点"
+        }
+      ]
+    },
+    "sz_t73": {
+      "word": "The",
+      "phonetic": "/ðə/",
+      "pos": "定冠词",
+      "meaning": "这个，这只",
+      "lemma": "本身即原型",
+      "grammar": "特指前面提到过的那台机器人。"
+    },
+    "sz_t74": {
+      "word": "robot",
+      "phonetic": "/ˈroʊbɑːt/",
+      "pos": "名词",
+      "meaning": "机器人",
+      "lemma": "本身即原型",
+      "grammar": "单数可数名词，指小苏这台机器狗。"
+    },
+    "sz_t75": {
+      "word": "needs",
+      "phonetic": "/niːdz/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "需要",
+      "lemma": "need",
+      "grammar": "主语 The robot 是单数，所以 need 加 s。"
+    },
+    "sz_t76": {
+      "word": "power",
+      "phonetic": "/ˈpaʊər/",
+      "pos": "名词（不可数）",
+      "meaning": "电力，电量，动力",
+      "lemma": "本身即原型",
+      "grammar": "不可数名词，指机器人工作所需的电。"
+    },
+    "sz_t77": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，为了",
+      "lemma": "本身即原型",
+      "grammar": "表示目的，“为了绕开它们”，后面接动词原型。"
+    },
+    "sz_t78": {
+      "word": "work",
+      "phonetic": "/wɜːrk/",
+      "pos": "动词（原型）",
+      "meaning": "工作，运转",
+      "lemma": "本身即原型",
+      "grammar": "跟在 to 后面用原型。"
+    },
+    "sz_t79": {
+      "word": "Busy",
+      "phonetic": "/ˈbɪzi/",
+      "pos": "形容词",
+      "meaning": "繁忙的，拥挤的",
+      "lemma": "本身即原型",
+      "grammar": "修饰街道，busy streets 指“车水马龙/人流拥挤的街道”。"
+    },
+    "sz_t80": {
+      "word": "streets",
+      "phonetic": "/striːts/",
+      "pos": "名词（复数）",
+      "meaning": "街道",
+      "lemma": "street",
+      "grammar": "street 加 s 变成复数。"
+    },
+    "sz_t81": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t82": {
+      "word": "be",
+      "phonetic": "/ɪz/",
+      "pos": "be 动词",
+      "meaning": "是",
+      "lemma": "be",
+      "grammar": "主语 Its name 是单数，一般现在时用 is。"
+    },
+    "sz_t83": {
+      "word": "hard",
+      "phonetic": "/hɑːrd/",
+      "pos": "形容词",
+      "meaning": "困难的，有难度的",
+      "lemma": "本身即原型",
+      "grammar": "be hard for ... 表示“对……来说很难”。"
+    },
+    "sz_t84": {
+      "word": "for",
+      "phonetic": "/fɔːr/",
+      "pos": "介词",
+      "meaning": "对……来说",
+      "lemma": "本身即原型",
+      "grammar": "引出对象，for it 表示“对它来说”。"
+    },
+    "sz_t85": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代小苏这台机器狗。"
+    },
+    "sz_t86": {
+      "word": "People",
+      "phonetic": "/ˈpiːpəl/",
+      "pos": "名词（复数）",
+      "meaning": "人们",
+      "lemma": "person",
+      "grammar": "people 本身就是复数概念，后面直接用动词原型。"
+    },
+    "sz_t87": {
+      "word": "may",
+      "phonetic": "/meɪ/",
+      "pos": "情态动词",
+      "meaning": "可能，也许",
+      "lemma": "本身即原型",
+      "grammar": "表示可能性，后面接动词原型 use。"
+    },
+    "sz_t88": {
+      "word": "use",
+      "phonetic": "/juːz/",
+      "pos": "动词（原型）",
+      "meaning": "使用",
+      "lemma": "本身即原型",
+      "grammar": "跟在 may 或 can 后面用原型。"
+    },
+    "sz_t89": {
+      "word": "robots",
+      "phonetic": "/ˈroʊbɑːts/",
+      "pos": "名词（复数）",
+      "meaning": "机器人（们）",
+      "lemma": "robot",
+      "grammar": "robot 加 s 变成复数，泛指这类机器人。"
+    },
+    "sz_t90": {
+      "word": "like",
+      "phonetic": "/laɪk/",
+      "pos": "介词",
+      "meaning": "像……一样，比如",
+      "lemma": "本身即原型",
+      "grammar": "robots like Xiaosu 表示“像小苏这样的机器人”。"
+    },
+    "sz_t91": {
+      "word": "Xiaosu",
+      "phonetic": "/ˌʃaʊˈsuː/",
+      "pos": "专有名词（名字）",
+      "meaning": "小苏（导盲机器狗的名字）",
+      "lemma": "本身即原型",
+      "grammar": "中文拼音名字“小苏”，首字母大写。"
+    },
+    "sz_t92": {
+      "word": "as",
+      "phonetic": "/æz/",
+      "pos": "介词",
+      "meaning": "作为",
+      "lemma": "本身即原型",
+      "grammar": "use ... as ... 表示“把……当作……来使用”。"
+    },
+    "sz_t93": {
+      "word": "another",
+      "phonetic": "/əˈnʌðər/",
+      "pos": "限定词",
+      "meaning": "另一种，又一个",
+      "lemma": "本身即原型",
+      "grammar": "修饰单数名词 way。"
+    },
+    "sz_t94": {
+      "word": "way",
+      "phonetic": "/weɪ/",
+      "pos": "名词",
+      "meaning": "方式，办法",
+      "lemma": "本身即原型",
+      "grammar": "a way to get around 表示“一种出行方式”。"
+    },
+    "sz_t95": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，为了",
+      "lemma": "本身即原型",
+      "grammar": "表示目的，“为了绕开它们”，后面接动词原型。"
+    },
+    "sz_t96": {
+      "word": "get around",
+      "phonetic": "/ɡɛt əˈraʊnd/",
+      "pos": "动词短语（原型）",
+      "meaning": "四处走动，出行",
+      "lemma": "本身即原型",
+      "grammar": "固定搭配，指去不同的地方出行活动。",
+      "parts": [
+        {
+          "word": "get",
+          "phonetic": "/ɡɛt/",
+          "pos": "动词",
+          "meaning": "到达，移动"
+        },
+        {
+          "word": "around",
+          "phonetic": "/əˈraʊnd/",
+          "pos": "副词",
+          "meaning": "四处，到处"
+        }
+      ]
+    },
+    "sz_t97": {
+      "word": "They",
+      "phonetic": "/ðeɪ/",
+      "pos": "代词",
+      "meaning": "他们",
+      "lemma": "本身即原型",
+      "grammar": "指代前面提到的视力不便的人们。"
+    },
+    "sz_t98": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "可以，能够",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "sz_t99": {
+      "word": "still",
+      "phonetic": "/stɪl/",
+      "pos": "副词",
+      "meaning": "仍然，还是",
+      "lemma": "本身即原型",
+      "grammar": "放在情态动词 can 后面。"
+    },
+    "sz_t100": {
+      "word": "use",
+      "phonetic": "/juːz/",
+      "pos": "动词（原型）",
+      "meaning": "使用",
+      "lemma": "本身即原型",
+      "grammar": "跟在 may 或 can 后面用原型。"
+    },
+    "sz_t101": {
+      "word": "guide dogs",
+      "phonetic": "/ɡaɪd dɔːɡz/",
+      "pos": "名词短语（复数）",
+      "meaning": "导盲犬",
+      "lemma": "guide dog",
+      "grammar": "guide（引导）+ dog（狗）= 导盲犬，加 s 表复数。",
+      "parts": [
+        {
+          "word": "guide",
+          "phonetic": "/ɡaɪd/",
+          "pos": "名词/动词",
+          "meaning": "引导，向导"
+        },
+        {
+          "word": "dogs",
+          "phonetic": "/dɔːɡz/",
+          "pos": "名词（复数）",
+          "meaning": "狗"
+        }
+      ]
+    },
+    "sz_t102": {
+      "word": "or",
+      "phonetic": "/ɔːr/",
+      "pos": "连词",
+      "meaning": "或者",
+      "lemma": "本身即原型",
+      "grammar": "表示选择关系，“导盲犬或者盲杖”。"
+    },
+    "sz_t103": {
+      "word": "white canes",
+      "phonetic": "/waɪt keɪnz/",
+      "pos": "名词短语（复数）",
+      "meaning": "盲杖，白手杖",
+      "lemma": "white cane",
+      "grammar": "视障人士使用的白色导盲手杖。",
+      "parts": [
+        {
+          "word": "white",
+          "phonetic": "/waɪt/",
+          "pos": "形容词",
+          "meaning": "白色的"
+        },
+        {
+          "word": "canes",
+          "phonetic": "/keɪnz/",
+          "pos": "名词（复数）",
+          "meaning": "手杖（原型 cane）"
+        }
+      ]
+    }
+  }
+}
 ];
 
 window.ENGLISH_USER_DATA = {
