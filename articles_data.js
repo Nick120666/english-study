@@ -6834,6 +6834,2012 @@ window.ENGLISH_ARTICLES = [
     }
   }
 }
+,
+  {
+  "id": "thailand-monkeys-coconuts-2026-12-11",
+  "date": "2026-12-11",
+  "titleText": "Are Monkeys Still Picking Coconuts in Thailand?",
+  "title": {
+    "id": "th_s0",
+    "zh": "泰国的猴子还在帮忙摘椰子吗？",
+    "literalTokens": [
+      {
+        "id": "th_t1",
+        "text": "正在"
+      },
+      {
+        "id": "th_t2",
+        "text": "猴子（们）"
+      },
+      {
+        "id": "th_t3",
+        "text": "仍然"
+      },
+      {
+        "id": "th_t4",
+        "text": "采摘"
+      },
+      {
+        "id": "th_t5",
+        "text": "椰子（们）"
+      },
+      {
+        "id": "th_t6",
+        "text": "在"
+      },
+      {
+        "id": "th_t7",
+        "text": "泰国"
+      },
+      {
+        "text": "？",
+        "punct": true
+      }
+    ],
+    "tokens": [
+      {
+        "id": "th_t1",
+        "text": "Are"
+      },
+      {
+        "id": "th_t2",
+        "text": "Monkeys"
+      },
+      {
+        "id": "th_t3",
+        "text": "Still"
+      },
+      {
+        "id": "th_t4",
+        "text": "Picking"
+      },
+      {
+        "id": "th_t5",
+        "text": "Coconuts"
+      },
+      {
+        "id": "th_t6",
+        "text": "in"
+      },
+      {
+        "id": "th_t7",
+        "text": "Thailand"
+      },
+      {
+        "text": "?",
+        "punct": true
+      }
+    ]
+  },
+  "paragraphs": [
+    [
+      {
+        "id": "th_s1",
+        "zh": "泰国的一些农民会训练猴子去摘椰子。",
+        "literalTokens": [
+          {
+            "id": "th_t8",
+            "text": "一些"
+          },
+          {
+            "id": "th_t9",
+            "text": "农民（们）"
+          },
+          {
+            "id": "th_t10",
+            "text": "在"
+          },
+          {
+            "id": "th_t11",
+            "text": "泰国"
+          },
+          {
+            "id": "th_t12",
+            "text": "训练"
+          },
+          {
+            "id": "th_t13",
+            "text": "猴子（们）"
+          },
+          {
+            "id": "th_t14",
+            "text": "去"
+          },
+          {
+            "id": "th_t15",
+            "text": "采摘"
+          },
+          {
+            "id": "th_t16",
+            "text": "椰子（们）"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t8",
+            "text": "Some"
+          },
+          {
+            "id": "th_t9",
+            "text": "farmers"
+          },
+          {
+            "id": "th_t10",
+            "text": "in"
+          },
+          {
+            "id": "th_t11",
+            "text": "Thailand"
+          },
+          {
+            "id": "th_t12",
+            "text": "train"
+          },
+          {
+            "id": "th_t13",
+            "text": "monkeys"
+          },
+          {
+            "id": "th_t14",
+            "text": "to"
+          },
+          {
+            "id": "th_t15",
+            "text": "pick"
+          },
+          {
+            "id": "th_t16",
+            "text": "coconuts"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s2",
+        "zh": "猴子可以爬上高大的树去够到果子。",
+        "literalTokens": [
+          {
+            "id": "th_t17",
+            "text": "这些"
+          },
+          {
+            "id": "th_t18",
+            "text": "猴子（们）"
+          },
+          {
+            "id": "th_t19",
+            "text": "能够"
+          },
+          {
+            "id": "th_t20",
+            "text": "爬上"
+          },
+          {
+            "id": "th_t21",
+            "text": "高大的"
+          },
+          {
+            "id": "th_t22",
+            "text": "树（们）"
+          },
+          {
+            "id": "th_t23",
+            "text": "去"
+          },
+          {
+            "id": "th_t24",
+            "text": "够到"
+          },
+          {
+            "id": "th_t25",
+            "text": "这个"
+          },
+          {
+            "id": "th_t26",
+            "text": "果实"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t17",
+            "text": "The"
+          },
+          {
+            "id": "th_t18",
+            "text": "monkeys"
+          },
+          {
+            "id": "th_t19",
+            "text": "can"
+          },
+          {
+            "id": "th_t20",
+            "text": "climb"
+          },
+          {
+            "id": "th_t21",
+            "text": "tall"
+          },
+          {
+            "id": "th_t22",
+            "text": "trees"
+          },
+          {
+            "id": "th_t23",
+            "text": "to"
+          },
+          {
+            "id": "th_t24",
+            "text": "reach"
+          },
+          {
+            "id": "th_t25",
+            "text": "the"
+          },
+          {
+            "id": "th_t26",
+            "text": "fruit"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s3",
+        "zh": "一个名叫 PETA 的动物保护组织表示，这种情况现在依然存在。",
+        "literalTokens": [
+          {
+            "id": "th_t27",
+            "text": "一个"
+          },
+          {
+            "id": "th_t28",
+            "text": "动物组织"
+          },
+          {
+            "id": "th_t29",
+            "text": "名叫"
+          },
+          {
+            "id": "th_t30",
+            "text": "PETA"
+          },
+          {
+            "id": "th_t31",
+            "text": "说"
+          },
+          {
+            "id": "th_t32",
+            "text": "这"
+          },
+          {
+            "id": "th_t33",
+            "text": "仍然"
+          },
+          {
+            "id": "th_t34",
+            "text": "发生"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t27",
+            "text": "An"
+          },
+          {
+            "id": "th_t28",
+            "text": "animal group"
+          },
+          {
+            "id": "th_t29",
+            "text": "called"
+          },
+          {
+            "id": "th_t30",
+            "text": "PETA"
+          },
+          {
+            "id": "th_t31",
+            "text": "says"
+          },
+          {
+            "id": "th_t32",
+            "text": "this"
+          },
+          {
+            "id": "th_t33",
+            "text": "still"
+          },
+          {
+            "id": "th_t34",
+            "text": "happens"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s4",
+        "zh": "它表示，有些猴子在不干活的时候会被铁链拴着。",
+        "literalTokens": [
+          {
+            "id": "th_t35",
+            "text": "它"
+          },
+          {
+            "id": "th_t36",
+            "text": "说"
+          },
+          {
+            "id": "th_t37",
+            "text": "一些"
+          },
+          {
+            "id": "th_t38",
+            "text": "猴子（们）"
+          },
+          {
+            "id": "th_t39",
+            "text": "被"
+          },
+          {
+            "id": "th_t40",
+            "text": "保持"
+          },
+          {
+            "id": "th_t41",
+            "text": "用铁链拴着"
+          },
+          {
+            "id": "th_t42",
+            "text": "当……时"
+          },
+          {
+            "id": "th_t43",
+            "text": "它们"
+          },
+          {
+            "id": "th_t44",
+            "text": "是"
+          },
+          {
+            "id": "th_t45",
+            "text": "没有"
+          },
+          {
+            "id": "th_t46",
+            "text": "工作"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t35",
+            "text": "It"
+          },
+          {
+            "id": "th_t36",
+            "text": "says"
+          },
+          {
+            "id": "th_t37",
+            "text": "some"
+          },
+          {
+            "id": "th_t38",
+            "text": "monkeys"
+          },
+          {
+            "id": "th_t39",
+            "text": "were"
+          },
+          {
+            "id": "th_t40",
+            "text": "kept"
+          },
+          {
+            "id": "th_t41",
+            "text": "on chains"
+          },
+          {
+            "id": "th_t42",
+            "text": "when"
+          },
+          {
+            "id": "th_t43",
+            "text": "they"
+          },
+          {
+            "id": "th_t44",
+            "text": "were"
+          },
+          {
+            "id": "th_t45",
+            "text": "not"
+          },
+          {
+            "id": "th_t46",
+            "text": "working"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "th_s5",
+        "zh": "PETA 呼吁消费者停止购买来自泰国的罐装椰奶。",
+        "literalTokens": [
+          {
+            "id": "th_t47",
+            "text": "PETA"
+          },
+          {
+            "id": "th_t48",
+            "text": "呼吁"
+          },
+          {
+            "id": "th_t49",
+            "text": "购物者（们）"
+          },
+          {
+            "id": "th_t50",
+            "text": "去"
+          },
+          {
+            "id": "th_t51",
+            "text": "停止"
+          },
+          {
+            "id": "th_t52",
+            "text": "购买"
+          },
+          {
+            "id": "th_t53",
+            "text": "罐装的"
+          },
+          {
+            "id": "th_t54",
+            "text": "椰奶"
+          },
+          {
+            "id": "th_t55",
+            "text": "来自"
+          },
+          {
+            "id": "th_t56",
+            "text": "泰国"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t47",
+            "text": "PETA"
+          },
+          {
+            "id": "th_t48",
+            "text": "asked"
+          },
+          {
+            "id": "th_t49",
+            "text": "shoppers"
+          },
+          {
+            "id": "th_t50",
+            "text": "to"
+          },
+          {
+            "id": "th_t51",
+            "text": "stop"
+          },
+          {
+            "id": "th_t52",
+            "text": "buying"
+          },
+          {
+            "id": "th_t53",
+            "text": "canned"
+          },
+          {
+            "id": "th_t54",
+            "text": "coconut milk"
+          },
+          {
+            "id": "th_t55",
+            "text": "from"
+          },
+          {
+            "id": "th_t56",
+            "text": "Thailand"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s6",
+        "zh": "但有时很难分辨一罐椰奶里的果子究竟来自哪些农场。",
+        "literalTokens": [
+          {
+            "id": "th_t57",
+            "text": "但是"
+          },
+          {
+            "id": "th_t58",
+            "text": "它"
+          },
+          {
+            "id": "th_t59",
+            "text": "可能"
+          },
+          {
+            "id": "th_t60",
+            "text": "是"
+          },
+          {
+            "id": "th_t61",
+            "text": "困难的"
+          },
+          {
+            "id": "th_t62",
+            "text": "去"
+          },
+          {
+            "id": "th_t63",
+            "text": "分辨"
+          },
+          {
+            "id": "th_t64",
+            "text": "哪些"
+          },
+          {
+            "id": "th_t65",
+            "text": "农场（们）"
+          },
+          {
+            "id": "th_t66",
+            "text": "种植了"
+          },
+          {
+            "id": "th_t67",
+            "text": "这些"
+          },
+          {
+            "id": "th_t68",
+            "text": "果实"
+          },
+          {
+            "id": "th_t69",
+            "text": "在……里"
+          },
+          {
+            "id": "th_t70",
+            "text": "一个"
+          },
+          {
+            "id": "th_t71",
+            "text": "罐头"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t57",
+            "text": "But"
+          },
+          {
+            "id": "th_t58",
+            "text": "it"
+          },
+          {
+            "id": "th_t59",
+            "text": "can"
+          },
+          {
+            "id": "th_t60",
+            "text": "be"
+          },
+          {
+            "id": "th_t61",
+            "text": "hard"
+          },
+          {
+            "id": "th_t62",
+            "text": "to"
+          },
+          {
+            "id": "th_t63",
+            "text": "tell"
+          },
+          {
+            "id": "th_t64",
+            "text": "which"
+          },
+          {
+            "id": "th_t65",
+            "text": "farms"
+          },
+          {
+            "id": "th_t66",
+            "text": "grew"
+          },
+          {
+            "id": "th_t67",
+            "text": "the"
+          },
+          {
+            "id": "th_t68",
+            "text": "fruit"
+          },
+          {
+            "id": "th_t69",
+            "text": "in"
+          },
+          {
+            "id": "th_t70",
+            "text": "a"
+          },
+          {
+            "id": "th_t71",
+            "text": "can"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s7",
+        "zh": "工厂可能会从中间商那里采购椰子。",
+        "literalTokens": [
+          {
+            "id": "th_t72",
+            "text": "一家"
+          },
+          {
+            "id": "th_t73",
+            "text": "工厂"
+          },
+          {
+            "id": "th_t74",
+            "text": "可能"
+          },
+          {
+            "id": "th_t75",
+            "text": "买"
+          },
+          {
+            "id": "th_t76",
+            "text": "椰子（们）"
+          },
+          {
+            "id": "th_t77",
+            "text": "从"
+          },
+          {
+            "id": "th_t78",
+            "text": "一个"
+          },
+          {
+            "id": "th_t79",
+            "text": "中间商"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t72",
+            "text": "A"
+          },
+          {
+            "id": "th_t73",
+            "text": "factory"
+          },
+          {
+            "id": "th_t74",
+            "text": "can"
+          },
+          {
+            "id": "th_t75",
+            "text": "buy"
+          },
+          {
+            "id": "th_t76",
+            "text": "coconuts"
+          },
+          {
+            "id": "th_t77",
+            "text": "from"
+          },
+          {
+            "id": "th_t78",
+            "text": "a"
+          },
+          {
+            "id": "th_t79",
+            "text": "trader"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s8",
+        "zh": "而那位中间商又可能从许多不同的农场收果子。",
+        "literalTokens": [
+          {
+            "id": "th_t80",
+            "text": "那个"
+          },
+          {
+            "id": "th_t81",
+            "text": "中间商"
+          },
+          {
+            "id": "th_t82",
+            "text": "可能"
+          },
+          {
+            "id": "th_t83",
+            "text": "获得"
+          },
+          {
+            "id": "th_t84",
+            "text": "果实"
+          },
+          {
+            "id": "th_t85",
+            "text": "从"
+          },
+          {
+            "id": "th_t86",
+            "text": "许多"
+          },
+          {
+            "id": "th_t87",
+            "text": "农场（们）"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t80",
+            "text": "That"
+          },
+          {
+            "id": "th_t81",
+            "text": "trader"
+          },
+          {
+            "id": "th_t82",
+            "text": "may"
+          },
+          {
+            "id": "th_t83",
+            "text": "get"
+          },
+          {
+            "id": "th_t84",
+            "text": "fruit"
+          },
+          {
+            "id": "th_t85",
+            "text": "from"
+          },
+          {
+            "id": "th_t86",
+            "text": "many"
+          },
+          {
+            "id": "th_t87",
+            "text": "farms"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "th_s9",
+        "zh": "一家公司表示，它会追踪自家椰子的来源。",
+        "literalTokens": [
+          {
+            "id": "th_t88",
+            "text": "一家"
+          },
+          {
+            "id": "th_t89",
+            "text": "公司"
+          },
+          {
+            "id": "th_t90",
+            "text": "说"
+          },
+          {
+            "id": "th_t91",
+            "text": "它"
+          },
+          {
+            "id": "th_t92",
+            "text": "追踪"
+          },
+          {
+            "id": "th_t93",
+            "text": "哪里"
+          },
+          {
+            "id": "th_t94",
+            "text": "它的"
+          },
+          {
+            "id": "th_t95",
+            "text": "椰子（们）"
+          },
+          {
+            "id": "th_t96",
+            "text": "来自"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t88",
+            "text": "One"
+          },
+          {
+            "id": "th_t89",
+            "text": "company"
+          },
+          {
+            "id": "th_t90",
+            "text": "says"
+          },
+          {
+            "id": "th_t91",
+            "text": "it"
+          },
+          {
+            "id": "th_t92",
+            "text": "tracks"
+          },
+          {
+            "id": "th_t93",
+            "text": "where"
+          },
+          {
+            "id": "th_t94",
+            "text": "its"
+          },
+          {
+            "id": "th_t95",
+            "text": "coconuts"
+          },
+          {
+            "id": "th_t96",
+            "text": "come from"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      },
+      {
+        "id": "th_s10",
+        "zh": "它已经向 PETA 索要更多细节，以便对这些指控展开调查。",
+        "literalTokens": [
+          {
+            "id": "th_t97",
+            "text": "它"
+          },
+          {
+            "id": "th_t98",
+            "text": "已经"
+          },
+          {
+            "id": "th_t99",
+            "text": "询问"
+          },
+          {
+            "id": "th_t100",
+            "text": "PETA"
+          },
+          {
+            "id": "th_t101",
+            "text": "要"
+          },
+          {
+            "id": "th_t102",
+            "text": "更多的"
+          },
+          {
+            "id": "th_t103",
+            "text": "细节（们）"
+          },
+          {
+            "id": "th_t104",
+            "text": "以便"
+          },
+          {
+            "id": "th_t105",
+            "text": "它"
+          },
+          {
+            "id": "th_t106",
+            "text": "能够"
+          },
+          {
+            "id": "th_t107",
+            "text": "调查"
+          },
+          {
+            "id": "th_t108",
+            "text": "这些"
+          },
+          {
+            "id": "th_t109",
+            "text": "指控（们）"
+          },
+          {
+            "text": "。",
+            "punct": true
+          }
+        ],
+        "tokens": [
+          {
+            "id": "th_t97",
+            "text": "It"
+          },
+          {
+            "id": "th_t98",
+            "text": "has"
+          },
+          {
+            "id": "th_t99",
+            "text": "asked"
+          },
+          {
+            "id": "th_t100",
+            "text": "PETA"
+          },
+          {
+            "id": "th_t101",
+            "text": "for"
+          },
+          {
+            "id": "th_t102",
+            "text": "more"
+          },
+          {
+            "id": "th_t103",
+            "text": "details"
+          },
+          {
+            "id": "th_t104",
+            "text": "so"
+          },
+          {
+            "id": "th_t105",
+            "text": "it"
+          },
+          {
+            "id": "th_t106",
+            "text": "can"
+          },
+          {
+            "id": "th_t107",
+            "text": "look into"
+          },
+          {
+            "id": "th_t108",
+            "text": "the"
+          },
+          {
+            "id": "th_t109",
+            "text": "claims"
+          },
+          {
+            "text": ".",
+            "punct": true
+          }
+        ]
+      }
+    ]
+  ],
+  "words": {
+    "th_t1": {
+      "word": "Are",
+      "phonetic": "/ɑːr/",
+      "pos": "be 动词",
+      "meaning": "是 / 正在……吗",
+      "lemma": "be",
+      "grammar": "一般疑问句把 are 放在句首，和后面的 picking 一起构成“正在采摘……吗？”。"
+    },
+    "th_t2": {
+      "word": "Monkeys",
+      "phonetic": "/ˈmʌŋkiz/",
+      "pos": "名词（复数）",
+      "meaning": "猴子（们）",
+      "lemma": "monkey",
+      "grammar": "monkey 加 s 变成复数，注意以元音字母+y 结尾直接加 s。"
+    },
+    "th_t3": {
+      "word": "Still",
+      "phonetic": "/stɪl/",
+      "pos": "副词",
+      "meaning": "仍然，还在",
+      "lemma": "本身即原型",
+      "grammar": "表示情况到现在依然存在。"
+    },
+    "th_t4": {
+      "word": "Picking",
+      "phonetic": "/ˈpɪkɪŋ/",
+      "pos": "动词（现在分词）",
+      "meaning": "采摘",
+      "lemma": "pick",
+      "grammar": "和句首的 are 一起构成现在进行时，“还在采摘……吗？”。"
+    },
+    "th_t5": {
+      "word": "Coconuts",
+      "phonetic": "/ˈkoʊkənʌts/",
+      "pos": "名词（复数）",
+      "meaning": "椰子（们）",
+      "lemma": "coconut",
+      "grammar": "coconut 加 s 变成复数，泛指椰子。"
+    },
+    "th_t6": {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "pos": "介词",
+      "meaning": "在……里面",
+      "lemma": "本身即原型",
+      "grammar": "表示在某个国家或罐头里面。"
+    },
+    "th_t7": {
+      "word": "Thailand",
+      "phonetic": "/ˈtaɪlænd/",
+      "pos": "专有名词（国名）",
+      "meaning": "泰国",
+      "lemma": "本身即原型",
+      "grammar": "东南亚国家名，属于专有名词，首字母大写。"
+    },
+    "th_t8": {
+      "word": "Some",
+      "phonetic": "/sʌm/",
+      "pos": "限定词",
+      "meaning": "一些，有些",
+      "lemma": "本身即原型",
+      "grammar": "放在复数名词前面，表示“一部分”。"
+    },
+    "th_t9": {
+      "word": "farmers",
+      "phonetic": "/ˈfɑːrmərz/",
+      "pos": "名词（复数）",
+      "meaning": "农民，农场主",
+      "lemma": "farmer",
+      "grammar": "farm（农场）+ -er（人）= 农民，加 s 变复数。"
+    },
+    "th_t10": {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "pos": "介词",
+      "meaning": "在……里面",
+      "lemma": "本身即原型",
+      "grammar": "表示在某个国家或罐头里面。"
+    },
+    "th_t11": {
+      "word": "Thailand",
+      "phonetic": "/ˈtaɪlænd/",
+      "pos": "专有名词（国名）",
+      "meaning": "泰国",
+      "lemma": "本身即原型",
+      "grammar": "东南亚国家名，属于专有名词，首字母大写。"
+    },
+    "th_t12": {
+      "word": "train",
+      "phonetic": "/treɪn/",
+      "pos": "动词（原型）",
+      "meaning": "训练，培训",
+      "lemma": "本身即原型",
+      "grammar": "这里不是名词“火车”，而是动词“训练”。主语是复数 farmers，用原型。"
+    },
+    "th_t13": {
+      "word": "monkeys",
+      "phonetic": "/ˈmʌŋkiz/",
+      "pos": "名词（复数）",
+      "meaning": "猴子（们）",
+      "lemma": "monkey",
+      "grammar": "monkey 加 s 变成复数，注意以元音字母+y 结尾直接加 s。"
+    },
+    "th_t14": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，来",
+      "lemma": "本身即原型",
+      "grammar": "train ... to pick 表示“训练（猴子）去摘……”。"
+    },
+    "th_t15": {
+      "word": "pick",
+      "phonetic": "/pɪk/",
+      "pos": "动词（原型）",
+      "meaning": "采摘，摘下",
+      "lemma": "本身即原型",
+      "grammar": "跟在 to 后面表示目的，“去摘椰子”。"
+    },
+    "th_t16": {
+      "word": "coconuts",
+      "phonetic": "/ˈkoʊkənʌts/",
+      "pos": "名词（复数）",
+      "meaning": "椰子（们）",
+      "lemma": "coconut",
+      "grammar": "coconut 加 s 变成复数，泛指椰子。"
+    },
+    "th_t17": {
+      "word": "The",
+      "phonetic": "/ðə/",
+      "pos": "定冠词",
+      "meaning": "这些，这个",
+      "lemma": "本身即原型",
+      "grammar": "特指前面提到过的猴子、水果或说法。"
+    },
+    "th_t18": {
+      "word": "monkeys",
+      "phonetic": "/ˈmʌŋkiz/",
+      "pos": "名词（复数）",
+      "meaning": "猴子（们）",
+      "lemma": "monkey",
+      "grammar": "monkey 加 s 变成复数，注意以元音字母+y 结尾直接加 s。"
+    },
+    "th_t19": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "能够，可以",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "th_t20": {
+      "word": "climb",
+      "phonetic": "/klaɪm/",
+      "pos": "动词（原型）",
+      "meaning": "攀爬，爬上",
+      "lemma": "本身即原型",
+      "grammar": "注意末尾的 b 不发音！跟在 can 后面用原型。"
+    },
+    "th_t21": {
+      "word": "tall",
+      "phonetic": "/tɔːl/",
+      "pos": "形容词",
+      "meaning": "高大的",
+      "lemma": "本身即原型",
+      "grammar": "修饰后面的名词 trees。"
+    },
+    "th_t22": {
+      "word": "trees",
+      "phonetic": "/triːz/",
+      "pos": "名词（复数）",
+      "meaning": "树",
+      "lemma": "tree",
+      "grammar": "tree 加 s 变成复数。"
+    },
+    "th_t23": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，来",
+      "lemma": "本身即原型",
+      "grammar": "train ... to pick 表示“训练（猴子）去摘……”。"
+    },
+    "th_t24": {
+      "word": "reach",
+      "phonetic": "/riːtʃ/",
+      "pos": "动词（原型）",
+      "meaning": "够到，到达",
+      "lemma": "本身即原型",
+      "grammar": "to reach 表示“为了够到（树上的果子）”。"
+    },
+    "th_t25": {
+      "word": "the",
+      "phonetic": "/ðə/",
+      "pos": "定冠词",
+      "meaning": "这些，这个",
+      "lemma": "本身即原型",
+      "grammar": "特指前面提到过的猴子、水果或说法。"
+    },
+    "th_t26": {
+      "word": "fruit",
+      "phonetic": "/fruːt/",
+      "pos": "名词（不可数）",
+      "meaning": "果实，水果",
+      "lemma": "本身即原型",
+      "grammar": "这里指椰子这种果实，作集合名词用，不加 s。"
+    },
+    "th_t27": {
+      "word": "An",
+      "phonetic": "/æn/",
+      "pos": "不定冠词",
+      "meaning": "一个",
+      "lemma": "a",
+      "grammar": "后面 animal 以元音音素开头，所以用 an 代替 a。"
+    },
+    "th_t28": {
+      "word": "animal group",
+      "phonetic": "/ˈænɪməl ɡruːp/",
+      "pos": "名词短语",
+      "meaning": "动物保护组织，动物团体",
+      "lemma": "本身即原型",
+      "grammar": "animal（动物）+ group（团体/组织）。",
+      "parts": [
+        {
+          "word": "animal",
+          "phonetic": "/ˈænɪməl/",
+          "pos": "名词",
+          "meaning": "动物"
+        },
+        {
+          "word": "group",
+          "phonetic": "/ɡruːp/",
+          "pos": "名词",
+          "meaning": "团体，组织"
+        }
+      ]
+    },
+    "th_t29": {
+      "word": "called",
+      "phonetic": "/kɔːld/",
+      "pos": "动词（过去分词）",
+      "meaning": "名叫，被称为",
+      "lemma": "call",
+      "grammar": "放在名词后面作定语，“一个名叫 PETA 的组织”。"
+    },
+    "th_t30": {
+      "word": "PETA",
+      "phonetic": "/ˈpiːtə/",
+      "pos": "专有名词（组织名）",
+      "meaning": "善待动物组织（PETA）",
+      "lemma": "本身即原型",
+      "grammar": "国际动物保护组织英文缩写，全字母大写。"
+    },
+    "th_t31": {
+      "word": "says",
+      "phonetic": "/sɛz/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "说，表示",
+      "lemma": "say",
+      "grammar": "主语是单数（PETA / It / One company），所以 say 加 s 变成 says。"
+    },
+    "th_t32": {
+      "word": "this",
+      "phonetic": "/ðɪs/",
+      "pos": "指示代词",
+      "meaning": "这件事",
+      "lemma": "本身即原型",
+      "grammar": "指代前面说的“训练猴子摘椰子”这件事。"
+    },
+    "th_t33": {
+      "word": "still",
+      "phonetic": "/stɪl/",
+      "pos": "副词",
+      "meaning": "仍然，还在",
+      "lemma": "本身即原型",
+      "grammar": "表示情况到现在依然存在。"
+    },
+    "th_t34": {
+      "word": "happens",
+      "phonetic": "/ˈhæpənz/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "发生",
+      "lemma": "happen",
+      "grammar": "主语 this 是单数，所以 happen 加 s。"
+    },
+    "th_t35": {
+      "word": "It",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代 PETA 组织，或指代前面那家公司，或作形式主语。"
+    },
+    "th_t36": {
+      "word": "says",
+      "phonetic": "/sɛz/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "说，表示",
+      "lemma": "say",
+      "grammar": "主语是单数（PETA / It / One company），所以 say 加 s 变成 says。"
+    },
+    "th_t37": {
+      "word": "some",
+      "phonetic": "/sʌm/",
+      "pos": "限定词",
+      "meaning": "一些，有些",
+      "lemma": "本身即原型",
+      "grammar": "放在复数名词前面，表示“一部分”。"
+    },
+    "th_t38": {
+      "word": "monkeys",
+      "phonetic": "/ˈmʌŋkiz/",
+      "pos": "名词（复数）",
+      "meaning": "猴子（们）",
+      "lemma": "monkey",
+      "grammar": "monkey 加 s 变成复数，注意以元音字母+y 结尾直接加 s。"
+    },
+    "th_t39": {
+      "word": "were",
+      "phonetic": "/wɜːr/",
+      "pos": "be 动词（过去式复数）",
+      "meaning": "被（关在……）",
+      "lemma": "be",
+      "grammar": "主语 some monkeys 是复数，were kept 表示“曾经被拴着/关着”。"
+    },
+    "th_t40": {
+      "word": "kept",
+      "phonetic": "/kɛpt/",
+      "pos": "动词（过去分词）",
+      "meaning": "保持，关押，养",
+      "lemma": "keep",
+      "grammar": "keep 的不规则过去分词是 kept。"
+    },
+    "th_t41": {
+      "word": "on chains",
+      "phonetic": "/ɑːn tʃeɪnz/",
+      "pos": "介词短语",
+      "meaning": "用铁链拴着",
+      "lemma": "on chain",
+      "grammar": "kept on chains 表示“被锁链拴住”。",
+      "parts": [
+        {
+          "word": "on",
+          "phonetic": "/ɑːn/",
+          "pos": "介词",
+          "meaning": "处于……状态"
+        },
+        {
+          "word": "chains",
+          "phonetic": "/tʃeɪnz/",
+          "pos": "名词（复数）",
+          "meaning": "铁链，链条（原型 chain）"
+        }
+      ]
+    },
+    "th_t42": {
+      "word": "when",
+      "phonetic": "/wɛn/",
+      "pos": "连词",
+      "meaning": "当……的时候",
+      "lemma": "本身即原型",
+      "grammar": "引导时间状语从句。"
+    },
+    "th_t43": {
+      "word": "they",
+      "phonetic": "/ðeɪ/",
+      "pos": "代词",
+      "meaning": "它们",
+      "lemma": "本身即原型",
+      "grammar": "指代前面提到的猴子们。"
+    },
+    "th_t44": {
+      "word": "were",
+      "phonetic": "/wɜːr/",
+      "pos": "be 动词（过去式复数）",
+      "meaning": "被（关在……）",
+      "lemma": "be",
+      "grammar": "主语 some monkeys 是复数，were kept 表示“曾经被拴着/关着”。"
+    },
+    "th_t45": {
+      "word": "not",
+      "phonetic": "/nɑːt/",
+      "pos": "副词",
+      "meaning": "没有，不",
+      "lemma": "本身即原型",
+      "grammar": "放在 were 后面构成否定。"
+    },
+    "th_t46": {
+      "word": "working",
+      "phonetic": "/ˈwɜːrkɪŋ/",
+      "pos": "动词（现在分词）",
+      "meaning": "工作，干活",
+      "lemma": "work",
+      "grammar": "were not working 表示“当时没有在干活”。"
+    },
+    "th_t47": {
+      "word": "PETA",
+      "phonetic": "/ˈpiːtə/",
+      "pos": "专有名词（组织名）",
+      "meaning": "善待动物组织（PETA）",
+      "lemma": "本身即原型",
+      "grammar": "国际动物保护组织英文缩写，全字母大写。"
+    },
+    "th_t48": {
+      "word": "asked",
+      "phonetic": "/æskt/",
+      "pos": "动词（过去式）",
+      "meaning": "请求，呼吁，要求",
+      "lemma": "ask",
+      "grammar": "ask 加 ed 变成过去式；ask sb. to do 表示“呼吁某人去做……”。"
+    },
+    "th_t49": {
+      "word": "shoppers",
+      "phonetic": "/ˈʃɑːpərz/",
+      "pos": "名词（复数）",
+      "meaning": "购物者，消费者",
+      "lemma": "shopper",
+      "grammar": "shop（购物）双写 p 加 er 变成 shopper（购物者），加 s 变复数。"
+    },
+    "th_t50": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，来",
+      "lemma": "本身即原型",
+      "grammar": "train ... to pick 表示“训练（猴子）去摘……”。"
+    },
+    "th_t51": {
+      "word": "stop",
+      "phonetic": "/stɑːp/",
+      "pos": "动词（原型）",
+      "meaning": "停止",
+      "lemma": "本身即原型",
+      "grammar": "stop buying 表示“停止购买”。"
+    },
+    "th_t52": {
+      "word": "buying",
+      "phonetic": "/ˈbaɪɪŋ/",
+      "pos": "动名词",
+      "meaning": "购买",
+      "lemma": "buy",
+      "grammar": "跟在 stop 后面，动词 buy 要加 ing。"
+    },
+    "th_t53": {
+      "word": "canned",
+      "phonetic": "/kænd/",
+      "pos": "形容词",
+      "meaning": "罐装的",
+      "lemma": "can",
+      "grammar": "can（罐头）双写 n 加 ed 变成形容词“罐装的”。"
+    },
+    "th_t54": {
+      "word": "coconut milk",
+      "phonetic": "/ˈkoʊkənʌt mɪlk/",
+      "pos": "名词短语",
+      "meaning": "椰奶，椰浆",
+      "lemma": "本身即原型",
+      "grammar": "coconut（椰子）+ milk（奶/乳）= 椰奶。",
+      "parts": [
+        {
+          "word": "coconut",
+          "phonetic": "/ˈkoʊkənʌt/",
+          "pos": "名词",
+          "meaning": "椰子"
+        },
+        {
+          "word": "milk",
+          "phonetic": "/mɪlk/",
+          "pos": "名词",
+          "meaning": "奶，乳汁"
+        }
+      ]
+    },
+    "th_t55": {
+      "word": "from",
+      "phonetic": "/frʌm/",
+      "pos": "介词",
+      "meaning": "来自，从",
+      "lemma": "本身即原型",
+      "grammar": "表示产地或来源。"
+    },
+    "th_t56": {
+      "word": "Thailand",
+      "phonetic": "/ˈtaɪlænd/",
+      "pos": "专有名词（国名）",
+      "meaning": "泰国",
+      "lemma": "本身即原型",
+      "grammar": "东南亚国家名，属于专有名词，首字母大写。"
+    },
+    "th_t57": {
+      "word": "But",
+      "phonetic": "/bʌt/",
+      "pos": "连词",
+      "meaning": "但是",
+      "lemma": "本身即原型",
+      "grammar": "表示转折。"
+    },
+    "th_t58": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代 PETA 组织，或指代前面那家公司，或作形式主语。"
+    },
+    "th_t59": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "能够，可以",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "th_t60": {
+      "word": "be",
+      "phonetic": "/biː/",
+      "pos": "be 动词（原型）",
+      "meaning": "是",
+      "lemma": "本身即原型",
+      "grammar": "跟在 can 后面用原型 be。"
+    },
+    "th_t61": {
+      "word": "hard",
+      "phonetic": "/hɑːrd/",
+      "pos": "形容词",
+      "meaning": "困难的，不容易的",
+      "lemma": "本身即原型",
+      "grammar": "it can be hard to... 表示“做……可能很难”。"
+    },
+    "th_t62": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "pos": "不定式符号",
+      "meaning": "去，来",
+      "lemma": "本身即原型",
+      "grammar": "train ... to pick 表示“训练（猴子）去摘……”。"
+    },
+    "th_t63": {
+      "word": "tell",
+      "phonetic": "/tɛl/",
+      "pos": "动词（原型）",
+      "meaning": "分辨，判断，看出",
+      "lemma": "本身即原型",
+      "grammar": "这里不是“告诉”，而是“分辨/辨别”。"
+    },
+    "th_t64": {
+      "word": "which",
+      "phonetic": "/wɪtʃ/",
+      "pos": "限定词",
+      "meaning": "哪一个，哪些",
+      "lemma": "本身即原型",
+      "grammar": "which farms 表示“究竟是哪些农场”。"
+    },
+    "th_t65": {
+      "word": "farms",
+      "phonetic": "/fɑːrmz/",
+      "pos": "名词（复数）",
+      "meaning": "农场",
+      "lemma": "farm",
+      "grammar": "farm 加 s 变成复数。"
+    },
+    "th_t66": {
+      "word": "grew",
+      "phonetic": "/ɡruː/",
+      "pos": "动词（过去式）",
+      "meaning": "种植，生长出",
+      "lemma": "grow",
+      "grammar": "grow 的不规则过去式是 grew，表示“种出了这些椰子”。"
+    },
+    "th_t67": {
+      "word": "the",
+      "phonetic": "/ðə/",
+      "pos": "定冠词",
+      "meaning": "这些，这个",
+      "lemma": "本身即原型",
+      "grammar": "特指前面提到过的猴子、水果或说法。"
+    },
+    "th_t68": {
+      "word": "fruit",
+      "phonetic": "/fruːt/",
+      "pos": "名词（不可数）",
+      "meaning": "果实，水果",
+      "lemma": "本身即原型",
+      "grammar": "这里指椰子这种果实，作集合名词用，不加 s。"
+    },
+    "th_t69": {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "pos": "介词",
+      "meaning": "在……里面",
+      "lemma": "本身即原型",
+      "grammar": "表示在某个国家或罐头里面。"
+    },
+    "th_t70": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一个，一",
+      "lemma": "本身即原型",
+      "grammar": "放在单数名词前。"
+    },
+    "th_t71": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "名词",
+      "meaning": "罐头，金属罐",
+      "lemma": "本身即原型",
+      "grammar": "in a can 表示“在一个罐头里”。"
+    },
+    "th_t72": {
+      "word": "A",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一个，一",
+      "lemma": "本身即原型",
+      "grammar": "放在单数名词前。"
+    },
+    "th_t73": {
+      "word": "factory",
+      "phonetic": "/ˈfæktəri/",
+      "pos": "名词",
+      "meaning": "工厂",
+      "lemma": "本身即原型",
+      "grammar": "单数可数名词，指加工椰奶的工厂。"
+    },
+    "th_t74": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "能够，可以",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "th_t75": {
+      "word": "buy",
+      "phonetic": "/baɪ/",
+      "pos": "动词（原型）",
+      "meaning": "买，采购",
+      "lemma": "本身即原型",
+      "grammar": "跟在 can 后面用原型。"
+    },
+    "th_t76": {
+      "word": "coconuts",
+      "phonetic": "/ˈkoʊkənʌts/",
+      "pos": "名词（复数）",
+      "meaning": "椰子（们）",
+      "lemma": "coconut",
+      "grammar": "coconut 加 s 变成复数，泛指椰子。"
+    },
+    "th_t77": {
+      "word": "from",
+      "phonetic": "/frʌm/",
+      "pos": "介词",
+      "meaning": "来自，从",
+      "lemma": "本身即原型",
+      "grammar": "表示产地或来源。"
+    },
+    "th_t78": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "pos": "不定冠词",
+      "meaning": "一个，一",
+      "lemma": "本身即原型",
+      "grammar": "放在单数名词前。"
+    },
+    "th_t79": {
+      "word": "trader",
+      "phonetic": "/ˈtreɪdər/",
+      "pos": "名词",
+      "meaning": "贸易商，中间商",
+      "lemma": "本身即原型",
+      "grammar": "trade（贸易）加 r 变成“做贸易的人/中间商”。"
+    },
+    "th_t80": {
+      "word": "That",
+      "phonetic": "/ðæt/",
+      "pos": "指示代词",
+      "meaning": "那个",
+      "lemma": "本身即原型",
+      "grammar": "指代前面刚提到的那位中间商。"
+    },
+    "th_t81": {
+      "word": "trader",
+      "phonetic": "/ˈtreɪdər/",
+      "pos": "名词",
+      "meaning": "贸易商，中间商",
+      "lemma": "本身即原型",
+      "grammar": "trade（贸易）加 r 变成“做贸易的人/中间商”。"
+    },
+    "th_t82": {
+      "word": "may",
+      "phonetic": "/meɪ/",
+      "pos": "情态动词",
+      "meaning": "可能，也许",
+      "lemma": "本身即原型",
+      "grammar": "表示不确定，“或许会从很多农场进货”。"
+    },
+    "th_t83": {
+      "word": "get",
+      "phonetic": "/ɡɛt/",
+      "pos": "动词（原型）",
+      "meaning": "获得，采购",
+      "lemma": "本身即原型",
+      "grammar": "跟在 may 后面用原型。"
+    },
+    "th_t84": {
+      "word": "fruit",
+      "phonetic": "/fruːt/",
+      "pos": "名词（不可数）",
+      "meaning": "果实，水果",
+      "lemma": "本身即原型",
+      "grammar": "这里指椰子这种果实，作集合名词用，不加 s。"
+    },
+    "th_t85": {
+      "word": "from",
+      "phonetic": "/frʌm/",
+      "pos": "介词",
+      "meaning": "来自，从",
+      "lemma": "本身即原型",
+      "grammar": "表示产地或来源。"
+    },
+    "th_t86": {
+      "word": "many",
+      "phonetic": "/ˈmɛni/",
+      "pos": "限定词",
+      "meaning": "许多的",
+      "lemma": "本身即原型",
+      "grammar": "修饰复数名词 farms。"
+    },
+    "th_t87": {
+      "word": "farms",
+      "phonetic": "/fɑːrmz/",
+      "pos": "名词（复数）",
+      "meaning": "农场",
+      "lemma": "farm",
+      "grammar": "farm 加 s 变成复数。"
+    },
+    "th_t88": {
+      "word": "One",
+      "phonetic": "/wʌn/",
+      "pos": "数词",
+      "meaning": "一家，一个",
+      "lemma": "本身即原型",
+      "grammar": "One company 表示“有一家公司”。"
+    },
+    "th_t89": {
+      "word": "company",
+      "phonetic": "/ˈkʌmpəni/",
+      "pos": "名词",
+      "meaning": "公司",
+      "lemma": "本身即原型",
+      "grammar": "单数名词。"
+    },
+    "th_t90": {
+      "word": "says",
+      "phonetic": "/sɛz/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "说，表示",
+      "lemma": "say",
+      "grammar": "主语是单数（PETA / It / One company），所以 say 加 s 变成 says。"
+    },
+    "th_t91": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代 PETA 组织，或指代前面那家公司，或作形式主语。"
+    },
+    "th_t92": {
+      "word": "tracks",
+      "phonetic": "/træks/",
+      "pos": "动词（第三人称单数）",
+      "meaning": "追踪，跟踪记录",
+      "lemma": "track",
+      "grammar": "主语 it 是单数，所以 track 加 s。"
+    },
+    "th_t93": {
+      "word": "where",
+      "phonetic": "/wɛr/",
+      "pos": "连接副词",
+      "meaning": "哪里，从哪儿",
+      "lemma": "本身即原型",
+      "grammar": "where ... come from 表示“……是从哪里来的”。"
+    },
+    "th_t94": {
+      "word": "its",
+      "phonetic": "/ɪts/",
+      "pos": "物主代词",
+      "meaning": "它的",
+      "lemma": "it",
+      "grammar": "修饰 coconuts，指这家公司的椰子。"
+    },
+    "th_t95": {
+      "word": "coconuts",
+      "phonetic": "/ˈkoʊkənʌts/",
+      "pos": "名词（复数）",
+      "meaning": "椰子（们）",
+      "lemma": "coconut",
+      "grammar": "coconut 加 s 变成复数，泛指椰子。"
+    },
+    "th_t96": {
+      "word": "come from",
+      "phonetic": "/kʌm frʌm/",
+      "pos": "动词短语",
+      "meaning": "来自，产自",
+      "lemma": "本身即原型",
+      "grammar": "固定搭配，意思是“从……来”。",
+      "parts": [
+        {
+          "word": "come",
+          "phonetic": "/kʌm/",
+          "pos": "动词",
+          "meaning": "来"
+        },
+        {
+          "word": "from",
+          "phonetic": "/frʌm/",
+          "pos": "介词",
+          "meaning": "从"
+        }
+      ]
+    },
+    "th_t97": {
+      "word": "It",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代 PETA 组织，或指代前面那家公司，或作形式主语。"
+    },
+    "th_t98": {
+      "word": "has",
+      "phonetic": "/hæz/",
+      "pos": "助动词",
+      "meaning": "已经",
+      "lemma": "have",
+      "grammar": "和后面的 asked 一起构成现在完成时，“已经向……询问”。"
+    },
+    "th_t99": {
+      "word": "asked",
+      "phonetic": "/æskt/",
+      "pos": "动词（过去式）",
+      "meaning": "请求，呼吁，要求",
+      "lemma": "ask",
+      "grammar": "ask 加 ed 变成过去式；ask sb. to do 表示“呼吁某人去做……”。"
+    },
+    "th_t100": {
+      "word": "PETA",
+      "phonetic": "/ˈpiːtə/",
+      "pos": "专有名词（组织名）",
+      "meaning": "善待动物组织（PETA）",
+      "lemma": "本身即原型",
+      "grammar": "国际动物保护组织英文缩写，全字母大写。"
+    },
+    "th_t101": {
+      "word": "for",
+      "phonetic": "/fɔːr/",
+      "pos": "介词",
+      "meaning": "为了，索要",
+      "lemma": "本身即原型",
+      "grammar": "ask sb. for ... 是固定搭配，“向某人要……”。"
+    },
+    "th_t102": {
+      "word": "more",
+      "phonetic": "/mɔːr/",
+      "pos": "限定词",
+      "meaning": "更多的",
+      "lemma": "much/many",
+      "grammar": "修饰名词 details，表示“更多细节”。"
+    },
+    "th_t103": {
+      "word": "details",
+      "phonetic": "/ˈdiːteɪlz/",
+      "pos": "名词（复数）",
+      "meaning": "细节，详情",
+      "lemma": "detail",
+      "grammar": "detail 加 s 变复数。"
+    },
+    "th_t104": {
+      "word": "so",
+      "phonetic": "/soʊ/",
+      "pos": "连词",
+      "meaning": "以便，所以",
+      "lemma": "本身即原型",
+      "grammar": "引出目的，“好让它能去调查……”。"
+    },
+    "th_t105": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "pos": "代词",
+      "meaning": "它",
+      "lemma": "本身即原型",
+      "grammar": "指代 PETA 组织，或指代前面那家公司，或作形式主语。"
+    },
+    "th_t106": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "pos": "情态动词",
+      "meaning": "能够，可以",
+      "lemma": "本身即原型",
+      "grammar": "情态动词后面必须接动词原型。"
+    },
+    "th_t107": {
+      "word": "look into",
+      "phonetic": "/lʊk ˈɪntuː/",
+      "pos": "动词短语（原型）",
+      "meaning": "调查，核查",
+      "lemma": "本身即原型",
+      "grammar": "固定短语，意思不是“往里看”，而是“深入调查”。",
+      "parts": [
+        {
+          "word": "look",
+          "phonetic": "/lʊk/",
+          "pos": "动词",
+          "meaning": "看"
+        },
+        {
+          "word": "into",
+          "phonetic": "/ˈɪntuː/",
+          "pos": "介词",
+          "meaning": "进入……内部"
+        }
+      ]
+    },
+    "th_t108": {
+      "word": "the",
+      "phonetic": "/ðə/",
+      "pos": "定冠词",
+      "meaning": "这些，这个",
+      "lemma": "本身即原型",
+      "grammar": "特指前面提到过的猴子、水果或说法。"
+    },
+    "th_t109": {
+      "word": "claims",
+      "phonetic": "/kleɪmz/",
+      "pos": "名词（复数）",
+      "meaning": "指控，说法，声称",
+      "lemma": "claim",
+      "grammar": "指 PETA 提出的那些说法或指控，加 s 变复数。"
+    }
+  }
+}
 ];
 
 window.ENGLISH_USER_DATA = {
