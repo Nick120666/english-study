@@ -2,3 +2,5 @@
 书/
 不背单词_生词错词导出.txt
 *.command
+.gist_sync_config.json
+待解答批注.json
