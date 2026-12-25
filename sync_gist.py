@@ -92,7 +92,13 @@ def merge_into_local(snapshot):
     # 1. Merge vocab (keep local if exists, add new from cloud)
     cloud_vocab = snapshot.get("vocab") or {}
     deleted_map = snapshot.get("deleted") or {}
-    deleted_vocab = set((deleted_map.get("vocab") or {}).keys()) if isinstance(deleted_map, dict) else set()
+    raw_del_vocab = deleted_map.get("vocab") if isinstance(deleted_map, dict) else None
+    if isinstance(raw_del_vocab, dict):
+        deleted_vocab = set(raw_del_vocab.keys())
+    elif isinstance(raw_del_vocab, list):
+        deleted_vocab = set(raw_del_vocab)
+    else:
+        deleted_vocab = set()
 
     new_vocab_keys = []
     if isinstance(cloud_vocab, dict):
