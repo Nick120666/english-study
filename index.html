@@ -1826,6 +1826,8 @@
       z-index: 1000;
       width: 350px;
       max-width: calc(100vw - 24px);
+      max-height: calc(100vh - 24px);
+      overflow-y: auto;
       background: #ffffff;
       border: 1px solid #cbd5e1;
       border-radius: 16px;
@@ -1858,6 +1860,7 @@
         top: auto !important;
         width: auto;
         max-width: none;
+        max-height: 76vh;
       }
     }
 
@@ -2068,6 +2071,129 @@
 
     .wc-part-meaning {
       color: #334155;
+    }
+
+    /* Live Online Dictionary Section */
+    .wc-dict {
+      margin-top: 10px;
+      padding: 10px 11px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #334155;
+    }
+
+    .wc-dict-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .wc-dict-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #0f172a;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .wc-dict-head-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .wc-dict-tag {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 1px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .wc-dict-tag.cached {
+      color: #15803d;
+      background: #dcfce7;
+    }
+
+    .wc-dict-tag.error {
+      color: #b91c1c;
+      background: #fee2e2;
+    }
+
+    .wc-dict-refresh {
+      border: none;
+      background: transparent;
+      color: #64748b;
+      font-size: 11px;
+      cursor: pointer;
+      padding: 1px 4px;
+      border-radius: 4px;
+    }
+
+    .wc-dict-refresh:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .wc-dict-body {
+      max-height: 150px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .wc-dict-status {
+      color: #64748b;
+      font-size: 12px;
+    }
+
+    .wc-dict-zh {
+      font-size: 13px;
+      color: #0f172a;
+      margin-bottom: 6px;
+      word-break: break-word;
+    }
+
+    .wc-dict-zh strong {
+      color: #0369a1;
+      font-weight: 700;
+    }
+
+    .wc-dict-en-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .wc-dict-en-item {
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.45;
+      word-break: break-word;
+    }
+
+    .wc-dict-pos {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #475569;
+      background: #e2e8f0;
+      padding: 0 5px;
+      border-radius: 4px;
+      margin-right: 5px;
+    }
+
+    .wc-dict-src {
+      margin-top: 6px;
+      font-size: 10.5px;
+      color: #94a3b8;
     }
 
     .wc-annotate-btn {
@@ -2651,6 +2777,18 @@
     </div>
     <div class="wc-parts" id="wc-parts" style="display:none;"></div>
     <div class="wc-grammar" id="wc-grammar"></div>
+    <div class="wc-dict" id="wc-dict">
+      <div class="wc-dict-head">
+        <span class="wc-dict-title">📚 词典释义</span>
+        <span class="wc-dict-head-right">
+          <span class="wc-dict-tag" id="wc-dict-tag">联网释义</span>
+          <button class="wc-dict-refresh" id="wc-dict-refresh" type="button" title="重新联网查询">↻ 刷新</button>
+        </span>
+      </div>
+      <div class="wc-dict-body" id="wc-dict-body">
+        <div class="wc-dict-status">点击单词后自动联网查询…</div>
+      </div>
+    </div>
     <button class="wc-annotate-btn" id="wc-annotate-btn" type="button">💬 我有疑问 / 写批注</button>
   </div>
 
@@ -2756,6 +2894,9 @@
     const wcGrammar = document.getElementById("wc-grammar");
     const wcParts = document.getElementById("wc-parts");
     const wcAnnotateBtn = document.getElementById("wc-annotate-btn");
+    const wcDictTag = document.getElementById("wc-dict-tag");
+    const wcDictRefresh = document.getElementById("wc-dict-refresh");
+    const wcDictBody = document.getElementById("wc-dict-body");
     const reviewPaneEl = document.getElementById("review-pane");
     const reviewCopyBtn = document.getElementById("review-copy-btn");
     const reviewCopyStatusEl = document.getElementById("review-copy-status");
@@ -4404,6 +4545,211 @@
       }
     }
 
+    // --- Live Online Dictionary Lookup (Local Cache, Not Synced to Gist) ---
+    const DICT_CACHE_STORAGE_KEY = "english_beginner_dict_cache_v1";
+    let dictRequestSeq = 0;
+    let currentDictQuery = "";
+
+    function loadDictCache() {
+      try {
+        const raw = localStorage.getItem(DICT_CACHE_STORAGE_KEY);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        return (parsed && typeof parsed === "object") ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveDictCache(cache) {
+      try {
+        const keys = Object.keys(cache);
+        if (keys.length > 600) {
+          keys.slice(0, keys.length - 600).forEach((k) => delete cache[k]);
+        }
+        localStorage.setItem(DICT_CACHE_STORAGE_KEY, JSON.stringify(cache));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function getDictQueryWord(data) {
+      if (!data) return "";
+      const lemmaRaw = (data.lemma || "").trim();
+      let q = "";
+      if (lemmaRaw && !lemmaRaw.startsWith("本身")) {
+        q = lemmaRaw.split(/[\/（(]/)[0].trim();
+      } else {
+        q = (data.word || "").trim();
+      }
+      return q.replace(/^[^a-zA-Z]+|[^a-zA-Z'-]+$/g, "").trim();
+    }
+
+    function stripHtmlToText(html) {
+      const tmp = document.createElement("div");
+      tmp.innerHTML = String(html || "");
+      return (tmp.textContent || tmp.innerText || "").replace(/\s+/g, " ").trim();
+    }
+
+    function fetchWithTimeout(url, timeoutMs) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      return fetch(url, { signal: controller.signal }).finally(() => clearTimeout(timer));
+    }
+
+    function renderDictResult(result, isCached) {
+      wcDictBody.innerHTML = "";
+      if (!result || ((!result.zh || !result.zh.length) && (!result.en || !result.en.length))) {
+        wcDictTag.textContent = "未查到";
+        wcDictTag.className = "wc-dict-tag error";
+        const msg = document.createElement("div");
+        msg.className = "wc-dict-status";
+        msg.textContent = "暂未查到该词的在线词典释义（可能是短语或网络异常）。";
+        wcDictBody.appendChild(msg);
+        return;
+      }
+
+      wcDictTag.textContent = isCached ? "已缓存" : "联网释义";
+      wcDictTag.className = isCached ? "wc-dict-tag cached" : "wc-dict-tag";
+
+      if (result.zh && result.zh.length) {
+        const zhDiv = document.createElement("div");
+        zhDiv.className = "wc-dict-zh";
+        const label = document.createElement("strong");
+        label.textContent = "中文：";
+        zhDiv.appendChild(label);
+        zhDiv.appendChild(document.createTextNode(result.zh.join("；")));
+        wcDictBody.appendChild(zhDiv);
+      }
+
+      if (result.en && result.en.length) {
+        const enList = document.createElement("div");
+        enList.className = "wc-dict-en-list";
+        result.en.forEach((item) => {
+          const row = document.createElement("div");
+          row.className = "wc-dict-en-item";
+          if (item.pos) {
+            const posBadge = document.createElement("span");
+            posBadge.className = "wc-dict-pos";
+            posBadge.textContent = item.pos;
+            row.appendChild(posBadge);
+          }
+          row.appendChild(document.createTextNode(item.def));
+          enList.appendChild(row);
+        });
+        wcDictBody.appendChild(enList);
+      }
+
+      const srcParts = [];
+      if (result.zh && result.zh.length) srcParts.push("MyMemory");
+      if (result.en && result.en.length) srcParts.push("Wiktionary");
+      if (srcParts.length) {
+        const srcDiv = document.createElement("div");
+        srcDiv.className = "wc-dict-src";
+        srcDiv.textContent = "来源：" + srcParts.join(" + ") + (result.query ? `（${result.query}）` : "");
+        wcDictBody.appendChild(srcDiv);
+      }
+    }
+
+    async function loadOnlineDictForWord(data, forceRefresh) {
+      const query = getDictQueryWord(data);
+      currentDictQuery = query;
+      const mySeq = ++dictRequestSeq;
+
+      if (!query) {
+        wcDictTag.textContent = "无词条";
+        wcDictTag.className = "wc-dict-tag error";
+        wcDictBody.innerHTML = `<div class="wc-dict-status">无法提取查询词。</div>`;
+        return;
+      }
+
+      const cacheKey = query.toLowerCase();
+      const cache = loadDictCache();
+      if (!forceRefresh && cache[cacheKey]) {
+        renderDictResult(cache[cacheKey], true);
+        return;
+      }
+
+      wcDictTag.textContent = "查询中…";
+      wcDictTag.className = "wc-dict-tag";
+      wcDictBody.innerHTML = `<div class="wc-dict-status">正在联网查询「${query}」的词典释义…</div>`;
+
+      const encoded = encodeURIComponent(query);
+      const encodedLower = encodeURIComponent(cacheKey);
+      const zhUrl = `https://api.mymemory.translated.net/get?q=${encoded}&langpair=en|zh-CN`;
+      const enUrl = `https://en.wiktionary.org/api/rest_v1/page/definition/${encodedLower}`;
+
+      const [zhRes, enRes] = await Promise.allSettled([
+        fetchWithTimeout(zhUrl, 5500).then((r) => (r.ok ? r.json() : null)),
+        fetchWithTimeout(enUrl, 5500).then((r) => (r.ok ? r.json() : null))
+      ]);
+
+      if (mySeq !== dictRequestSeq) return; // Stale response
+
+      const zhList = [];
+      const seenZh = new Set();
+      const pushZh = (txt) => {
+        const clean = String(txt || "").trim();
+        if (!clean || clean.toLowerCase() === cacheKey) return;
+        if (/[a-zA-Z]{4,}/.test(clean) && !/[\u4e00-\u9fff]/.test(clean)) return;
+        const norm = clean.toLowerCase();
+        if (!seenZh.has(norm) && zhList.length < 4) {
+          seenZh.add(norm);
+          zhList.push(clean);
+        }
+      };
+
+      if (zhRes.status === "fulfilled" && zhRes.value) {
+        if (zhRes.value.responseData && zhRes.value.responseData.translatedText) {
+          pushZh(zhRes.value.responseData.translatedText);
+        }
+        if (Array.isArray(zhRes.value.matches)) {
+          zhRes.value.matches.forEach((m) => {
+            if (m && m.translation && (m.segment || "").trim().toLowerCase() === cacheKey) {
+              pushZh(m.translation);
+            }
+          });
+        }
+      }
+
+      const enList = [];
+      if (enRes.status === "fulfilled" && enRes.value && Array.isArray(enRes.value.en)) {
+        for (const entry of enRes.value.en) {
+          if (enList.length >= 3) break;
+          const pos = (entry && entry.partOfSpeech) ? String(entry.partOfSpeech).trim() : "";
+          const defs = (entry && Array.isArray(entry.definitions)) ? entry.definitions : [];
+          for (const d of defs) {
+            if (enList.length >= 3) break;
+            const txt = stripHtmlToText(d && d.definition);
+            if (txt) {
+              const shortTxt = txt.length > 120 ? txt.slice(0, 118) + "…" : txt;
+              enList.push({ pos, def: shortTxt });
+            }
+          }
+        }
+      }
+
+      if (zhList.length || enList.length) {
+        const result = { query, zh: zhList, en: enList, ts: Date.now() };
+        cache[cacheKey] = result;
+        saveDictCache(cache);
+        renderDictResult(result, false);
+      } else {
+        wcDictTag.textContent = "未联网";
+        wcDictTag.className = "wc-dict-tag error";
+        wcDictBody.innerHTML = `<div class="wc-dict-status">暂时无法获取在线释义，请检查网络后点击右上角「刷新」重试。</div>`;
+      }
+    }
+
+    if (wcDictRefresh) {
+      wcDictRefresh.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (currentWordData) {
+          loadOnlineDictForWord(currentWordData, true);
+        }
+      });
+    }
+
     function openWordCard(el, data) {
       if (!data) return;
 
@@ -4488,12 +4834,15 @@
         card.style.left = left + "px";
       }
 
+      loadOnlineDictForWord(data, false);
+
       if (autoSpeakCheckbox.checked && !isReadingAll) {
         speakSingleText(data.word);
       }
     }
 
     function closeWordCard() {
+      dictRequestSeq++;
       card.classList.remove("visible");
       if (activeTokenEl) {
         activeTokenEl.classList.remove("active");
