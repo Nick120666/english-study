@@ -8855,6 +8855,18 @@ window.ENGLISH_USER_DATA = {
       "text": "tiny翻译成细小的，能不能换成little或者small？",
       "answer": "语法上可以换，但表达的“小”的程度和语气不同：1）tiny 指“极小的、微小的”，蜗牛牙齿小到肉眼几乎看不见，用 tiny 最贴切；2）small 是客观的“普通小”（比如 a small box 小盒子），换成 small teeth 只像一般的小牙齿，没有那种极细微的画面感；3）little 常带有“小巧可爱、少许”的感情色彩（比如 a little cat），偏口语，不太常用来客观描述动物生理结构。",
       "createdAt": "2026-11-30T12:28:49.232Z"
+    },
+    {
+      "id": "ann_1796761280107_mth1_c2_t13",
+      "articleId": "mth1-ch2",
+      "articleTitle": "2. The Monster",
+      "tokenId": "mth1_c2_t13",
+      "word": "floor",
+      "sentenceText": "",
+      "type": "question",
+      "text": "电梯里面楼层的标记F，是这个单词吗？",
+      "createdAt": "2026-12-08T20:21:20.107Z",
+      "answer": "对，就是这个单词！floor 有两层常用意思：1）室内脚下踩的“地板、地面”（比如这里树屋的地板）；2）大楼的“楼层”，所以电梯里的 1F / 2F / 3F 就是 1st Floor / 2nd Floor / 3rd Floor 的缩写。另外在英国和部分欧洲国家，地面那层通常叫 G（Ground Floor），上面一层才叫 1F。"
     }
   ],
   "vocab": {
@@ -10017,6 +10029,494 @@ window.ENGLISH_USER_DATA = {
       "pos": "动词（过去式）",
       "meaning": "低声说，耳语",
       "addedAt": 1796299671479
+    },
+    "ladder": {
+      "key": "ladder",
+      "displayWord": "ladder",
+      "phonetic": "/ˈlædər/",
+      "pos": "名词",
+      "meaning": "梯子",
+      "addedAt": 1796494939341
+    },
+    "tuck": {
+      "key": "tuck",
+      "displayWord": "tuck",
+      "phonetic": "/tʌkt/",
+      "pos": "动词（过去分词）",
+      "meaning": "藏在，塞进，安放在",
+      "addedAt": 1796494991604
+    },
+    "branch": {
+      "key": "branch",
+      "displayWord": "branch",
+      "phonetic": "/ˈbræntʃɪz/",
+      "pos": "名词（复数）",
+      "meaning": "树枝",
+      "addedAt": 1796494999012
+    },
+    "belong to": {
+      "key": "belong to",
+      "displayWord": "belong to",
+      "phonetic": "/bɪˈlɔːŋz tuː/",
+      "pos": "动词短语（第三人称单数）",
+      "meaning": "属于",
+      "addedAt": 1796495047271
+    },
+    "teeny": {
+      "key": "teeny",
+      "displayWord": "teeny",
+      "phonetic": "/ˈtiːni/",
+      "pos": "形容词",
+      "meaning": "极小的，短短的",
+      "addedAt": 1796495063396
+    },
+    "poke": {
+      "key": "poke",
+      "displayWord": "poke",
+      "phonetic": "/poʊkt/",
+      "pos": "动词（过去式）",
+      "meaning": "伸出，探出",
+      "addedAt": 1796495149243
+    },
+    "fill": {
+      "key": "fill",
+      "displayWord": "fill",
+      "phonetic": "/fɪld/",
+      "pos": "动词（过去分词）",
+      "meaning": "装满的，充满的",
+      "addedAt": 1796495192849
+    },
+    "grip": {
+      "key": "grip",
+      "displayWord": "grip",
+      "phonetic": "/ɡrɪpt/",
+      "pos": "动词（过去式）",
+      "meaning": "紧握，抓住",
+      "addedAt": 1796495224563
+    },
+    "go": {
+      "key": "go",
+      "displayWord": "go",
+      "phonetic": "/wɛnt/",
+      "pos": "动词（过去式）",
+      "meaning": "去，延伸",
+      "addedAt": 1796495239373
+    },
+    "guide dog": {
+      "key": "guide dog",
+      "displayWord": "guide dog",
+      "phonetic": "/ɡaɪd dɔːɡz/",
+      "pos": "名词短语（复数）",
+      "meaning": "导盲犬",
+      "addedAt": 1796911846057
+    },
+    "get around": {
+      "key": "get around",
+      "displayWord": "get around",
+      "phonetic": "/ɡɛt əˈraʊnd/",
+      "pos": "动词短语（原型）",
+      "meaning": "四处走动，出行",
+      "addedAt": 1796911870873
+    },
+    "different": {
+      "key": "different",
+      "displayWord": "different",
+      "phonetic": "/ˈdɪfrənt/",
+      "pos": "形容词",
+      "meaning": "不同的，另一条的",
+      "addedAt": 1796911940073
+    },
+    "path": {
+      "key": "path",
+      "displayWord": "path",
+      "phonetic": "/pæθ/",
+      "pos": "名词",
+      "meaning": "路线，小路",
+      "addedAt": 1796911945739
+    },
+    "go around": {
+      "key": "go around",
+      "displayWord": "go around",
+      "phonetic": "/ɡoʊ əˈraʊnd/",
+      "pos": "动词短语（原型）",
+      "meaning": "绕过，绕开",
+      "addedAt": 1796911952557
+    },
+    "test": {
+      "key": "test",
+      "displayWord": "test",
+      "phonetic": "/tɛst/",
+      "pos": "名词",
+      "meaning": "测试，试验",
+      "addedAt": 1796911980723
+    },
+    "busy": {
+      "key": "busy",
+      "displayWord": "Busy",
+      "phonetic": "/ˈbɪzi/",
+      "pos": "形容词",
+      "meaning": "繁忙的，拥挤的",
+      "addedAt": 1796912004894
+    },
+    "another": {
+      "key": "another",
+      "displayWord": "another",
+      "phonetic": "/əˈnʌðər/",
+      "pos": "限定词",
+      "meaning": "另一种，又一个",
+      "addedAt": 1796912029523
+    },
+    "white cane": {
+      "key": "white cane",
+      "displayWord": "white cane",
+      "phonetic": "/waɪt keɪnz/",
+      "pos": "名词短语（复数）",
+      "meaning": "盲杖，白手杖",
+      "addedAt": 1796912076078
+    },
+    "crawl": {
+      "key": "crawl",
+      "displayWord": "crawl",
+      "phonetic": "/krɔːld/",
+      "pos": "动词（过去式）",
+      "meaning": "爬，爬行",
+      "addedAt": 1797354522392
+    },
+    "fill with": {
+      "key": "fill with",
+      "displayWord": "fill with",
+      "phonetic": "/fɪld wɪð/",
+      "pos": "动词短语",
+      "meaning": "装满，充满",
+      "addedAt": 1797354565111
+    },
+    "cover": {
+      "key": "cover",
+      "displayWord": "cover",
+      "phonetic": "/ˈkʌvərz/",
+      "pos": "名词（复数）",
+      "meaning": "封面",
+      "addedAt": 1797354596204
+    },
+    "down below": {
+      "key": "down below",
+      "displayWord": "Down below",
+      "phonetic": "/daʊn bɪˈloʊ/",
+      "pos": "副词短语",
+      "meaning": "在下面，在下方",
+      "addedAt": 1797354744018
+    },
+    "in the distance": {
+      "key": "in the distance",
+      "displayWord": "In the distance",
+      "phonetic": "/ɪn ðə ˈdɪstəns/",
+      "pos": "介词短语",
+      "meaning": "在远处",
+      "addedAt": 1797354774808
+    },
+    "elementary school": {
+      "key": "elementary school",
+      "displayWord": "elementary school",
+      "phonetic": "/ˌɛlɪˈmɛntəri skuːl/",
+      "pos": "名词短语",
+      "meaning": "小学",
+      "addedAt": 1797354813392
+    },
+    "direction": {
+      "key": "direction",
+      "displayWord": "direction",
+      "phonetic": "/dəˈrɛkʃən/",
+      "pos": "名词",
+      "meaning": "方向",
+      "addedAt": 1797354849148
+    },
+    "porch": {
+      "key": "porch",
+      "displayWord": "porch",
+      "phonetic": "/pɔːrtʃ/",
+      "pos": "名词",
+      "meaning": "门廊，走廊",
+      "addedAt": 1797354927733
+    },
+    "neighbor": {
+      "key": "neighbor",
+      "displayWord": "neighbor",
+      "phonetic": "/ˈneɪbərz/",
+      "pos": "名词所有格",
+      "meaning": "邻居的",
+      "addedAt": 1797354975264
+    },
+    "suppose": {
+      "key": "suppose",
+      "displayWord": "suppose",
+      "phonetic": "/səˈpoʊzd tuː/",
+      "pos": "固定搭配",
+      "meaning": "应该，被允许",
+      "addedAt": 1797355057465
+    },
+    "glance around": {
+      "key": "glance around",
+      "displayWord": "glance around",
+      "phonetic": "/ɡlænst əˈraʊnd/",
+      "pos": "动词短语（过去式）",
+      "meaning": "环顾四周，扫视周围",
+      "addedAt": 1797355070291
+    },
+    "wonder": {
+      "key": "wonder",
+      "displayWord": "wonder",
+      "phonetic": "/ˈwʌndər/",
+      "pos": "动词（原型）",
+      "meaning": "想知道，好奇",
+      "addedAt": 1797355100718
+    },
+    "notice": {
+      "key": "notice",
+      "displayWord": "notice",
+      "phonetic": "/ˈnoʊtɪst/",
+      "pos": "动词（过去式）",
+      "meaning": "注意到，发现",
+      "addedAt": 1797355149869
+    },
+    "stick out": {
+      "key": "stick out",
+      "displayWord": "stick out",
+      "phonetic": "/ˈstɪkɪŋ aʊt/",
+      "pos": "动词短语（现在分词）",
+      "meaning": "伸出来，露出来",
+      "addedAt": 1797355176767
+    },
+    "castle": {
+      "key": "castle",
+      "displayWord": "castle",
+      "phonetic": "/ˈkæsəl/",
+      "pos": "名词",
+      "meaning": "城堡",
+      "addedAt": 1797355217514
+    },
+    "pennsylvania": {
+      "key": "pennsylvania",
+      "displayWord": "Pennsylvania",
+      "phonetic": "/ˌpɛnsəlˈveɪniə/",
+      "pos": "专有名词（州名）",
+      "meaning": "宾夕法尼亚州（美国东部的一个州）",
+      "addedAt": 1797355266065
+    },
+    "turn to": {
+      "key": "turn to",
+      "displayWord": "turn to",
+      "phonetic": "/tɜːrnd tuː/",
+      "pos": "动词短语（过去式）",
+      "meaning": "翻到（某页）",
+      "addedAt": 1797355279660
+    },
+    "hold up": {
+      "key": "hold up",
+      "displayWord": "hold up",
+      "phonetic": "/hɛld ʌp/",
+      "pos": "动词短语（过去式）",
+      "meaning": "举起，拿起来",
+      "addedAt": 1797355345922
+    },
+    "backpack": {
+      "key": "backpack",
+      "displayWord": "backpack",
+      "phonetic": "/ˈbækpæk/",
+      "pos": "名词",
+      "meaning": "背包，双肩包",
+      "addedAt": 1797355396564
+    },
+    "grab": {
+      "key": "grab",
+      "displayWord": "grab",
+      "phonetic": "/ɡræbd/",
+      "pos": "动词（过去式）",
+      "meaning": "一把抓住，抢过",
+      "addedAt": 1797355414369
+    },
+    "had better not": {
+      "key": "had better not",
+      "displayWord": "had better not",
+      "phonetic": "/ˈbɛtər nɑːt/",
+      "pos": "固定口语",
+      "meaning": "最好不要",
+      "addedAt": 1797355478555
+    },
+    "even as": {
+      "key": "even as",
+      "displayWord": "even as",
+      "phonetic": "/ˈiːvən æz/",
+      "pos": "连词短语",
+      "meaning": "就在……的同时",
+      "addedAt": 1797355518179
+    },
+    "can't help": {
+      "key": "can't help",
+      "displayWord": "can't help",
+      "phonetic": "/ˈkʊdənt hɛlp/",
+      "pos": "固定短语",
+      "meaning": "忍不住，控制不住",
+      "addedAt": 1797355574575
+    },
+    "ancient": {
+      "key": "ancient",
+      "displayWord": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "pos": "形容词",
+      "meaning": "古老的，远古的",
+      "addedAt": 1797355597066
+    },
+    "reptile": {
+      "key": "reptile",
+      "displayWord": "reptile",
+      "phonetic": "/ˈrɛptaɪl/",
+      "pos": "名词",
+      "meaning": "爬行动物",
+      "addedAt": 1797355602921
+    },
+    "pteranodon": {
+      "key": "pteranodon",
+      "displayWord": "Pteranodon",
+      "phonetic": "/təˈrænədɑːn/",
+      "pos": "专有名词（史前动物名）",
+      "meaning": "无齿翼龙（一种会飞的史前爬行动物）",
+      "addedAt": 1797355612016
+    },
+    "touch": {
+      "key": "touch",
+      "displayWord": "touch",
+      "phonetic": "/tʌtʃt/",
+      "pos": "动词（过去式）",
+      "meaning": "触摸，摸",
+      "addedAt": 1797355622901
+    },
+    "huge": {
+      "key": "huge",
+      "displayWord": "huge",
+      "phonetic": "/hjuːdʒ/",
+      "pos": "形容词",
+      "meaning": "巨大的",
+      "addedAt": 1797355629056
+    },
+    "wing": {
+      "key": "wing",
+      "displayWord": "wing",
+      "phonetic": "/wɪŋz/",
+      "pos": "名词（复数）",
+      "meaning": "翅膀",
+      "addedAt": 1797355644872
+    },
+    "wish": {
+      "key": "wish",
+      "displayWord": "wish",
+      "phonetic": "/wɪʃ/",
+      "pos": "动词（原型）",
+      "meaning": "希望，但愿",
+      "addedAt": 1797355658464
+    },
+    "study": {
+      "key": "study",
+      "displayWord": "study",
+      "phonetic": "/ˈstʌdid/",
+      "pos": "动词（过去式）",
+      "meaning": "仔细端详，研究",
+      "addedAt": 1797355688289
+    },
+    "creature": {
+      "key": "creature",
+      "displayWord": "creature",
+      "phonetic": "/ˈkriːtʃər/",
+      "pos": "名词",
+      "meaning": "生物，动物",
+      "addedAt": 1797355706782
+    },
+    "soar": {
+      "key": "soar",
+      "displayWord": "soar",
+      "phonetic": "/ˈsɔːrɪŋ/",
+      "pos": "动词（现在分词）",
+      "meaning": "翱翔，高飞",
+      "addedAt": 1797355709539
+    },
+    "scream": {
+      "key": "scream",
+      "displayWord": "scream",
+      "phonetic": "/skriːmd/",
+      "pos": "动词（过去式）",
+      "meaning": "尖叫",
+      "addedAt": 1797355716749
+    },
+    "cry": {
+      "key": "cry",
+      "displayWord": "cry",
+      "phonetic": "/kraɪd/",
+      "pos": "动词（过去式）",
+      "meaning": "大喊，叫道",
+      "addedAt": 1797355728232
+    },
+    "giant": {
+      "key": "giant",
+      "displayWord": "giant",
+      "phonetic": "/ˈdʒaɪənt/",
+      "pos": "形容词",
+      "meaning": "巨大的，庞大的",
+      "addedAt": 1797355777878
+    },
+    "glide": {
+      "key": "glide",
+      "displayWord": "glide",
+      "phonetic": "/ˈɡlaɪdɪŋ/",
+      "pos": "动词（现在分词）",
+      "meaning": "滑翔",
+      "addedAt": 1797355788148
+    },
+    "weird": {
+      "key": "weird",
+      "displayWord": "weird",
+      "phonetic": "/wɪrd/",
+      "pos": "形容词",
+      "meaning": "奇异的，古怪的",
+      "addedAt": 1797355827450
+    },
+    "skin": {
+      "key": "skin",
+      "displayWord": "skin",
+      "phonetic": "/ˈskɪni/",
+      "pos": "形容词",
+      "meaning": "细长的，瘦削的",
+      "addedAt": 1797355856671
+    },
+    "beak": {
+      "key": "beak",
+      "displayWord": "beak",
+      "phonetic": "/biːk/",
+      "pos": "名词",
+      "meaning": "鸟喙，长嘴",
+      "addedAt": 1797355858744
+    },
+    "pick": {
+      "key": "pick",
+      "displayWord": "pick",
+      "phonetic": "/ˈpɪkɪŋ/",
+      "pos": "动词（现在分词）",
+      "meaning": "采摘",
+      "addedAt": 1797355928012
+    },
+    "coconut": {
+      "key": "coconut",
+      "displayWord": "coconut",
+      "phonetic": "/ˈkoʊkənʌts/",
+      "pos": "名词（复数）",
+      "meaning": "椰子（们）",
+      "addedAt": 1797355930822
+    },
+    "farmer": {
+      "key": "farmer",
+      "displayWord": "farmer",
+      "phonetic": "/ˈfɑːrmərz/",
+      "pos": "名词（复数）",
+      "meaning": "农民，农场主",
+      "addedAt": 1797355945082
     }
   },
   "spellErrors": {
