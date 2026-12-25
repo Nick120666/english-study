@@ -2154,40 +2154,34 @@
       font-size: 12px;
     }
 
-    .wc-dict-zh {
-      font-size: 13px;
-      color: #0f172a;
+    .wc-dict-pos-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
       margin-bottom: 6px;
+    }
+
+    .wc-dict-pos {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 1px 7px;
+      border-radius: 5px;
+    }
+
+    .wc-dict-zh {
+      font-size: 13.5px;
+      color: #0f172a;
+      line-height: 1.5;
       word-break: break-word;
     }
 
     .wc-dict-zh strong {
       color: #0369a1;
       font-weight: 700;
-    }
-
-    .wc-dict-en-list {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .wc-dict-en-item {
-      font-size: 12px;
-      color: #475569;
-      line-height: 1.45;
-      word-break: break-word;
-    }
-
-    .wc-dict-pos {
-      display: inline-block;
-      font-size: 10.5px;
-      font-weight: 700;
-      color: #475569;
-      background: #e2e8f0;
-      padding: 0 5px;
-      border-radius: 4px;
-      margin-right: 5px;
     }
 
     .wc-dict-src {
@@ -4546,9 +4540,36 @@
     }
 
     // --- Live Online Dictionary Lookup (Local Cache, Not Synced to Gist) ---
-    const DICT_CACHE_STORAGE_KEY = "english_beginner_dict_cache_v1";
+    const DICT_CACHE_STORAGE_KEY = "english_beginner_dict_cache_v2";
     let dictRequestSeq = 0;
     let currentDictQuery = "";
+
+    const DICT_POS_ZH_MAP = {
+      noun: "名词",
+      verb: "动词",
+      adjective: "形容词",
+      adverb: "副词",
+      pronoun: "代词",
+      preposition: "介词",
+      conjunction: "连词",
+      interjection: "感叹词",
+      determiner: "限定词",
+      article: "冠词",
+      numeral: "数词",
+      number: "数词",
+      phrase: "短语",
+      idiom: "习语",
+      contraction: "缩略词",
+      abbreviation: "缩写",
+      proper_noun: "专有名词",
+      "proper noun": "专有名词"
+    };
+
+    function mapPosToZh(posRaw) {
+      const key = String(posRaw || "").trim().toLowerCase();
+      if (!key) return "";
+      return DICT_POS_ZH_MAP[key] || posRaw;
+    }
 
     function loadDictCache() {
       try {
@@ -4585,12 +4606,6 @@
       return q.replace(/^[^a-zA-Z]+|[^a-zA-Z'-]+$/g, "").trim();
     }
 
-    function stripHtmlToText(html) {
-      const tmp = document.createElement("div");
-      tmp.innerHTML = String(html || "");
-      return (tmp.textContent || tmp.innerText || "").replace(/\s+/g, " ").trim();
-    }
-
     function fetchWithTimeout(url, timeoutMs) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -4599,12 +4614,14 @@
 
     function renderDictResult(result, isCached) {
       wcDictBody.innerHTML = "";
-      if (!result || ((!result.zh || !result.zh.length) && (!result.en || !result.en.length))) {
+      const hasZh = result && Array.isArray(result.zh) && result.zh.length > 0;
+      const hasPos = result && Array.isArray(result.pos) && result.pos.length > 0;
+      if (!hasZh && !hasPos) {
         wcDictTag.textContent = "未查到";
         wcDictTag.className = "wc-dict-tag error";
         const msg = document.createElement("div");
         msg.className = "wc-dict-status";
-        msg.textContent = "暂未查到该词的在线词典释义（可能是短语或网络异常）。";
+        msg.textContent = "暂未查到该词的在线中文释义。";
         wcDictBody.appendChild(msg);
         return;
       }
@@ -4612,37 +4629,28 @@
       wcDictTag.textContent = isCached ? "已缓存" : "联网释义";
       wcDictTag.className = isCached ? "wc-dict-tag cached" : "wc-dict-tag";
 
-      if (result.zh && result.zh.length) {
+      if (hasPos) {
+        const posRow = document.createElement("div");
+        posRow.className = "wc-dict-pos-row";
+        result.pos.forEach((p) => {
+          const badge = document.createElement("span");
+          badge.className = "wc-dict-pos";
+          badge.textContent = p;
+          posRow.appendChild(badge);
+        });
+        wcDictBody.appendChild(posRow);
+      }
+
+      if (hasZh) {
         const zhDiv = document.createElement("div");
         zhDiv.className = "wc-dict-zh";
-        const label = document.createElement("strong");
-        label.textContent = "中文：";
-        zhDiv.appendChild(label);
-        zhDiv.appendChild(document.createTextNode(result.zh.join("；")));
+        zhDiv.textContent = result.zh.join("；");
         wcDictBody.appendChild(zhDiv);
       }
 
-      if (result.en && result.en.length) {
-        const enList = document.createElement("div");
-        enList.className = "wc-dict-en-list";
-        result.en.forEach((item) => {
-          const row = document.createElement("div");
-          row.className = "wc-dict-en-item";
-          if (item.pos) {
-            const posBadge = document.createElement("span");
-            posBadge.className = "wc-dict-pos";
-            posBadge.textContent = item.pos;
-            row.appendChild(posBadge);
-          }
-          row.appendChild(document.createTextNode(item.def));
-          enList.appendChild(row);
-        });
-        wcDictBody.appendChild(enList);
-      }
-
       const srcParts = [];
-      if (result.zh && result.zh.length) srcParts.push("MyMemory");
-      if (result.en && result.en.length) srcParts.push("Wiktionary");
+      if (hasZh) srcParts.push("MyMemory");
+      if (hasPos) srcParts.push("Wiktionary");
       if (srcParts.length) {
         const srcDiv = document.createElement("div");
         srcDiv.className = "wc-dict-src";
@@ -4672,7 +4680,7 @@
 
       wcDictTag.textContent = "查询中…";
       wcDictTag.className = "wc-dict-tag";
-      wcDictBody.innerHTML = `<div class="wc-dict-status">正在联网查询「${query}」的词典释义…</div>`;
+      wcDictBody.innerHTML = `<div class="wc-dict-status">正在联网查询「${query}」…</div>`;
 
       const encoded = encodeURIComponent(query);
       const encodedLower = encodeURIComponent(cacheKey);
@@ -4712,25 +4720,20 @@
         }
       }
 
-      const enList = [];
+      const posList = [];
+      const seenPos = new Set();
       if (enRes.status === "fulfilled" && enRes.value && Array.isArray(enRes.value.en)) {
         for (const entry of enRes.value.en) {
-          if (enList.length >= 3) break;
-          const pos = (entry && entry.partOfSpeech) ? String(entry.partOfSpeech).trim() : "";
-          const defs = (entry && Array.isArray(entry.definitions)) ? entry.definitions : [];
-          for (const d of defs) {
-            if (enList.length >= 3) break;
-            const txt = stripHtmlToText(d && d.definition);
-            if (txt) {
-              const shortTxt = txt.length > 120 ? txt.slice(0, 118) + "…" : txt;
-              enList.push({ pos, def: shortTxt });
-            }
+          const zhPos = mapPosToZh(entry && entry.partOfSpeech);
+          if (zhPos && !seenPos.has(zhPos) && posList.length < 4) {
+            seenPos.add(zhPos);
+            posList.push(zhPos);
           }
         }
       }
 
-      if (zhList.length || enList.length) {
-        const result = { query, zh: zhList, en: enList, ts: Date.now() };
+      if (zhList.length || posList.length) {
+        const result = { query, pos: posList, zh: zhList, ts: Date.now() };
         cache[cacheKey] = result;
         saveDictCache(cache);
         renderDictResult(result, false);
